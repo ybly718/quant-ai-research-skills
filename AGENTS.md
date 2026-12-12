@@ -1,6 +1,7 @@
 # Project instructions
 
 - Read the relevant `skills/*/SKILL.md` and workflow document for the task.
+- Use `.venv/bin/python` when the project environment exists. For a fresh checkout, create `.venv` and install `requirements-test.txt` before running Python checks.
 - Keep the coordinator small. Connect focused stages with the persistent evidence contracts.
 - Preserve actual measurements, original failures and negative results. Label synthetic checks, author-reported results and independent evaluations separately.
 - Modify frozen benchmark data only by creating a new evaluation version; retain the first-score provenance.
