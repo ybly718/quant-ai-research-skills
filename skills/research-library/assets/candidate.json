@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "papers": [
+    {
+      "id": "EX01",
+      "title": "Synthetic example of delayed observations",
+      "alias": "示例 · 延迟观测",
+      "year": 2025,
+      "version": "模拟输入 v1",
+      "url": "https://example.org/observation-example",
+      "topic": "信息可得性",
+      "method": "时点对齐",
+      "question": "延迟到达的输入会改变既往判断吗？",
+      "context": "明确事件发生、被接收和可交易的时间。",
+      "inputs": "需要带有到达时刻的事件和决策时钟。",
+      "baseline": "先记录只用事件发生时间的版本。",
+      "risk": "资料只有示意性描述，缺乏原始时间戳。",
+      "check": "指定一种可穷举的延迟并核查截止时点。",
+      "score": [2, 1, 0],
+      "reason": "用于演示如何保存待核查的问题，原文和输入待核实。",
+      "access": "candidate"
+    }
+  ],
+  "edges": [],
+  "chains": []
+}

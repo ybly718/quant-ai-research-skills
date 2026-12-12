@@ -1,6 +1,6 @@
 # Quant & AI Research Skills
 
-[中文](README.zh-CN.md) · [Reading workflow](docs/reading-workflow.md) · [Research workflow](docs/research-workflow.md) · [Benchmark](benchmarks/v1/README.md)
+[中文](README.zh-CN.md) · [Reading workflow](docs/reading-workflow.md) · [Research workflow](docs/research-workflow.md) · [Research library](docs/library-workflow.md) · [Benchmark](benchmarks/v1/README.md)
 
 Agent skills for evidence-grounded paper reading and bounded research in quantitative finance and AI. Instructions are Chinese-first; the research contracts and Python helpers are portable.
 
@@ -18,6 +18,7 @@ The project has two connected workflows:
 | `research-paper-study` | Paper explanation, equations, author-code audit and full reading delivery |
 | `research-experiments` | Hypotheses, protocols, baselines, bounded experimentation and analysis |
 | `research-publication` | Evidence-based writing, independent review and reproducible delivery |
+| `research-library` | Private vault, evidence cards, review checks, offline search and verified snapshots |
 | `paper-study-pdf` | Chinese reading-volume rendering and exact original-page verification |
 
 A thin coordinator connects focused stage executors. Single-paper requests can invoke the reading skill directly.
@@ -36,7 +37,9 @@ python3 scripts/install.py
 
 The default destination is `~/.codex/skills/`; use `--target PATH` for another skill directory. Existing identical packages are kept. A differing destination stops the whole preflight before installation; review and back up personal edits before replacing a package.
 
-For another agent that supports `SKILL.md`, install the six sibling directories from `skills/` in its skill directory. Automatic skill discovery is enabled in the included Codex interfaces. Helpers require Python 3.11+; the PDF helper additionally needs PyMuPDF, Pandoc, XeLaTeX and Chinese/TeX Gyre fonts. See the [reading setup](docs/reading-workflow.md).
+For another agent that supports `SKILL.md`, install the seven sibling directories from `skills/` in its skill directory. Automatic skill discovery is enabled in the included Codex interfaces. Helpers require Python 3.11+; the PDF helper additionally needs PyMuPDF, Pandoc, XeLaTeX and Chinese/TeX Gyre fonts. See the [reading setup](docs/reading-workflow.md).
+
+To add only the library to an existing setup, use `python3 scripts/install.py --only research-library`. See the [local example and acceptance policy](docs/library-workflow.md). The library uses PyMuPDF for source verification. Keep private vaults outside this repository.
 
 ## Use
 

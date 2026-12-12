@@ -1,13 +1,13 @@
 # 量化与 AI 科研 Skills
 
-[English](README.md) · [文献阅读配置](docs/reading-workflow.md) · [自主研究配置](docs/research-workflow.md) · [评测与范围](benchmarks/v1/README.md)
+[English](README.md) · [文献阅读配置](docs/reading-workflow.md) · [自主研究配置](docs/research-workflow.md) · [论文知识库](docs/library-workflow.md) · [评测与范围](benchmarks/v1/README.md)
 
 面向量化金融与AI技术论文的科研技能套件。以证据、实际运行和可复现交付连接两条路线：
 
 - **阅读学习：** 固定原文版本 → 讲清论文 → 对照作者代码/数学 → 中文全文译文 → 附原文PDF → 提炼研究问题。
 - **自主研究：** 可证伪问题 → 冻结协议 → 跑通基线 → 受控实验 → 分析与下一轮决定 → 写作、独立审阅和复现归档。
 
-## 六个模块
+## 七个模块
 
 | 调用 | 职责 |
 | --- | --- |
@@ -16,6 +16,7 @@
 | `$research-paper-study` | 精读、公式/信息流、作者代码和完整阅读交付 |
 | `$research-experiments` | 假设、冻结协议、基线、实验循环与统计分析 |
 | `$research-publication` | 证据成稿、独立审阅、复现与归档 |
+| `$research-library` | 私人文献分层、证据卡、独立复核、检索、复用记录与备份恢复 |
 | `$paper-study-pdf` | 中文合订排版、原文页内容/像素核验 |
 
 单项任务直接进入对应模块，多阶段研究由总控接续；各阶段以实际文件、来源和指纹交接。
@@ -32,7 +33,7 @@ python3 scripts/install.py --dry-run
 python3 scripts/install.py
 ```
 
-默认安装到 `~/.codex/skills/`，可用 `--target PATH` 指定其他目录。安装前检查全部六包；遇到不同的已有文件会停止，由使用者核对并备份个人修改。
+默认安装到 `~/.codex/skills/`，可用 `--target PATH` 指定其他目录。安装前检查所选包，发现既有文件存在差异时保留个人版本。已有前六个技能时可用 `python3 scripts/install.py --only research-library` 单独安装知识库。真实论文和个人记录保存在公开仓库之外。
 
 示例请求：
 

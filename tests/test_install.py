@@ -10,6 +10,19 @@ spec.loader.exec_module(installer)
 
 
 class Installation(unittest.TestCase):
+    def test_selective_library_install_leaves_personal_packages_alone(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            target = Path(temporary)
+            personal = target / installer.PACKAGES[0]
+            personal.mkdir()
+            (personal / "SKILL.md").write_text("personal")
+            result = installer.install(target, only="research-library")
+            self.assertEqual([item["skill"] for item in result["packages"]], ["research-library"])
+            self.assertEqual((personal / "SKILL.md").read_text(), "personal")
+            self.assertEqual(len(list(target.iterdir())), 2)
+            with self.assertRaisesRegex(ValueError, "Unknown package"):
+                installer.install(target, only="../outside")
+
     def test_install_is_hash_identical_and_idempotent(self):
         with tempfile.TemporaryDirectory() as temporary:
             target = Path(temporary) / 'skills'
