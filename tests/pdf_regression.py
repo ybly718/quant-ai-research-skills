@@ -44,11 +44,28 @@ def main():
             assert '中文' in ''.join(document[i].get_text() for i in range(start))
             assert len([row for row in document.get_toc() if row[0] == 1]) == 4
         before = digest(output), digest(output.with_suffix('.audit.json'))
+        display = root / 'display.pdf'
+        explanation.write_text(explanation.read_text() + '\n# 第二个模块\n\n这一步输出标量。\n')
+        compact = [str(display) if s == str(output) else s for s in command] + ['--display']
+        ret = subprocess.run(compact, capture_output=True, text=True, timeout=180)
+        assert ret.returncode == 0, ret.stdout + ret.stderr
+        report = json.loads(display.with_suffix('.audit.json').read_text())
+        assert audit['layout'] == 'reading' and report['layout'] == 'display'
+        assert report['original_content_and_pixel_match'] == [True, True]
+        with fitz.open(display) as doc:
+            toc = [r for r in doc.get_toc() if r[0] == 1]
+            assert [r[2] for r in toc] == [1, 3, 4, 5], toc
+            assert len(doc) == 6 and report['original_physical_range'] == [5, 6]
+            assert '中文' in doc[0].get_text() and doc[0].get_images()
+            assert '第二个模块' in doc[1].get_text()
+            assert '原始页面' in doc[2].get_text() and '测试文本' in doc[3].get_text()
+            assert '/Group' in doc.xref_object(doc[4].xref)
+            assert '以下附上完整原文' not in ''.join(p.get_text() for p in doc)
         explanation.write_text('# Missing image fixture\n\n![](missing.png)\n')
         failed = subprocess.run(command, capture_output=True, text=True, timeout=180)
         assert failed.returncode != 0 and 'Missing image' in failed.stderr
         assert (digest(output), digest(output.with_suffix('.audit.json'))) == before
-        print(json.dumps({'status': 'passed', 'exact_original_pages': 2,
+        print(json.dumps({'status': 'passed', 'exact_original_pages': 2, 'display_layout': True,
                           'transparency_group_preserved': True, 'chinese_and_bookmarks': True,
                           'failed_build_preserves_existing_output': True}))
 

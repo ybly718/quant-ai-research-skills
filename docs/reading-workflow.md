@@ -12,6 +12,8 @@
 
 独立审阅从原文、固定代码与实际结果开始。内容审阅、自动完整性检查和PDF视觉验收分别记录。
 
+对着讲解 PDF 展示时，在下方命令附加 `--display`。按总图和模块编排讲解稿，每个一级标题从新页开始，原图局部、符号与公式、相邻步骤就地对应。展示版直接从正文开始，保留书签和原文。详见[展示版验收](../skills/research-paper-study/references/delivery.md)。
+
 ## PDF依赖与本地示例
 
 需要 Python 3.11+、`requirements-test.txt` 中的PyMuPDF、Pandoc、XeLaTeX、CTeX/Fandol和TeX Gyre字体。Debian/Ubuntu的依赖安装示例：

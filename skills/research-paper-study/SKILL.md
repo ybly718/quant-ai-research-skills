@@ -5,6 +5,8 @@ description: 精读量化及 AI 论文，逐步解释术语、公式和信息流
 
 # 论文精读与研究交接
 
+讨论方法迁移时，可从[科研知识卡](../quant-ai-research/references/experiment-memory.md)中挑选有用的反例，也可以跳过。论文证据与本地经历分开注明。
+
 本技能负责把论文读懂并形成可复核材料。全流程研究使用 `$quant-ai-research` 总控；搜索综述交给 `research-literature`，明确的自主实验交给 `research-experiments`。局部问题直接解释并做必要核查，不自动重做整份材料。
 
 ## 阅读产物

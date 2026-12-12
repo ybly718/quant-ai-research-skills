@@ -19,6 +19,16 @@ python3 -B "$LIB/scripts/library.py" search "$VAULT" "EX01"
 
 示例目录中有一条候选记录和零张可引证卡，因此查询返回 insufficient。完整的正反例由 [合成行为测试](../tests/test_library.py) 在临时目录内生成，包含 PDF、实测文件、失败条件、个人笔记、重试和恢复检查。
 
+## 沿同一篇论文补查
+
+跨篇比较时，检索可能只命中一张机制卡，而数值在同篇的结果卡里。这个[示例](../examples/library-recheck/recheck.py)先取至多三张卡，再按论文编号补齐同篇的机制、结果和本地核查卡，每题最多九张。没有命中时返回空材料。问题、证据与复核文件应留在个人目录。
+
+```sh
+python3 -B examples/library-recheck/recheck.py "$VAULT" "哪些结果使用了训练期以外的数据？"
+```
+
+输出中的批次指纹绑定题目和补查后的证据。按[审阅格式](../skills/research-library/references/retrieval.md)独立判断后，用相同的查询和选项加上 `--review "$REVIEW"` 验证引用归属。换了材料需重新审阅。检索排序和引用完整性检查都需要配合原件复核。
+
 ## 从阅读到研究
 
 1. 候选只进入目录。评估相关性、信息增量和可验证性，每项 0 至 2 分。

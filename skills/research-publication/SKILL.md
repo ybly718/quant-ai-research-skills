@@ -5,6 +5,8 @@ description: 根据研究证据和真实实验整理学术论文、摘要引言�
 
 # 论文写作与交付
 
+写作与审阅可选用[科研知识卡](../quant-ai-research/references/experiment-memory.md)中的个别提示。历史流程不限定当前稿件的结构和方法。
+
 全链条入口为 `$quant-ai-research`，共享字段见 [总控阶段契约](../quant-ai-research/references/contracts.md)。本技能负责成稿、独立审阅与复现交付；单篇解释和翻译使用 `research-paper-study`。
 
 从已有 `research.md`、`evidence.json`、`protocol.json`、`runs.jsonl`、`results/metrics.json` 和原始结果开始。读取 `workflow.json` 了解阶段进度与依赖，复用稿件、Bib、图源和构建入口。核对 run ID、代码和数据版本、执行状态、汇总分母、冻结指标、实际比较对象。证据有缺口时定位到待核验的原文或运行，保留已能成立的贡献并继续完成独立部分。
