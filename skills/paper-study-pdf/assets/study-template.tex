@@ -42,6 +42,9 @@
 \providecommand{\pandocbounded}[1]{#1}
 \providecommand{\passthrough}[1]{#1}
 \begin{document}
+$if(display)$
+\pagenumbering{arabic}
+$else$
 \begin{titlepage}
 \thispagestyle{empty}
 {\small\sffamily\color{accent}论文阅读材料\par}
@@ -71,5 +74,6 @@ $endif$
 \pagenumbering{arabic}
 {\small\tableofcontents}
 \clearpage
+$endif$
 $body$
 \end{document}

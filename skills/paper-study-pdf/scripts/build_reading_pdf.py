@@ -183,6 +183,7 @@ def atomic_copy(source, target):
 
 
 def build(args):
+    display = getattr(args, "display", False)
     markdowns = [Path(args.explanation).resolve(), Path(args.code_review).resolve(),
                  Path(args.translation).resolve()]
     original_path, output = Path(args.original).resolve(), Path(args.output).resolve()
@@ -205,18 +206,34 @@ def build(args):
                                        [{"t": "Str", "c": PARTS[i]}]]}
         if combined is None:
             combined = document
+            if display:
+                # The first visible heading belongs to the paper itself. Keep the part in bookmarks.
+                header = {"t": "RawBlock", "c": ["latex", r"\pdfbookmark[1]{" +
+                                                  PARTS[0] + "}{part-one}"]}
+                # In a display explanation, one top-level Markdown heading = one visual module.
+                # Leave subsections, the code comparison and the translation free flowing.
+                modules, seen = [], False
+                for block in document["blocks"]:
+                    if block.get("t") == "Header" and block["c"][0] == 2:
+                        if seen:
+                            modules.append({"t": "RawBlock", "c": ["latex", r"\clearpage"]})
+                        seen = True
+                    modules.append(block)
+                document["blocks"] = modules
             combined["blocks"] = [header] + document["blocks"]
         else:
             combined["blocks"].extend([header] + document["blocks"])
-    combined["blocks"].extend([
-        {"t": "Header", "c": [1, ["original-paper", [], []], [{"t": "Str", "c": PARTS[3]}]]},
-        {"t": "Para", "c": [{"t": "Str", "c": "以下附上完整原文，共" + str(original_count) +
-                           "页，保留原始页面内容、尺寸和版式。"}]}])
+    if not display:
+        combined["blocks"].extend([
+            {"t": "Header", "c": [1, ["original-paper", [], []], [{"t": "Str", "c": PARTS[3]}]]},
+            {"t": "Para", "c": [{"t": "Str", "c": "以下附上完整原文，共" + str(original_count) +
+                               "页，保留原始页面内容、尺寸和版式。"}]}])
     combined["blocks"] = paginate(combined["blocks"])
     combined["meta"] = {key: {"t": "MetaString", "c": value} for key, value in
                         {"title": args.title, "shorttitle": args.title[:24],
                          "subtitle": "论文讲解 · 作者代码对照 · 中文全文译文 · 原文附录",
                          "author": args.author or "", "source_title": source_title}.items()}
+    combined["meta"]["display"] = {"t": "MetaBool", "c": display}
     with tempfile.TemporaryDirectory(prefix="paper-study-pdf-") as temporary:
         work = Path(temporary)
         ast_path, tex = work / "document.json", work / "document.tex"
@@ -239,6 +256,8 @@ def build(args):
         # OutputIntents even when the content streams are byte-identical.
         # Prepending our generated pages preserves the source object graph.
         original.insert_pdf(generated, start_at=0)
+        if display:
+            toc.append([1, PARTS[3], generated_count+1])
         toc.extend([2, "原文 PDF 第"+str(i+1)+"页", generated_count+i+1] for i in range(original_count))
         original.set_toc(toc)
         original.set_metadata({"title": args.title, "author": args.author or "",
@@ -277,6 +296,7 @@ def build(args):
                 final[i].get_pixmap(matrix=fitz.Matrix(1.3, 1.3)).save(path)
                 previews.append(str(path))
         report = {"automated_status": "passed", "visual_review": "pending",
+                  "layout": "display" if display else "reading",
                   "scientific_and_code_review": "not assessed by this builder; verify against paper and code",
                   "pdf_pages": len(final), "generated_pages": generated_count, "original_pages": original_count,
                   "parts": [{"title": title, "physical_start_page": page} for _, title, page in headings],
@@ -307,6 +327,9 @@ def main():
     for flag in ("explanation", "code-review", "translation", "original", "output", "title"):
         parser.add_argument("--"+flag, required=True)
     parser.add_argument("--author", default="")
+    parser.add_argument("--display", action="store_true",
+                        help="Start with the explanation. Put each explanation H1 on a new page, "
+                             "skip the cover, printed contents and appendix divider, and keep bookmarks.")
     parser.add_argument("--source-title")
     parser.add_argument("--preview-dir")
     parser.add_argument("--pandoc")

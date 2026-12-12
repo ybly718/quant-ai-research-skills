@@ -16,6 +16,10 @@ flowchart TD
     T --> W[Writing, review and delivery]
 ```
 
+## 复现争议如何进入实验
+
+先用[仓库反馈核查](../skills/research-literature/references/repository-evidence.md)把讨论、源码和外部报告拆成具体分歧。用[复现与盲审](../skills/research-experiments/references/paired-audit.md)中的例子核对时间、指标和统计分母。可以在仓库根目录试跑 `python3 skills/research-experiments/scripts/audit_reproduction.py --demo`。此命令仅演示合成反例。实际比较另存原始观测、锁定协议和匿名裁决，留出反馈使用后再提的新题另找验证材料。
+
 ## 配置
 
 `protocol.json` 使用[阶段契约](../skills/quant-ai-research/references/contracts.md)及[协议规范](../skills/research-experiments/references/protocol.md)。固定问题、反证标准、数据和切分、反馈范围、基线/变体、指标、统计方法、预算及停止规则。

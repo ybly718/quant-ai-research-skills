@@ -1,6 +1,8 @@
 # 量化与 AI 科研 Skills
 
-[English](README.md) · [文献阅读配置](docs/reading-workflow.md) · [自主研究配置](docs/research-workflow.md) · [论文知识库](docs/library-workflow.md) · [评测与范围](benchmarks/v1/README.md)
+[English](README.md) · [调用速查](docs/prompts.zh-CN.md) · [文献阅读配置](docs/reading-workflow.md) · [自主研究配置](docs/research-workflow.md) · [论文知识库](docs/library-workflow.md) · [评测与范围](benchmarks/v1/README.md)
+
+**想直接调用？** 打开[科研 Skills 调用速查](docs/prompts.zh-CN.md)，从 8 个单项用法和 3 套组合流程中选一条，复制到 Codex 对话框。想离线搜索和编辑模板，可运行 `python3 scripts/build_prompt_guide.py --output work/prompts.html`，再用浏览器打开生成的文件。
 
 面向量化金融与AI技术论文的科研技能套件。以证据、实际运行和可复现交付连接两条路线：
 

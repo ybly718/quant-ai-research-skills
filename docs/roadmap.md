@@ -1,6 +1,11 @@
 # Development roadmap
 
-## Available in 0.1.0
+## Available in 0.2.0
+
+- A private research library with source verification, bounded evidence review, Zotero handoff and Obsidian recovery.
+- A searchable [prompt guide](prompts.zh-CN.md) covering seven modules, a display layout for PDF reading and independent reproduction checks.
+
+## Introduced in 0.1.0
 
 - Six interoperable instruction packages with reading and research contracts.
 - A bounded local execution helper, evidence-integrity checker and PDF builder.

@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>科研 Skills 调用速查 · 量化与 AI</title>
+<style>
+:root{color-scheme:light;--ink:#162f45;--sub:#50647a;--accent:#00675f;--line:#d5e0e6;--tint:#e1f2ee;--page:#f0f4f7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+button,input,textarea,select{font:inherit;color:inherit}
+a{color:inherit}
+button{border:0;background:none;cursor:pointer;padding:0}
+button:disabled{cursor:default;color:#768896}
+button:hover:not(:disabled),.repo:hover{color:var(--accent)}
+:focus-visible{outline:3px solid #12817b;outline-offset:3px}
+svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.frame{max-width:1220px;padding:0 38px;margin:auto}
+header{display:flex;align-items:center;gap:15px;padding:36px 0 27px}
+header svg.logo{width:47px;height:47px}
+h1{font-size:clamp(20px,2.1vw,27px);line-height:1.3;font-weight:680;margin:0;letter-spacing:-.03em}
+header p{font-size:14px;margin:2px 0 0;color:var(--sub)}
+.repo{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:570;margin-left:auto;text-decoration:none}
+.shell{display:grid;grid-template-columns:285px minmax(0,1fr);min-height:648px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white;box-shadow:0 10px 33px #22406908}
+aside{background:#f9fbfc;border-right:1px solid var(--line);padding:22px 16px}
+.find{display:flex;align-items:center;gap:8px;background:white;border:1px solid #c8d5de;padding:8px 10px;border-radius:8px;color:var(--sub)}
+.find:focus-within{border-color:var(--accent);outline:2px solid #c7ebe4}
+input[type=search]{border:0;outline:0;background:transparent;width:100%;min-width:0;font-size:15px;color:var(--ink)}
+kbd{border:1px solid var(--line);border-radius:4px;padding:0 6px;font:13px/1.5 ui-monospace,monospace;background:#f6fafb;color:#546779}
+nav h2{font-size:13px;font-weight:530;color:var(--sub);margin:20px 11px 6px;display:flex;justify-content:space-between}
+nav h2 span{font-variant-numeric:tabular-nums}
+nav a{display:flex;align-items:center;padding:8px 12px;gap:10px;text-decoration:none;border-radius:7px;font-size:15px;line-height:1.7;margin:1px 0}
+nav a svg{color:#5d7282}
+nav a:hover{background:#edf3f6}
+nav a[aria-current=page]{background:var(--tint);color:#005c55;font-weight:620}
+nav a[aria-current=page] svg{color:var(--accent)}
+nav a[aria-current=page]:after{content:"";width:6px;height:6px;margin-left:auto;background:var(--accent);border-radius:50%}
+#smallnav{display:none}
+main{min-width:0;padding:36px clamp(25px,4vw,54px) 28px;display:flex;flex-direction:column}
+#location{display:flex;gap:8px;align-items:center;color:var(--sub);font-size:14px}
+#location b{color:var(--accent);font-weight:600}
+#location svg{width:13px}
+#location span{margin-left:auto;font-variant-numeric:tabular-nums}
+#title{font-size:clamp(28px,3vw,36px);letter-spacing:-.03em;line-height:1.3;margin:12px 0 6px;font-weight:690}
+#help{margin:0 0 24px;color:var(--sub);font-size:15px}
+.sheet{border:1px solid #c8d7df;border-radius:10px;display:flex;flex-direction:column;flex:1;min-height:310px}
+.name{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 20px;background:#f3f7f8;border-radius:10px 10px 0 0;border-bottom:1px solid var(--line)}
+code{font:600 16px/1.5 ui-monospace,"SFMono-Regular",Menlo,monospace;color:#005c55;overflow-wrap:anywhere}
+#copyName,#undo{display:flex;align-items:center;gap:6px;font-size:14px;flex-shrink:0;color:#405b70;padding:4px}
+#copyName svg,#undo svg{width:16px}
+#undo:disabled{color:#6c7e8a}
+#copyName:hover,#undo:hover:not(:disabled){color:var(--accent)}
+textarea{width:100%;flex:1 0 auto;min-height:250px;resize:vertical;border:0;outline:0;padding:17px 20px;background:white;line-height:1.92;font-size:16px;display:block;border-radius:0 0 10px 10px}
+.sheet:focus-within{border-color:#428480;box-shadow:0 0 0 2px #e0f1ed}
+textarea:focus-visible{outline:0}
+.edit{display:flex;align-items:center;gap:10px;color:var(--sub);font-size:13px;padding:4px 16px 10px}
+#undo{margin-left:auto}
+.bar{display:flex;align-items:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+#notice{flex:1;color:var(--sub);font-size:14px;line-height:1.65;min-width:145px}
+#notice.done{color:var(--accent);font-weight:600}
+button.primary{display:flex;align-items:center;justify-content:center;gap:9px;padding:12px 21px;color:white;background:var(--accent);border-radius:8px;font-size:16px;font-weight:600;min-height:48px}
+button.primary:hover:not(:disabled){background:#004e48;color:#fff}
+.short{font:13px ui-monospace,monospace;color:#d2eeeb}
+footer{color:var(--sub);display:flex;justify-content:space-between;gap:15px;align-items:center;padding:17px 3px 28px;font-size:13px}
+footer span:last-child{flex-shrink:0}
+#empty{color:var(--sub);padding:8px 10px;font-size:14px}
+#clear{margin-top:12px;color:var(--accent);text-decoration:underline}
+[hidden]{display:none!important}
+@media(max-width:900px){.frame{padding:0 20px}.shell{grid-template-columns:238px minmax(0,1fr)}main{padding:25px 22px}aside{padding:16px 10px}.name{padding:12px}textarea{padding:14px}#copyName{font-size:13px}.bar{gap:8px}.short{display:none}}
+@media(max-width:720px){.frame{padding:0 12px}header{padding:21px 3px 17px;gap:9px}header p{font-size:12px}header svg.logo{width:36px;height:36px}.repo{font-size:13px;gap:3px}.repo svg{width:14px}.shell{display:block;border-radius:12px;min-height:0}aside{padding:12px 14px;display:grid;gap:10px;border-right:0;border-bottom:1px solid var(--line)}nav,kbd{display:none}#smallnav{display:block;width:100%;font-size:16px;padding:9px 10px;border:1px solid #c8d5de;background:white;border-radius:8px}input[type=search]{font-size:16px}main{padding:18px 14px 20px}#location,#help{font-size:14px}#title{font-size:26px;margin-top:8px}#help{margin-bottom:15px}.name{padding:9px 12px}code{font-size:14px}#copyName{font-size:13px}#copyName svg{display:none}textarea{font-size:16px;line-height:1.7;min-height:218px;resize:none}.edit{padding:2px 12px 8px;font-size:12px}.bar{flex-direction:column;align-items:stretch;margin-top:13px}.primary{order:-1}#notice{font-size:13px;text-align:center}footer{display:block;padding:12px 4px 24px}footer span:last-child{display:none}}
+@media print{.frame{padding:0}aside,.bar,.edit,footer,.repo,#copyName{display:none}.shell{display:block;border:0;box-shadow:none}main{padding:0}.sheet,textarea{min-height:0}}
+</style>
+</head>
+<body>
+<div class="frame">
+<header>
+<svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="12" stroke="none" fill="#00675f"/><path d="M12 12h16l7 7v17H12zM28 12v8h7M12 31l7-7 5 4 6-6" stroke="white" stroke-width="2"/><circle cx="19" cy="24" r="2" fill="#fff" stroke="none"/><circle cx="24" cy="28" r="2" fill="#fff" stroke="none"/></svg>
+<div><h1>科研 Skills 调用速查</h1><p>量化与 AI 研究</p></div>
+<a class="repo" href="https://github.com/ybly718/quant-ai-research-skills" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+</header>
+<div class="shell">
+<aside>
+<label class="find"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="search" placeholder="搜索任务或 Skill" aria-label="搜索任务或 Skill" autocomplete="off"><kbd>/</kbd></label>
+<nav id="nav" aria-label="按任务选指令"></nav>
+<select id="smallnav" aria-label="选择任务"></select>
+<div id="empty" hidden>找不到匹配项。试试“精读”或“复现”。<br><button id="clear">清空搜索</button></div>
+</aside>
+<main>
+<div id="location"><b id="group"></b><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg>调用模板<span id="position"></span></div>
+<h2 id="title"></h2><p id="help"></p>
+<div class="sheet">
+<div class="name"><code id="skill"></code><button id="copyName"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h2"/></svg>复制调用名</button></div>
+<textarea id="body" spellcheck="false" aria-label="编辑指令正文"></textarea>
+<div class="edit"><span id="hint"></span><button id="undo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5v6h6M4 11a8 8 0 1 1 2 7"/></svg>还原模板</button></div>
+</div>
+<div class="bar"><div id="notice" role="status" aria-live="polite"></div><button class="primary" id="copy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 6V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h2"/></svg>复制完整指令<span class="short" id="shortcut"></span></button></div>
+<noscript>请打开 Markdown 版查看并复制指令。</noscript>
+</main>
+</div>
+<footer><span>可直接编辑正文。修改只在本页暂存，刷新后恢复原文。</span><span>7 个 Skills　·　11 条指令</span></footer>
+</div>
+<script type="application/json" id="prompts">@@PROMPTS@@</script>
+<script>
+"use strict";
+(()=>{
+const el=id=>document.getElementById(id);
+const items=JSON.parse(el("prompts").textContent);
+const drafts=new Map();
+const original=item=>item.text.slice(item.text.indexOf("\n")+1);
+const entry=id=>items.find(x=>x.id===id);
+const command=()=>active.skill+"\n"+el("body").value;
+const mobile=matchMedia("(max-width:720px)");
+const shortcut=/Mac|iPhone|iPad/.test(navigator.platform)?"⌘":"Ctrl";
+el("shortcut").textContent=shortcut+" ↵";
+let active=entry(location.hash.slice(1))||items[0];
+const icons={
+  read:"M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1v14",
+  auto:"M4 12h4l3-8 4 16 3-8h3M3 4h3M18 20h3",
+  maintain:"M4 12a8 8 0 1 1 2 5M4 6v6h6M9 12l2 2 5-5",
+  plan:"M5 4h5v5H5zM14 15h5v5h-5zM10 6h6v6M14 18H7v-6",
+  search:"M18 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M16 16l5 5",
+  study:"M5 3h10l4 4v14H5zM14 3v6h5M8 12h8M8 16h5",
+  pdf:"M5 3h14v18H5zM8 7h8M8 11h8M8 15h4M16 15v3",
+  experiment:"M8 3h8M10 3v7l-6 9q0 2 2 2h12q2 0 2-2l-6-9V3M8 14h8",
+  publish:"M14 5l5 5M4 20l5-1L21 7l-5-5L4 14zM13 20h8",
+  save:"M6 3h12v18l-6-5-6 5zM9 9h6M12 6v6",
+  recall:"M4 4h3v16H4zM10 4h3v16h-3zM16 6l3-1 3 14-3 1z"
+};
+function icon(id){
+  const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
+  svg.setAttribute("viewBox","0 0 24 24");svg.setAttribute("aria-hidden","true");
+  const path=document.createElementNS(svg.namespaceURI,"path");path.setAttribute("d",icons[id]);
+  svg.append(path);return svg;
+}
+function rows(){
+  const query=el("search").value.toLowerCase().trim().split(/\s+/);
+  return items.filter(x=>{
+    const text=[x.title,x.skill,x.tags,x.help,x.text,x.group].join(" ").toLowerCase();
+    return query.every(k=>text.includes(k));
+  });
+}
+function notice(message="",done=false){
+  el("notice").textContent=message||"粘贴到 Codex 对话框，附上相关材料。";
+  el("notice").classList.toggle("done",done);
+}
+function fit(){
+  const body=el("body");
+  body.style.height="0";
+  body.style.height=Math.max(210,body.scrollHeight+3)+"px";
+}
+function sync(){
+  const modified=el("body").value!==original(active);
+  if(modified)drafts.set(active.id,el("body").value);else drafts.delete(active.id);
+  el("undo").disabled=!modified;
+  el("hint").textContent=modified?"已修改 · 仅本页暂存":"可按需修改";
+  requestAnimationFrame(fit);
+}
+function show(){
+  el("manualCopy")?.remove();
+  const list=rows();
+  if(list.length&&!list.includes(active))active=list[0];
+  const nav=el("nav"),select=el("smallnav");
+  nav.replaceChildren();select.replaceChildren();
+  for(const group of ["组合流程","单项调用"]){
+    const entries=list.filter(x=>x.group===group);
+    if(!entries.length)continue;
+    const title=document.createElement("h2"),count=document.createElement("span");
+    count.textContent=entries.length;title.append(group,count);nav.append(title);
+    const opts=document.createElement("optgroup");opts.label=group;
+    for(const item of entries){
+      const link=document.createElement("a");
+      link.href="#"+item.id;link.dataset.key=item.id;
+      link.append(icon(item.id),item.title);
+      if(item===active)link.setAttribute("aria-current","page");
+      nav.append(link);opts.append(new Option(item.title,item.id,false,item===active));
+    }
+    select.append(opts);
+  }
+  select.hidden=!list.length;el("empty").hidden=!!list.length;
+  el("title").textContent=active.title;el("help").textContent=active.help;
+  el("group").textContent=active.group;el("skill").textContent=active.skill;
+  el("position").textContent=(items.indexOf(active)+1)+" / "+items.length;
+  el("body").value=drafts.get(active.id)??original(active);
+  notice(list.length?"":"没有搜索结果，编辑区仍保留上一条指令。");
+  sync();
+}
+function choose(id){
+  if(!entry(id))return;
+  if(location.hash!=="#"+id)location.hash=id;
+  else{active=entry(id);show();}
+}
+window.addEventListener("hashchange",()=>{
+  active=entry(location.hash.slice(1))||items[0];
+  if(!rows().includes(active))el("search").value="";
+  show();
+  if(!mobile.matches&&document.activeElement===document.body){
+    document.querySelector("nav a[aria-current]")?.focus({preventScroll:true});
+  }
+});
+el("smallnav").onchange=e=>choose(e.target.value);
+el("search").oninput=show;
+el("clear").onclick=()=>{el("search").value="";show();el("search").focus();};
+el("body").oninput=()=>{sync();notice();};
+el("undo").onclick=()=>{el("body").value=original(active);sync();notice("已还原当前模板。");};
+window.addEventListener("resize",fit);
+function fallback(text){
+  const t=document.createElement("textarea");
+  t.value=text;t.setAttribute("aria-label","手动复制指令");
+  t.style.cssText="position:fixed;top:0;left:0;width:2px;height:2px;min-height:0;opacity:0";
+  document.body.append(t);t.focus();t.select();
+  let copied=false;
+  try{copied=document.execCommand("copy");}catch(e){}
+  if(copied)t.remove();
+  else{
+    t.style.cssText="min-height:144px;border:2px solid #00675f;margin-top:14px";
+    document.querySelector("main").append(t);t.focus();t.select();
+    t.id="manualCopy";t.readOnly=true;
+    t.scrollIntoView({block:"nearest"});
+  }
+  return copied;
+}
+async function copy(nameOnly){
+  el("manualCopy")?.remove();
+  const value=nameOnly?active.skill:command();
+  const item=active;
+  let copied=false;
+  try{
+    if(navigator.clipboard?.writeText){await navigator.clipboard.writeText(value);copied=true;}
+  }catch(e){}
+  if(!copied)copied=fallback(value);
+  if(item!==active)return;
+  if(copied)notice(nameOnly?"调用名已复制。":"完整指令已复制，可粘贴到 Codex。",true);
+  else notice("已选中内容。请按 "+shortcut+" + C 或长按复制。");
+}
+el("copy").onclick=()=>copy(false);
+el("copyName").onclick=()=>copy(true);
+window.addEventListener("keydown",e=>{
+  if(e.isComposing)return;
+  if((e.metaKey||e.ctrlKey)&&e.key==="Enter"){e.preventDefault();copy(false);return;}
+  if(e.key==="/"&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)){
+    e.preventDefault();el("search").focus();el("search").select();
+  }
+  if(e.target===el("search")&&e.key==="Escape"){e.preventDefault();el("clear").click();}
+  if(e.target===el("search")&&e.key==="Enter"&&rows().length){e.preventDefault();el("body").focus();}
+});
+show();
+})();
+</script>
+</body>
+</html>

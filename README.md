@@ -1,6 +1,6 @@
 # Quant & AI Research Skills
 
-[中文](README.zh-CN.md) · [Reading workflow](docs/reading-workflow.md) · [Research workflow](docs/research-workflow.md) · [Research library](docs/library-workflow.md) · [Benchmark](benchmarks/v1/README.md)
+[中文](README.zh-CN.md) · [Copyable prompts](docs/prompts.zh-CN.md) · [Reading workflow](docs/reading-workflow.md) · [Research workflow](docs/research-workflow.md) · [Research library](docs/library-workflow.md) · [Benchmark](benchmarks/v1/README.md)
 
 Agent skills for evidence-grounded paper reading and bounded research in quantitative finance and AI. Instructions are Chinese-first; the research contracts and Python helpers are portable.
 
@@ -42,6 +42,8 @@ For another agent that supports `SKILL.md`, install the seven sibling directorie
 To add only the library to an existing setup, use `python3 scripts/install.py --only research-library`. See the [local example and acceptance policy](docs/library-workflow.md). The library uses PyMuPDF for source verification. Keep private vaults outside this repository.
 
 ## Use
+
+Start with [11 Chinese prompts for seven skills](docs/prompts.zh-CN.md). Paste one block into a Codex chat with your research question and materials. To create a searchable offline page with editable prompts, run `python3 scripts/build_prompt_guide.py --output work/prompts.html` and open the resulting file. The page works locally and only copies text.
 
 ```text
 Use $research-paper-study to study this paper. Explain the method, compare the

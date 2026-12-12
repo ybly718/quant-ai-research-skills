@@ -18,6 +18,8 @@ import retrieve
 import support
 import vault
 import zotero
+sys.path.insert(0, str(ROOT / "examples/library-recheck"))
+import recheck
 
 
 def asset(f):
@@ -294,6 +296,38 @@ class Library(unittest.TestCase):
         hits[0]["hits"][0]["text"] = "altered summary"
         with self.assertRaisesRegex(ValueError, "stale hit"):
             support.packet(self.root, hits)
+
+    def test_linked_review_retrieves_only_sibling_cards(self):
+        self.add()
+        engine = retrieve.Search(vault.checked(self.root)[0])
+        rows = engine.batch(["EX01"])
+        raw = deepcopy(rows)
+        raw[0]["hits"] = raw[0]["hits"][:1]
+        self.assertEqual(recheck.follow(engine, raw)[0]["hits"], rows[0]["hits"])
+        self.assertEqual(len(raw[0]["hits"]), 1)
+        self.assertEqual(recheck.follow(engine, engine.batch([""]))[0]["hits"], [])
+        raw[0]["hits"] *= 4
+        with self.assertRaisesRegex(ValueError, "three-hit"):
+            recheck.follow(engine, raw)
+
+    def test_linked_review_rejects_stale_packet_and_self_review(self):
+        self.add()
+        args = [str(self.root), "EX01"]
+        out = recheck.run(args)
+        self.assertEqual({p["key"] for p in out["questions"]["Q01"]["passages"]},
+                         {"EX01:result", "EX01:check", "EX01:method"})
+        review = self.folder / "review.json"
+        review_args = [*args, "--review", str(review)]
+        decision = dict(producer="a", reviewer="b", batch_sha256=out["batch_sha256"],
+                        decisions={"Q01": dict(verdict="supported", cite=["EX01:result"], answer="Example")})
+        review.write_text(json.dumps(decision))
+        self.assertEqual(recheck.run(review_args)[0]["citations"][0]["key"], "EX01:result")
+        with self.assertRaisesRegex(ValueError, "wrong review batch"):
+            recheck.run([str(self.root), "Changed question", "--review", str(review)])
+        decision["reviewer"] = "a"
+        review.write_text(json.dumps(decision))
+        with self.assertRaisesRegex(ValueError, "self review"):
+            recheck.run(review_args)
 
     def test_attribution_and_private_zotero_export(self):
         self.add()

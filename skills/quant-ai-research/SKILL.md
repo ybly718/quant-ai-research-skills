@@ -32,6 +32,10 @@ description: 为量化与 AI 科研组织从选题、检索、论文精读、实
 
 ## 一次研究如何保持连续
 
+遇到公开复现争议，可先按[仓库反馈核查](../research-literature/references/repository-evidence.md)提取可检验的分歧，再按[复现与盲审](../research-experiments/references/paired-audit.md)做最小反例、配对实验和裁决。将能跨项目复用的检查留给后续研究，保留原案例的适用边界。
+
+研究中可按需查[科研知识卡](references/experiment-memory.md)或当前项目的 `output/research_experience/cards.md`。每张卡都可以单独借鉴、改写或跳过，研究路径由当前问题决定。
+
 1. 先找当前目录规范、原始输入、既有成果、执行入口和状态；复用真实材料。以当前文件与外部状态为准，旧聊天中的完成陈述用于定位证据。
 2. 建立或接续一个研究目录。读取 [阶段契约](references/contracts.md)，只生成本任务用得上的文件。`workflow.json` 记录当前阶段、依赖、交付证据和下次入口；它是索引，不代替工具日志。
 3. 阅读 [领域核查](references/domain-checks.md) 中适用的一支：量化检查数据时点与评价含义；AI 检查任务、信息流和训练/评价口径。交叉论文同时使用两支，统计或理论论文使用变量单位与推导代替网络张量。
