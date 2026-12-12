@@ -7,7 +7,8 @@ from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = ('quant-ai-research', 'research-literature', 'research-paper-study',
-            'research-experiments', 'research-publication', 'paper-study-pdf')
+            'research-experiments', 'research-publication', 'paper-study-pdf',
+            'research-library')
 
 
 def validate(root=ROOT):

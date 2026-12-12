@@ -46,3 +46,7 @@ python3 examples/bounded-experiment/run_demo.py --work-dir work/demo
 ## 研究交付
 
 保留 `protocol.json`、`runs.jsonl`、原始输出、失败与修复、`results/metrics.json`、`research.md`、`evidence.json`、`review.json` 和唯一复跑入口。分析给出真实分母、效应及不确定性。使用最终测试反馈修改后的研究进入新的探索分支。
+
+## 从已有论文发起实验
+
+先用 [research-library](library-workflow.md) 找到方法页，打开原文和局部核查。标明哪些假设仍需检验，先冻结共同样本、基线、指标和反驳条件。交付后登记真实采用的证据及新产物的摘要。负结果与失败记录同样保留。

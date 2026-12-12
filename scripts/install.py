@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the six sibling packages after a complete, non-destructive preflight."""
+"""Install the selected sibling packages after a complete, non-destructive preflight."""
 import argparse
 import hashlib
 import json
@@ -10,7 +10,8 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGES = ('quant-ai-research', 'research-literature', 'research-paper-study',
-            'research-experiments', 'research-publication', 'paper-study-pdf')
+            'research-experiments', 'research-publication', 'paper-study-pdf',
+            'research-library')
 
 
 def manifest(directory):
@@ -25,10 +26,12 @@ def manifest(directory):
     return files
 
 
-def install(target, dry_run=False):
+def install(target, dry_run=False, only=None):
     target = Path(target).expanduser().absolute()
     plans = []
-    for name in PACKAGES:
+    if only is not None and only not in PACKAGES:
+        raise ValueError('Unknown package: ' + str(only))
+    for name in ((only,) if only else PACKAGES):
         source, destination = ROOT / 'skills' / name, target / name
         expected = manifest(source)
         if not expected or 'SKILL.md' not in expected:
@@ -62,9 +65,10 @@ def main():
     default = Path(os.environ.get('CODEX_HOME', str(Path.home() / '.codex'))) / 'skills'
     parser.add_argument('--target', type=Path, default=default)
     parser.add_argument('--dry-run', action='store_true')
+    parser.add_argument('--only', choices=PACKAGES, help='Install one independent package')
     args = parser.parse_args()
     try:
-        print(json.dumps(install(args.target, args.dry_run), ensure_ascii=False, indent=2))
+        print(json.dumps(install(args.target, args.dry_run, args.only), ensure_ascii=False, indent=2))
     except (OSError, ValueError) as exc:
         parser.exit(1, str(exc) + '\n')
 

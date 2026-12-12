@@ -42,3 +42,7 @@ python3 skills/paper-study-pdf/scripts/build_reading_pdf.py \
 允许独立审阅agent复核核心结论。
 最后给出可迁移机制、数据需求和一个可证伪问题。
 ```
+
+## 精读后的入库
+
+用户希望保留论文时，用 [research-library](library-workflow.md) 查重并复核。交接原文、版本、机制、同表结果、最小核查、局限和可证伪问题。完整合订本核验后进入核心精读。本人已读由用户确认。

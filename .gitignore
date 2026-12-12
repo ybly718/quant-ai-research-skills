@@ -15,3 +15,8 @@ build/
 *.out
 *.fls
 *.fdb_latexmk
+
+# Keep personal research vaults outside version control.
+论文知识库/
+.research/
+.obsidian/

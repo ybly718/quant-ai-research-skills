@@ -1,0 +1,6 @@
+interface:
+  display_name: "量化与 AI 论文知识库"
+  short_description: "筛选值得精读的论文，连接 Zotero、Obsidian 与可复核的实验记录"
+  default_prompt: "使用 $research-library 整理这篇论文，判定是否值得精读和保留，核对证据并给出下次研究入口。"
+policy:
+  allow_implicit_invocation: true
