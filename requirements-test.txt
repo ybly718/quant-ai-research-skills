@@ -1,0 +1,2 @@
+# Version used for the local release checks; also used in CI.
+PyMuPDF==1.25.5

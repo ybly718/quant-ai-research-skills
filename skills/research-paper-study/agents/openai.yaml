@@ -1,0 +1,6 @@
+interface:
+  display_name: "量化与 AI 论文精读"
+  short_description: "从原文与作者代码讲清公式、维度和实验，交付中文译文与原文合订材料"
+  default_prompt: "使用 $research-paper-study 精读这篇论文，核对作者实现并交付中文阅读材料及原文。"
+policy:
+  allow_implicit_invocation: true

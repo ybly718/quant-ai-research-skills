@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研实验"
+  short_description: "用于量化与 AI 研究的协议冻结、基线复现、自主运行与统计分析"
+  default_prompt: "用 $research-experiments 冻结研究协议，复现基线并按预算运行比较实验。"
+policy:
+  allow_implicit_invocation: true

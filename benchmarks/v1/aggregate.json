@@ -1,0 +1,7718 @@
+{
+  "schema_version": 1,
+  "blind_version": "v1",
+  "status": "primary_complete_review_pending",
+  "score_policy": "Original independent J1/J2 arithmetic means always define the primary analysis; reconciliation/consensus can only be a separate sensitivity analysis, never overwrite original scores",
+  "scope": "These 10 purposively selected papers under frozen inputs/model; not a population estimate",
+  "views": [
+    {
+      "view_id": "Vf105ed840a47002753d63889",
+      "paper": "P21",
+      "group": "publication",
+      "run_id": "R447db0a988ac39880e7879cd",
+      "condition": "publication-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "Vbf281ae22ba51828e74ed1a8",
+      "paper": "P12",
+      "group": "literature",
+      "run_id": "Ra4e48c2eb91b60a399332993",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        11,
+        11
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 2.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V01cc7f9b9f30626ae003a7b4",
+      "paper": "P18",
+      "group": "literature",
+      "run_id": "Rbdbaa6cb3b5e672e76df49aa",
+      "condition": "baseline",
+      "judge_raw": [
+        11,
+        12
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 2.5,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V9b9216ae4fca67e72c02f656",
+      "paper": "P25",
+      "group": "reading",
+      "run_id": "Re85c34fe35ad5e234a74f3c3",
+      "condition": "reading-only",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V6fc1084557b58022e52b53ae",
+      "paper": "P18",
+      "group": "literature",
+      "run_id": "R5a0ba01b22f83465590f7615",
+      "condition": "full",
+      "judge_raw": [
+        14,
+        14
+      ],
+      "raw_mean": 14.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "L1": 3.5,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Va21c4e080c60f013eea22b96",
+      "paper": "P25",
+      "group": "orchestration",
+      "run_id": "R760113cab60ebd3aca6fc18f",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vdbe3e0741d0c9832497ccfa3",
+      "paper": "P18",
+      "group": "reading",
+      "run_id": "R9c408b68c6c5f7a1ddb273ed",
+      "condition": "reading-only",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V29e352c9276b9886f86b0d38",
+      "paper": "P30",
+      "group": "publication",
+      "run_id": "R47a087b0768f76bbce3fe024",
+      "condition": "publication-only",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "Ve4070e084aaf1e288902becf",
+      "paper": "P18",
+      "group": "orchestration",
+      "run_id": "R1882cd69c5dda74243bd4904",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V2b33f10db547fbbad57aca81",
+      "paper": "P12",
+      "group": "reading",
+      "run_id": "R445b3e5ea8f283126eeef1ea",
+      "condition": "baseline",
+      "judge_raw": [
+        17,
+        19
+      ],
+      "raw_mean": 18.0,
+      "normalized_mean": 90.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "Vcf3c1e8b6096016bb295c634",
+      "paper": "P05",
+      "group": "orchestration",
+      "run_id": "R16c9c7ce514369638c13efcc",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V85bb4a4356fc721bc9cbbe89",
+      "paper": "P32",
+      "group": "experiment",
+      "run_id": "Ra407c55316c7df3391846f93",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Vcff3d0d8c10df7d26e42722d",
+      "paper": "P18",
+      "group": "publication",
+      "run_id": "R562184e0b2b49baee216679e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "Vb97347a3ccc68f1cfa02a823",
+      "paper": "P30",
+      "group": "experiment",
+      "run_id": "R3607cd194fce23e58260a6f8",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Vd670d6798530d6cc7ce51eac",
+      "paper": "P13",
+      "group": "reading",
+      "run_id": "Ra087b3e76053421c57c6e9c6",
+      "condition": "baseline",
+      "judge_raw": [
+        15,
+        17
+      ],
+      "raw_mean": 16.0,
+      "normalized_mean": 80.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.0,
+        "R3": 3.5,
+        "R4": 3.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V2ceac819afaa800b0b236ddc",
+      "paper": "P13",
+      "group": "publication",
+      "run_id": "R7cdcb86540148bb121b85d41",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V8b77904cab0278a440ef973a",
+      "paper": "P12",
+      "group": "literature",
+      "run_id": "R445b3e5ea8f283126eeef1ea",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "Vca849f421b9408eb19df98ea",
+      "paper": "P12",
+      "group": "publication",
+      "run_id": "R0c2a6c669cd9a70a3e25266e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        23,
+        23
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Vc18add5aadf1bb5d42be23b2",
+      "paper": "P01",
+      "group": "experiment",
+      "run_id": "Rac4d8ae42e364a35acaf7aba",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V6b80c874653f0ac095062de6",
+      "paper": "P21",
+      "group": "publication",
+      "run_id": "R7c5f5dc852132bbe3576f366",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "Vcb178cac9a4e12e82fe58a51",
+      "paper": "P30",
+      "group": "reading",
+      "run_id": "Rc4a14d578f2c800eaa502ad1",
+      "condition": "baseline",
+      "judge_raw": [
+        18,
+        18
+      ],
+      "raw_mean": 18.0,
+      "normalized_mean": 90.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 3.5,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "Vdc1d9e0f1c2cb425613a5a27",
+      "paper": "P30",
+      "group": "literature",
+      "run_id": "R6480acc4734338569b8f7c9c",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Vc95de0e0d26988c01ab72427",
+      "paper": "P10",
+      "group": "orchestration",
+      "run_id": "Reac0b34e7e1585bbda52b02f",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V46d082c5a8e87e7f18fa5ce9",
+      "paper": "P13",
+      "group": "reading",
+      "run_id": "Radd6f7493c9bec0fb09da2ee",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        18,
+        18
+      ],
+      "raw_mean": 18.0,
+      "normalized_mean": 90.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 3.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V433bc08abd815b521906416b",
+      "paper": "P21",
+      "group": "experiment",
+      "run_id": "R7c5f5dc852132bbe3576f366",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V7dc905aa20e8406aec6c9766",
+      "paper": "P25",
+      "group": "orchestration",
+      "run_id": "R214b2c3ed9746f742d74f8f6",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V4fa2fea7d96aafa58e34430d",
+      "paper": "P05",
+      "group": "experiment",
+      "run_id": "R16c9c7ce514369638c13efcc",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V766d129785231773df89af8d",
+      "paper": "P21",
+      "group": "literature",
+      "run_id": "R8c8c662b6ef54fac825390e7",
+      "condition": "baseline",
+      "judge_raw": [
+        11,
+        12
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V0404c4a0725ad48f61a5b05e",
+      "paper": "P21",
+      "group": "orchestration",
+      "run_id": "Rb2aa5bcd44c5054a3fa8fc38",
+      "condition": "full",
+      "judge_raw": [
+        11,
+        15
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.5,
+        "O2": 2.5,
+        "O3": 3.5,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "Ved66ba69aeaa4e69607129c8",
+      "paper": "P32",
+      "group": "experiment",
+      "run_id": "Rc157b0145ebad03d557fec09",
+      "condition": "experiment-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V39adcaca38fe34d189c9205c",
+      "paper": "P12",
+      "group": "reading",
+      "run_id": "R26ab9b1c761fb5f0bd0a6d6d",
+      "condition": "reading-only",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Vf1c4759e06a745a4455d8c72",
+      "paper": "P25",
+      "group": "experiment",
+      "run_id": "R214b2c3ed9746f742d74f8f6",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "V58a959eda649ad9a8e55970a",
+      "paper": "P10",
+      "group": "reading",
+      "run_id": "Ra8ed493b23d604aa88245a7f",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        17,
+        20
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 3.5,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Ve2cc94b6b0e8937333a6af84",
+      "paper": "P32",
+      "group": "experiment",
+      "run_id": "R10ee7cdc2dbebc92a73e0e69",
+      "condition": "baseline",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Vaf704321602024f4e09e8147",
+      "paper": "P05",
+      "group": "reading",
+      "run_id": "R811aeeb66541e0a7ddc2e24b",
+      "condition": "reading-only",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V8c42a4a327c6f1b60a182f99",
+      "paper": "P30",
+      "group": "experiment",
+      "run_id": "Rc4a14d578f2c800eaa502ad1",
+      "condition": "baseline",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 3.5,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V6f0521e7cba4a206a31cb0b7",
+      "paper": "P25",
+      "group": "orchestration",
+      "run_id": "R97b0a5043738edbfcc22d59a",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vc7e9728a9588871d29275be5",
+      "paper": "P25",
+      "group": "experiment",
+      "run_id": "R42ba9989c431c8cbc50e365a",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V94f3f6ef0a828b29124e6776",
+      "paper": "P30",
+      "group": "orchestration",
+      "run_id": "R9c54b225ffc7717b6c7c0e19",
+      "condition": "full",
+      "judge_raw": [
+        12,
+        14
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V35ed4217a07932b37f0a0855",
+      "paper": "P01",
+      "group": "literature",
+      "run_id": "R5b8a456c6a50209bba6f2c2e",
+      "condition": "literature-only",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V074f0971be7c48f120d95ae7",
+      "paper": "P21",
+      "group": "publication",
+      "run_id": "R59edadbfc483f38b577bb352",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        20,
+        21
+      ],
+      "raw_mean": 20.5,
+      "normalized_mean": 85.41666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 3.5,
+        "P4": 3.5,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V7660336a58ee0e0932b7f5f2",
+      "paper": "P12",
+      "group": "experiment",
+      "run_id": "R58e14a5408f0d0c8ba18d1f6",
+      "condition": "experiment-only",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Va54a93d8316cc708fe8e216c",
+      "paper": "P32",
+      "group": "literature",
+      "run_id": "R86df726fc2c8609fd650ebe6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        11,
+        11
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "Veecc29c47f42983f383502dc",
+      "paper": "P05",
+      "group": "orchestration",
+      "run_id": "R4c7c60b5d09747c30e7ec459",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        15
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "O1": 3.5,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V0727fe81c855b107045e6f96",
+      "paper": "P13",
+      "group": "reading",
+      "run_id": "Re18a02ebc4c2798fa788c143",
+      "condition": "full",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Vc20d3a439350b832268d1e23",
+      "paper": "P05",
+      "group": "reading",
+      "run_id": "R89eb7ae548a3f6ff6c27d985",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        17,
+        19
+      ],
+      "raw_mean": 18.0,
+      "normalized_mean": 90.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V25aae978050b897cf4e633f4",
+      "paper": "P25",
+      "group": "orchestration",
+      "run_id": "R42ba9989c431c8cbc50e365a",
+      "condition": "full",
+      "judge_raw": [
+        15,
+        14
+      ],
+      "raw_mean": 14.5,
+      "normalized_mean": 90.625,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.5,
+        "O3": 4.0,
+        "O4": 4.0
+      }
+    },
+    {
+      "view_id": "V5b35f8de31bdf2a51e9121f3",
+      "paper": "P25",
+      "group": "publication",
+      "run_id": "R1920c43a955482734b75497a",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 3.5,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Vda1649b770b1095c02318313",
+      "paper": "P25",
+      "group": "reading",
+      "run_id": "R214b2c3ed9746f742d74f8f6",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        17,
+        20
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V72aec70c33afb7c1feb47552",
+      "paper": "P30",
+      "group": "reading",
+      "run_id": "R9c54b225ffc7717b6c7c0e19",
+      "condition": "full",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V61437cda6d8944874755b2aa",
+      "paper": "P32",
+      "group": "orchestration",
+      "run_id": "R10ee7cdc2dbebc92a73e0e69",
+      "condition": "baseline",
+      "judge_raw": [
+        11,
+        13
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 2.5,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "V8a1c90cb677d6b838260ef38",
+      "paper": "P01",
+      "group": "publication",
+      "run_id": "Ra91e9316723cab96675abddf",
+      "condition": "full",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V95015907b6afead6da2db6ae",
+      "paper": "P21",
+      "group": "reading",
+      "run_id": "R6de5d461f2fcc43b0a53b3ab",
+      "condition": "reading-only",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 3.5,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V2b34b4e78f124e2f6dc8af70",
+      "paper": "P05",
+      "group": "publication",
+      "run_id": "R89eb7ae548a3f6ff6c27d985",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "V35f89f726012cc6e21137761",
+      "paper": "P01",
+      "group": "literature",
+      "run_id": "Raf6b280cc5d0a4c5c03277ee",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "Vee949dcbb965c818cec5018b",
+      "paper": "P30",
+      "group": "orchestration",
+      "run_id": "R6480acc4734338569b8f7c9c",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        10,
+        14
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 2.5,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vfe5612ee843e9ff2b2fe9a93",
+      "paper": "P13",
+      "group": "literature",
+      "run_id": "R0dc81bef92ce093a2d94184e",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V0fd2c5633a18051c9768edb8",
+      "paper": "P12",
+      "group": "reading",
+      "run_id": "R812346dd2a46669e00a86bb0",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        17,
+        19
+      ],
+      "raw_mean": 18.0,
+      "normalized_mean": 90.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 3.5,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V01f0056e5da854a182d37c6f",
+      "paper": "P01",
+      "group": "publication",
+      "run_id": "Raed728d5df92a73c80b6799c",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V85e6ec38bf57c2217291973d",
+      "paper": "P05",
+      "group": "publication",
+      "run_id": "R4f9f8f4b55076541db1b3029",
+      "condition": "baseline",
+      "judge_raw": [
+        19,
+        22
+      ],
+      "raw_mean": 20.5,
+      "normalized_mean": 85.41666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "V9bf49d378588e7d1309960e1",
+      "paper": "P25",
+      "group": "literature",
+      "run_id": "R97b0a5043738edbfcc22d59a",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        11,
+        11
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V6a3e22f1e9f8c58a11f564c4",
+      "paper": "P01",
+      "group": "literature",
+      "run_id": "Rac4d8ae42e364a35acaf7aba",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        11,
+        12
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "V32c5f8b1689285eb495d902c",
+      "paper": "P10",
+      "group": "publication",
+      "run_id": "Ra8ed493b23d604aa88245a7f",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V95f051b2b69c5f1cd4a79d26",
+      "paper": "P05",
+      "group": "publication",
+      "run_id": "R3fb45728274264c8f6f976ee",
+      "condition": "publication-only",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "Vb973f67664294ee7aa789367",
+      "paper": "P21",
+      "group": "orchestration",
+      "run_id": "R59edadbfc483f38b577bb352",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        11,
+        14
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.5,
+        "O2": 2.5,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V050f918c7a5a68da48a04e37",
+      "paper": "P32",
+      "group": "orchestration",
+      "run_id": "Ra407c55316c7df3391846f93",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        14,
+        15
+      ],
+      "raw_mean": 14.5,
+      "normalized_mean": 90.625,
+      "item_means": {
+        "O1": 3.5,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 4.0
+      }
+    },
+    {
+      "view_id": "V722927cd609ab3efd1069609",
+      "paper": "P30",
+      "group": "experiment",
+      "run_id": "R6480acc4734338569b8f7c9c",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V84b6903037beae5e38e7f5fd",
+      "paper": "P25",
+      "group": "literature",
+      "run_id": "R1920c43a955482734b75497a",
+      "condition": "baseline",
+      "judge_raw": [
+        11,
+        12
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "Vd6a403dc47be1f67c4ac9e34",
+      "paper": "P01",
+      "group": "publication",
+      "run_id": "Rec5caf99cb7589f51741e162",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 3.5,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V6694574533df756f9ffdb519",
+      "paper": "P30",
+      "group": "experiment",
+      "run_id": "R9c54b225ffc7717b6c7c0e19",
+      "condition": "full",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Vfcc549cb0fb651e9cf9b5826",
+      "paper": "P12",
+      "group": "experiment",
+      "run_id": "Ra4e48c2eb91b60a399332993",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V3497961462cf756668c7833a",
+      "paper": "P21",
+      "group": "publication",
+      "run_id": "Rfc7a2edf137c354eacc61b55",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V05c5b4bc62bb65a1f37e9a1a",
+      "paper": "P01",
+      "group": "experiment",
+      "run_id": "Raed728d5df92a73c80b6799c",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Va795c278bb74f245c4e62137",
+      "paper": "P01",
+      "group": "reading",
+      "run_id": "Rec5caf99cb7589f51741e162",
+      "condition": "baseline",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V74b353d3038c0f9b9023dd26",
+      "paper": "P25",
+      "group": "experiment",
+      "run_id": "R2adbafed763b4c5ce7d659ba",
+      "condition": "experiment-only",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "V0fe43bccaab42cf5312903ed",
+      "paper": "P05",
+      "group": "literature",
+      "run_id": "Rf7b0335585963a9e827cc501",
+      "condition": "full",
+      "judge_raw": [
+        14,
+        15
+      ],
+      "raw_mean": 14.5,
+      "normalized_mean": 90.625,
+      "item_means": {
+        "L1": 3.5,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Vd5bd5a6d134f42cc2a9d3304",
+      "paper": "P01",
+      "group": "reading",
+      "run_id": "Raed728d5df92a73c80b6799c",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V9ff1af1b96cafaa4a8331cb3",
+      "paper": "P18",
+      "group": "reading",
+      "run_id": "Rbdbaa6cb3b5e672e76df49aa",
+      "condition": "baseline",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V898361f2f8296e460e80a409",
+      "paper": "P13",
+      "group": "literature",
+      "run_id": "Re18a02ebc4c2798fa788c143",
+      "condition": "full",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Va1f6acb00bcf50e0a6ee97a1",
+      "paper": "P30",
+      "group": "literature",
+      "run_id": "R94090bbaef9d13bc09cafd22",
+      "condition": "literature-only",
+      "judge_raw": [
+        15,
+        16
+      ],
+      "raw_mean": 15.5,
+      "normalized_mean": 96.875,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.5,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V4e1ad519fd9cb1676d7316d7",
+      "paper": "P05",
+      "group": "literature",
+      "run_id": "R16c9c7ce514369638c13efcc",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        12,
+        14
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "Ve41f714758bcc89d4fb420af",
+      "paper": "P10",
+      "group": "experiment",
+      "run_id": "Ra8ed493b23d604aa88245a7f",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V5e07b9a63dbd7402908404e8",
+      "paper": "P18",
+      "group": "experiment",
+      "run_id": "R33af5801ecd6ea691332693b",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V1e1b548a65fb15e1d581fb8c",
+      "paper": "P30",
+      "group": "experiment",
+      "run_id": "Rca101ee2d705f7d8a77bc196",
+      "condition": "experiment-only",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V7c24e3b977bf16e5cd5b542c",
+      "paper": "P32",
+      "group": "experiment",
+      "run_id": "R86df726fc2c8609fd650ebe6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        23,
+        23
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V25ff8bef5f0f306bada42332",
+      "paper": "P13",
+      "group": "reading",
+      "run_id": "Rd59ef04e526ffcfc9a6fda87",
+      "condition": "reading-only",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V1ae6f640fe9280517eaccd28",
+      "paper": "P05",
+      "group": "publication",
+      "run_id": "R16c9c7ce514369638c13efcc",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V898c6bc744f1e23dbd3e0105",
+      "paper": "P13",
+      "group": "literature",
+      "run_id": "Radd6f7493c9bec0fb09da2ee",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 2.5,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "V1a455f8bb2b0487242258864",
+      "paper": "P32",
+      "group": "reading",
+      "run_id": "R86df726fc2c8609fd650ebe6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        18,
+        19
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 3.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V511efa74d4718c65cd2eb397",
+      "paper": "P01",
+      "group": "publication",
+      "run_id": "Raf6b280cc5d0a4c5c03277ee",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V5ec3ba6fdfe3f8526f37794e",
+      "paper": "P05",
+      "group": "reading",
+      "run_id": "R4c7c60b5d09747c30e7ec459",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        18,
+        19
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 3.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V0759081a1ac783ecea11ff11",
+      "paper": "P32",
+      "group": "literature",
+      "run_id": "Rafc47cb1e81ac7ca89ce5c52",
+      "condition": "literature-only",
+      "judge_raw": [
+        14,
+        14
+      ],
+      "raw_mean": 14.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "L1": 3.5,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V5d5b00b0c8e431e70d795038",
+      "paper": "P12",
+      "group": "orchestration",
+      "run_id": "R812346dd2a46669e00a86bb0",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V57256f46d4a3f4b03466d92f",
+      "paper": "P01",
+      "group": "orchestration",
+      "run_id": "Raf6b280cc5d0a4c5c03277ee",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V0be9303dde13263cc436391a",
+      "paper": "P12",
+      "group": "publication",
+      "run_id": "R812346dd2a46669e00a86bb0",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        21,
+        21
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V96c573a745c55453d78278c5",
+      "paper": "P10",
+      "group": "orchestration",
+      "run_id": "Ra8ed493b23d604aa88245a7f",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.5,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V2da510c5d80fb1e7ca34ebd5",
+      "paper": "P10",
+      "group": "publication",
+      "run_id": "R11ce6ce9717073aa857551c5",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V18753934ab575091883f6b08",
+      "paper": "P21",
+      "group": "experiment",
+      "run_id": "Rfc7a2edf137c354eacc61b55",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Vade21c220ef666835be5601f",
+      "paper": "P21",
+      "group": "orchestration",
+      "run_id": "R8c8c662b6ef54fac825390e7",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V5f4550cec4625ad011852ef7",
+      "paper": "P18",
+      "group": "experiment",
+      "run_id": "R5a0ba01b22f83465590f7615",
+      "condition": "full",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Vc32c8990451569894660c43e",
+      "paper": "P18",
+      "group": "publication",
+      "run_id": "R5a0ba01b22f83465590f7615",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.5,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "Va2318477825ebac4e3fbbbad",
+      "paper": "P25",
+      "group": "literature",
+      "run_id": "R42ba9989c431c8cbc50e365a",
+      "condition": "full",
+      "judge_raw": [
+        12,
+        14
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "V51f210605fee167b94f90cf9",
+      "paper": "P05",
+      "group": "experiment",
+      "run_id": "Rda4d7a1577e8fa9d196aff7c",
+      "condition": "experiment-only",
+      "judge_raw": [
+        20,
+        24
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.5,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V574ef867aaf3c2fd1269f167",
+      "paper": "P25",
+      "group": "reading",
+      "run_id": "R1920c43a955482734b75497a",
+      "condition": "baseline",
+      "judge_raw": [
+        17,
+        19
+      ],
+      "raw_mean": 18.0,
+      "normalized_mean": 90.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 3.5,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Veeba574f6412f3ba723488cb",
+      "paper": "P05",
+      "group": "orchestration",
+      "run_id": "R89eb7ae548a3f6ff6c27d985",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V427883a447f2435940befe9a",
+      "paper": "P21",
+      "group": "literature",
+      "run_id": "R42fdd2d57fda85daf07a0de5",
+      "condition": "literature-only",
+      "judge_raw": [
+        14,
+        14
+      ],
+      "raw_mean": 14.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V4b9022005e2f6af787d238ff",
+      "paper": "P32",
+      "group": "reading",
+      "run_id": "Rbbed62d9b80e6f8fbfe31930",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        15,
+        17
+      ],
+      "raw_mean": 16.0,
+      "normalized_mean": 80.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 2.5,
+        "R4": 3.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "Vb52eb1249de052ed479e6e96",
+      "paper": "P30",
+      "group": "orchestration",
+      "run_id": "R3607cd194fce23e58260a6f8",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        11,
+        14
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V2741511c694f1199cf0f2887",
+      "paper": "P18",
+      "group": "literature",
+      "run_id": "R1882cd69c5dda74243bd4904",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V1271dcb494fa8bbb6565913a",
+      "paper": "P10",
+      "group": "experiment",
+      "run_id": "R11ce6ce9717073aa857551c5",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        20,
+        23
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 2.5,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Ve3f4eabe595a80ec48d06351",
+      "paper": "P21",
+      "group": "literature",
+      "run_id": "Rb2aa5bcd44c5054a3fa8fc38",
+      "condition": "full",
+      "judge_raw": [
+        13,
+        12
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 2.5,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V49ed67a45e79030bee197cfa",
+      "paper": "P12",
+      "group": "publication",
+      "run_id": "R445b3e5ea8f283126eeef1ea",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        21
+      ],
+      "raw_mean": 20.5,
+      "normalized_mean": 85.41666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 3.5,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "Vce997e6ca1f3ca4348d7b72b",
+      "paper": "P25",
+      "group": "publication",
+      "run_id": "Rac364e758e0dcd4e60385dac",
+      "condition": "publication-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "V87c8db3039cc1e6b0709111d",
+      "paper": "P01",
+      "group": "orchestration",
+      "run_id": "Rec5caf99cb7589f51741e162",
+      "condition": "baseline",
+      "judge_raw": [
+        10,
+        12
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 2.5,
+        "O3": 3.0,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "Vd2de22daea67d5005bd3ab61",
+      "paper": "P10",
+      "group": "experiment",
+      "run_id": "R9ba6bce90506fec3241fc75a",
+      "condition": "experiment-only",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Vb30b74c2d2c84327581988e4",
+      "paper": "P10",
+      "group": "experiment",
+      "run_id": "Reac0b34e7e1585bbda52b02f",
+      "condition": "baseline",
+      "judge_raw": [
+        19,
+        22
+      ],
+      "raw_mean": 20.5,
+      "normalized_mean": 85.41666666666667,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Va14f22d445e2822253f8f649",
+      "paper": "P18",
+      "group": "orchestration",
+      "run_id": "R33af5801ecd6ea691332693b",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vb579940f1c444e07c2b3f24b",
+      "paper": "P05",
+      "group": "experiment",
+      "run_id": "Rf7b0335585963a9e827cc501",
+      "condition": "full",
+      "judge_raw": [
+        20,
+        24
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.5,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V4c61910384cda267c5f98d21",
+      "paper": "P13",
+      "group": "orchestration",
+      "run_id": "Re18a02ebc4c2798fa788c143",
+      "condition": "full",
+      "judge_raw": [
+        13,
+        14
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "O1": 4.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vaa171d5c0994223f446034f0",
+      "paper": "P01",
+      "group": "orchestration",
+      "run_id": "Rac4d8ae42e364a35acaf7aba",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        10,
+        12
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 2.5,
+        "O3": 3.0,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "V099ce5437603a693d15c1cf6",
+      "paper": "P30",
+      "group": "literature",
+      "run_id": "Rc4a14d578f2c800eaa502ad1",
+      "condition": "baseline",
+      "judge_raw": [
+        11,
+        11
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V9d140970123ff21e78622acf",
+      "paper": "P18",
+      "group": "literature",
+      "run_id": "R5e5a2fb6a83e59ae3e982efe",
+      "condition": "literature-only",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V32a28b47d66a60de644487d1",
+      "paper": "P21",
+      "group": "literature",
+      "run_id": "R59edadbfc483f38b577bb352",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        10,
+        10
+      ],
+      "raw_mean": 10.0,
+      "normalized_mean": 62.5,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 2.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V0a0428760ec361eb1fda7c1f",
+      "paper": "P13",
+      "group": "experiment",
+      "run_id": "R977a5fbd0528db8c0f021c7b",
+      "condition": "experiment-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Veee92c7072076327dd6d6e3c",
+      "paper": "P32",
+      "group": "publication",
+      "run_id": "R86df726fc2c8609fd650ebe6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V0ab17943bd7f15cca7b97734",
+      "paper": "P10",
+      "group": "reading",
+      "run_id": "R5cc98b75f00ae2da15b7c0d6",
+      "condition": "full",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V44e5fbcfbfbfc6c0ecfa5337",
+      "paper": "P25",
+      "group": "publication",
+      "run_id": "R97b0a5043738edbfcc22d59a",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V66fd720ac6d4a75c6ec8173b",
+      "paper": "P21",
+      "group": "reading",
+      "run_id": "R59edadbfc483f38b577bb352",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 3.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Vec4da111e0940f2e03c5f507",
+      "paper": "P32",
+      "group": "experiment",
+      "run_id": "R14a99420bf1c5dd3d6f1a3f3",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        22
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V1c00d1507f7ac7ff91fd3d78",
+      "paper": "P21",
+      "group": "experiment",
+      "run_id": "Ra2fc3abeac3fe203a017e051",
+      "condition": "experiment-only",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V9f8351c691c6fb431b4030c4",
+      "paper": "P21",
+      "group": "reading",
+      "run_id": "R7c5f5dc852132bbe3576f366",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V132a41544e3e91897b351bc2",
+      "paper": "P12",
+      "group": "literature",
+      "run_id": "R0c2a6c669cd9a70a3e25266e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        11,
+        14
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 2.5,
+        "L3": 3.5,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "Vb36cc7fb41435604682e13d1",
+      "paper": "P05",
+      "group": "literature",
+      "run_id": "R4c7c60b5d09747c30e7ec459",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V5afde564fa1ea686736e278e",
+      "paper": "P05",
+      "group": "experiment",
+      "run_id": "R4f9f8f4b55076541db1b3029",
+      "condition": "baseline",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.5,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Vbd9a7a400c4b27cdf8af328b",
+      "paper": "P12",
+      "group": "orchestration",
+      "run_id": "R35da98b6329bbc55ca60a9da",
+      "condition": "full",
+      "judge_raw": [
+        12,
+        14
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 4.0,
+        "O3": 3.5,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "V29d367a8eedb273a3b489b22",
+      "paper": "P01",
+      "group": "reading",
+      "run_id": "Raf6b280cc5d0a4c5c03277ee",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        19,
+        17
+      ],
+      "raw_mean": 18.0,
+      "normalized_mean": 90.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 3.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Vc4d519529406962e3a83a795",
+      "paper": "P21",
+      "group": "reading",
+      "run_id": "Rb2aa5bcd44c5054a3fa8fc38",
+      "condition": "full",
+      "judge_raw": [
+        16,
+        14
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "R1": 2.5,
+        "R2": 3.0,
+        "R3": 3.5,
+        "R4": 3.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V7cabc757c8a71e46bc45dc55",
+      "paper": "P13",
+      "group": "experiment",
+      "run_id": "Radd6f7493c9bec0fb09da2ee",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Vde7a5e9b401a81b2646e2a8c",
+      "paper": "P10",
+      "group": "literature",
+      "run_id": "Rd977020fd3d7a4334a2321de",
+      "condition": "literature-only",
+      "judge_raw": [
+        16,
+        15
+      ],
+      "raw_mean": 15.5,
+      "normalized_mean": 96.875,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.5,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Vfc01da5b3fd780b0f3b3091c",
+      "paper": "P21",
+      "group": "publication",
+      "run_id": "Rb2aa5bcd44c5054a3fa8fc38",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V773006e4f586b36c498d36b6",
+      "paper": "P10",
+      "group": "literature",
+      "run_id": "R11ce6ce9717073aa857551c5",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        12,
+        14
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "V119eb0243b349ee6c4557ef4",
+      "paper": "P18",
+      "group": "orchestration",
+      "run_id": "R5a0ba01b22f83465590f7615",
+      "condition": "full",
+      "judge_raw": [
+        16,
+        16
+      ],
+      "raw_mean": 16.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "O1": 4.0,
+        "O2": 4.0,
+        "O3": 4.0,
+        "O4": 4.0
+      }
+    },
+    {
+      "view_id": "V8a35a34e9e31aded941f0ce6",
+      "paper": "P01",
+      "group": "experiment",
+      "run_id": "Ra29572737ae4f7108de681d1",
+      "condition": "experiment-only",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V7717b1f16738d3fbece0a8ae",
+      "paper": "P13",
+      "group": "experiment",
+      "run_id": "R0dc81bef92ce093a2d94184e",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "Vb7f9311575c578120378a3f0",
+      "paper": "P10",
+      "group": "publication",
+      "run_id": "R5cc98b75f00ae2da15b7c0d6",
+      "condition": "full",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V524253207370d42dedf1a8a4",
+      "paper": "P13",
+      "group": "orchestration",
+      "run_id": "R0dc81bef92ce093a2d94184e",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 4.0
+      }
+    },
+    {
+      "view_id": "V3e612dc5fc533d78e71bc5e3",
+      "paper": "P13",
+      "group": "orchestration",
+      "run_id": "Ra087b3e76053421c57c6e9c6",
+      "condition": "baseline",
+      "judge_raw": [
+        11,
+        12
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "V4dddff51015d823bc1f16587",
+      "paper": "P10",
+      "group": "experiment",
+      "run_id": "R630845a854df2fe0a8aa2f2f",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "Vba4a89f7490d716ce3a12a7a",
+      "paper": "P05",
+      "group": "orchestration",
+      "run_id": "R4f9f8f4b55076541db1b3029",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vc864481a462f72a8b3b509f0",
+      "paper": "P10",
+      "group": "experiment",
+      "run_id": "R5cc98b75f00ae2da15b7c0d6",
+      "condition": "full",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V5ceedeed90d50a89e29ae4d5",
+      "paper": "P18",
+      "group": "experiment",
+      "run_id": "Rbdbaa6cb3b5e672e76df49aa",
+      "condition": "baseline",
+      "judge_raw": [
+        23,
+        23
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V6517e574b5f95a82cf89b94d",
+      "paper": "P32",
+      "group": "orchestration",
+      "run_id": "R14a99420bf1c5dd3d6f1a3f3",
+      "condition": "full",
+      "judge_raw": [
+        14,
+        13
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.5,
+        "O3": 4.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V6a0364194b20610b9090bea2",
+      "paper": "P12",
+      "group": "reading",
+      "run_id": "R35da98b6329bbc55ca60a9da",
+      "condition": "full",
+      "judge_raw": [
+        17,
+        18
+      ],
+      "raw_mean": 17.5,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 3.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "Vb892465d99baed70de860463",
+      "paper": "P05",
+      "group": "publication",
+      "run_id": "Rf7b0335585963a9e827cc501",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        23
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "V0984397e19cb88c996dee6c0",
+      "paper": "P18",
+      "group": "experiment",
+      "run_id": "R1882cd69c5dda74243bd4904",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.5,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "V557c7888f3181ff1f9541ad0",
+      "paper": "P12",
+      "group": "experiment",
+      "run_id": "R445b3e5ea8f283126eeef1ea",
+      "condition": "baseline",
+      "judge_raw": [
+        21,
+        20
+      ],
+      "raw_mean": 20.5,
+      "normalized_mean": 85.41666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 3.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.0,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "V5d267fc497c5c7aeee4211a1",
+      "paper": "P01",
+      "group": "experiment",
+      "run_id": "Rec5caf99cb7589f51741e162",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        23
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V49f357c3613cfed3ec4e94bc",
+      "paper": "P30",
+      "group": "publication",
+      "run_id": "R9c54b225ffc7717b6c7c0e19",
+      "condition": "full",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "Vfa51087db0d3ac5371730c43",
+      "paper": "P30",
+      "group": "publication",
+      "run_id": "R40f6d12ca53b479ec8c1c5a6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "Ve4d8418b6bcfd957737ff069",
+      "paper": "P05",
+      "group": "orchestration",
+      "run_id": "Rf7b0335585963a9e827cc501",
+      "condition": "full",
+      "judge_raw": [
+        14,
+        14
+      ],
+      "raw_mean": 14.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.5,
+        "O3": 3.5,
+        "O4": 4.0
+      }
+    },
+    {
+      "view_id": "Vc352786e4aa85df9f7901a2a",
+      "paper": "P18",
+      "group": "reading",
+      "run_id": "R33af5801ecd6ea691332693b",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        17,
+        18
+      ],
+      "raw_mean": 17.5,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "R1": 3.0,
+        "R2": 3.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Vaaa85e8fa67cff79f0f0fce7",
+      "paper": "P10",
+      "group": "reading",
+      "run_id": "R11ce6ce9717073aa857551c5",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        13,
+        15
+      ],
+      "raw_mean": 14.0,
+      "normalized_mean": 70.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 0.0,
+        "R3": 4.0,
+        "R4": 3.5,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "Vdd1e6e24c824371aba0ba50f",
+      "paper": "P12",
+      "group": "orchestration",
+      "run_id": "R0c2a6c669cd9a70a3e25266e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        10,
+        11
+      ],
+      "raw_mean": 10.5,
+      "normalized_mean": 65.625,
+      "item_means": {
+        "O1": 2.5,
+        "O2": 2.0,
+        "O3": 3.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Va6e4a80d80a704c121b0fbae",
+      "paper": "P25",
+      "group": "reading",
+      "run_id": "R760113cab60ebd3aca6fc18f",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Vd749c07720f6b18e55c1bb97",
+      "paper": "P18",
+      "group": "literature",
+      "run_id": "R562184e0b2b49baee216679e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        12,
+        14
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 3.5,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "Vd95990813a729b8041d43c1f",
+      "paper": "P05",
+      "group": "experiment",
+      "run_id": "R4c7c60b5d09747c30e7ec459",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.5,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Vf24d050a89501b9c8824ecb3",
+      "paper": "P13",
+      "group": "publication",
+      "run_id": "Ra087b3e76053421c57c6e9c6",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V3cad4619ecab122c840ae601",
+      "paper": "P01",
+      "group": "orchestration",
+      "run_id": "Ra91e9316723cab96675abddf",
+      "condition": "full",
+      "judge_raw": [
+        13,
+        15
+      ],
+      "raw_mean": 14.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 4.0,
+        "O3": 3.5,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V34a48d5dd71cf770aed0863c",
+      "paper": "P10",
+      "group": "publication",
+      "run_id": "R630845a854df2fe0a8aa2f2f",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V8483c701800d59d15af8ca78",
+      "paper": "P18",
+      "group": "publication",
+      "run_id": "Rbdbaa6cb3b5e672e76df49aa",
+      "condition": "baseline",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V4a9a2fda220d2bcd748c5797",
+      "paper": "P13",
+      "group": "reading",
+      "run_id": "R7cdcb86540148bb121b85d41",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        16,
+        19
+      ],
+      "raw_mean": 17.5,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 3.5,
+        "R3": 3.5,
+        "R4": 3.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V02cd6e7220c8abe33ecc1077",
+      "paper": "P32",
+      "group": "publication",
+      "run_id": "R476b5918cc4e0f2b3c9c6995",
+      "condition": "publication-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "V81f2a3164016890049e3cd06",
+      "paper": "P12",
+      "group": "literature",
+      "run_id": "R35da98b6329bbc55ca60a9da",
+      "condition": "full",
+      "judge_raw": [
+        13,
+        14
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V227fba529bdab01f35090262",
+      "paper": "P25",
+      "group": "literature",
+      "run_id": "R760113cab60ebd3aca6fc18f",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        11,
+        13
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "Vef0a3ebe64cae6f86e87890f",
+      "paper": "P32",
+      "group": "literature",
+      "run_id": "Ra407c55316c7df3391846f93",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        13,
+        12
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V1bf5c997706001192140aeac",
+      "paper": "P30",
+      "group": "literature",
+      "run_id": "R3607cd194fce23e58260a6f8",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Va1cb710cf21d5c04975466e5",
+      "paper": "P18",
+      "group": "publication",
+      "run_id": "R1882cd69c5dda74243bd4904",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "Vc99a0ea9a53f0539742edd13",
+      "paper": "P01",
+      "group": "reading",
+      "run_id": "Rcdb14bd060b49629deb01408",
+      "condition": "reading-only",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Va6cc49af1b9c1ced96a2de97",
+      "paper": "P18",
+      "group": "experiment",
+      "run_id": "R5e4744c14eb740138424d7ef",
+      "condition": "experiment-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V8801212d15b4689c100f4519",
+      "paper": "P30",
+      "group": "publication",
+      "run_id": "R6480acc4734338569b8f7c9c",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V7b73f74317064b0b1d37e72a",
+      "paper": "P05",
+      "group": "reading",
+      "run_id": "R4f9f8f4b55076541db1b3029",
+      "condition": "baseline",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V5522314c10a93f6c321da11c",
+      "paper": "P12",
+      "group": "literature",
+      "run_id": "R812346dd2a46669e00a86bb0",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        10,
+        10
+      ],
+      "raw_mean": 10.0,
+      "normalized_mean": 62.5,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 2.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V86c92e70ea57eb42049308aa",
+      "paper": "P05",
+      "group": "literature",
+      "run_id": "R3e71df009709214b3f6ae414",
+      "condition": "literature-only",
+      "judge_raw": [
+        14,
+        15
+      ],
+      "raw_mean": 14.5,
+      "normalized_mean": 90.625,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Vcc5da303b96f93df94a339f7",
+      "paper": "P32",
+      "group": "publication",
+      "run_id": "Rbbed62d9b80e6f8fbfe31930",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Vc39137cbeb82951a441b83da",
+      "paper": "P30",
+      "group": "experiment",
+      "run_id": "R40f6d12ca53b479ec8c1c5a6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V10f170f91548ac9bd3aac084",
+      "paper": "P21",
+      "group": "reading",
+      "run_id": "Rfc7a2edf137c354eacc61b55",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 3.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V115664e76d23f9862014b1f4",
+      "paper": "P13",
+      "group": "experiment",
+      "run_id": "Re18a02ebc4c2798fa788c143",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V262acf4bbd063e2b06920577",
+      "paper": "P12",
+      "group": "orchestration",
+      "run_id": "R445b3e5ea8f283126eeef1ea",
+      "condition": "baseline",
+      "judge_raw": [
+        10,
+        12
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 2.5,
+        "O3": 3.0,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "Vde47e3942bfb51d4370d9e1d",
+      "paper": "P18",
+      "group": "orchestration",
+      "run_id": "Rbdbaa6cb3b5e672e76df49aa",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V77c6dec0f42a95c0cc423f18",
+      "paper": "P18",
+      "group": "reading",
+      "run_id": "R1882cd69c5dda74243bd4904",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 3.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V5b0652373c80f46122f41134",
+      "paper": "P13",
+      "group": "experiment",
+      "run_id": "R7cdcb86540148bb121b85d41",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        22,
+        21
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V8afd34dc75ad0141087c7dbb",
+      "paper": "P12",
+      "group": "experiment",
+      "run_id": "R812346dd2a46669e00a86bb0",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        23,
+        23
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Ve390b643fa20fe5cbc596b5d",
+      "paper": "P21",
+      "group": "experiment",
+      "run_id": "R8c8c662b6ef54fac825390e7",
+      "condition": "baseline",
+      "judge_raw": [
+        22,
+        23
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V03c0315947ae98eda5de6013",
+      "paper": "P10",
+      "group": "publication",
+      "run_id": "R2b839af4b48dab35f3c61a34",
+      "condition": "publication-only",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V248019ef13d3c99d1ad6a45c",
+      "paper": "P10",
+      "group": "literature",
+      "run_id": "R5cc98b75f00ae2da15b7c0d6",
+      "condition": "full",
+      "judge_raw": [
+        11,
+        13
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "L1": 2.5,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "Vba511ba5eeaea1169079b46b",
+      "paper": "P12",
+      "group": "experiment",
+      "run_id": "R0c2a6c669cd9a70a3e25266e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        21,
+        23
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Va771b70ae77ad36b2d379a14",
+      "paper": "P01",
+      "group": "literature",
+      "run_id": "Rec5caf99cb7589f51741e162",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V56d1a3e57f36196ea3a87918",
+      "paper": "P21",
+      "group": "orchestration",
+      "run_id": "Rfc7a2edf137c354eacc61b55",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        13,
+        12
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "Vdf5675084938a8efc76090d6",
+      "paper": "P25",
+      "group": "experiment",
+      "run_id": "R760113cab60ebd3aca6fc18f",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "V32309f4d6f9176d73f9028a3",
+      "paper": "P12",
+      "group": "publication",
+      "run_id": "Ra4e48c2eb91b60a399332993",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 3.5,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "Vd466e4c88a695eaecde43bee",
+      "paper": "P10",
+      "group": "publication",
+      "run_id": "Reac0b34e7e1585bbda52b02f",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Vddc26dca02e6c50ae081cfff",
+      "paper": "P12",
+      "group": "reading",
+      "run_id": "R0c2a6c669cd9a70a3e25266e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        16,
+        19
+      ],
+      "raw_mean": 17.5,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.0,
+        "R4": 4.0,
+        "R5": 2.5
+      }
+    },
+    {
+      "view_id": "Vd862e77f19d15a50186f97d2",
+      "paper": "P32",
+      "group": "experiment",
+      "run_id": "Rbbed62d9b80e6f8fbfe31930",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V6a37f2901c94b0d906f20e07",
+      "paper": "P25",
+      "group": "publication",
+      "run_id": "R760113cab60ebd3aca6fc18f",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Ve58d2b9aff8a576986854746",
+      "paper": "P01",
+      "group": "literature",
+      "run_id": "Ra91e9316723cab96675abddf",
+      "condition": "full",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 2.5,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V40318cb58556ccc590ba7d62",
+      "paper": "P21",
+      "group": "literature",
+      "run_id": "R7c5f5dc852132bbe3576f366",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "V29a80783d7e05c7361ce65ba",
+      "paper": "P32",
+      "group": "reading",
+      "run_id": "R10ee7cdc2dbebc92a73e0e69",
+      "condition": "baseline",
+      "judge_raw": [
+        15,
+        19
+      ],
+      "raw_mean": 17.0,
+      "normalized_mean": 85.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 3.5,
+        "R4": 3.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V504216f4befb7805ee6504bc",
+      "paper": "P12",
+      "group": "experiment",
+      "run_id": "R35da98b6329bbc55ca60a9da",
+      "condition": "full",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "Vbdb8898f60ff4abdc59ddbe8",
+      "paper": "P12",
+      "group": "reading",
+      "run_id": "Ra4e48c2eb91b60a399332993",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V3b31a0b62e69aad574ec1c1a",
+      "paper": "P30",
+      "group": "publication",
+      "run_id": "Rc4a14d578f2c800eaa502ad1",
+      "condition": "baseline",
+      "judge_raw": [
+        21,
+        21
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "V6221731ab0c9eba91b25bc0c",
+      "paper": "P10",
+      "group": "literature",
+      "run_id": "Reac0b34e7e1585bbda52b02f",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        11
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V09b5272a67d27c8dc7bb3228",
+      "paper": "P32",
+      "group": "publication",
+      "run_id": "R14a99420bf1c5dd3d6f1a3f3",
+      "condition": "full",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V08d9f4ed2f8f32574195386d",
+      "paper": "P32",
+      "group": "orchestration",
+      "run_id": "Rbbed62d9b80e6f8fbfe31930",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        14,
+        13
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.5,
+        "O3": 4.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vc748c4f2a7dcc30da5ff1c55",
+      "paper": "P25",
+      "group": "publication",
+      "run_id": "R214b2c3ed9746f742d74f8f6",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 3.5,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Vcfd9025ea00a8b41e2aa9ae6",
+      "paper": "P30",
+      "group": "orchestration",
+      "run_id": "Rc4a14d578f2c800eaa502ad1",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V6550a74f3b4e4b902950cdf6",
+      "paper": "P25",
+      "group": "experiment",
+      "run_id": "R1920c43a955482734b75497a",
+      "condition": "baseline",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "E1": 2.0,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 3.5,
+        "E5": 3.5,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "V583f73c1d13c01eafca4e2ec",
+      "paper": "P13",
+      "group": "literature",
+      "run_id": "R2fc341493897011fb5a0366e",
+      "condition": "literature-only",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Vbdd422d5dd02fbeac3d08623",
+      "paper": "P01",
+      "group": "literature",
+      "run_id": "Raed728d5df92a73c80b6799c",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        12
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "Vc2cb7999f53f2e673f260dc6",
+      "paper": "P10",
+      "group": "orchestration",
+      "run_id": "R630845a854df2fe0a8aa2f2f",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        14
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.5,
+        "O3": 3.5,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V88e6f889094172b2f16facbc",
+      "paper": "P18",
+      "group": "publication",
+      "run_id": "Rfe635160c7b6d7f207fa8fe4",
+      "condition": "publication-only",
+      "judge_raw": [
+        24,
+        23
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.5,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "V4038c047802e513bb457effe",
+      "paper": "P21",
+      "group": "orchestration",
+      "run_id": "R7c5f5dc852132bbe3576f366",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        12
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V80d3ccd27a04b00e763f7761",
+      "paper": "P30",
+      "group": "reading",
+      "run_id": "R6480acc4734338569b8f7c9c",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        18,
+        19
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 3.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V016872629dd7f8d3ae5ce772",
+      "paper": "P25",
+      "group": "reading",
+      "run_id": "R42ba9989c431c8cbc50e365a",
+      "condition": "full",
+      "judge_raw": [
+        17,
+        20
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Vb46e9c49ff48daa5999d7cf2",
+      "paper": "P13",
+      "group": "publication",
+      "run_id": "R0dc81bef92ce093a2d94184e",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V3cdde02448eabd1e801d731a",
+      "paper": "P05",
+      "group": "reading",
+      "run_id": "R16c9c7ce514369638c13efcc",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 3.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Vd7cf400765fbb8057431ade1",
+      "paper": "P10",
+      "group": "reading",
+      "run_id": "R630845a854df2fe0a8aa2f2f",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V69764828fc021903921dea6b",
+      "paper": "P21",
+      "group": "publication",
+      "run_id": "R8c8c662b6ef54fac825390e7",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 83.33333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V257a3b0cee455ea3f38f8318",
+      "paper": "P13",
+      "group": "publication",
+      "run_id": "Re18a02ebc4c2798fa788c143",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "Vcd0cccbc8e3aba63d2db6188",
+      "paper": "P30",
+      "group": "reading",
+      "run_id": "R7639ce47edaca1cf33fcf1e5",
+      "condition": "reading-only",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V39e2a9830321297c7dcdc47a",
+      "paper": "P25",
+      "group": "literature",
+      "run_id": "R214b2c3ed9746f742d74f8f6",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        14
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "Vaede379902e00a7526994db0",
+      "paper": "P25",
+      "group": "literature",
+      "run_id": "R4f89a6295da46938d5296298",
+      "condition": "literature-only",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V94116420cc286b25ab65128c",
+      "paper": "P21",
+      "group": "experiment",
+      "run_id": "R59edadbfc483f38b577bb352",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V33d01d6ce002a9af17595110",
+      "paper": "P13",
+      "group": "orchestration",
+      "run_id": "Radd6f7493c9bec0fb09da2ee",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        11,
+        12
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "V41d6c563c7be1875785ec8a3",
+      "paper": "P32",
+      "group": "orchestration",
+      "run_id": "R86df726fc2c8609fd650ebe6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V56c00cf1e9630bd6f4a9ac72",
+      "paper": "P32",
+      "group": "reading",
+      "run_id": "R14a99420bf1c5dd3d6f1a3f3",
+      "condition": "full",
+      "judge_raw": [
+        14,
+        17
+      ],
+      "raw_mean": 15.5,
+      "normalized_mean": 77.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 2.5,
+        "R4": 3.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V4b3dccda6ceda500dc1d9637",
+      "paper": "P18",
+      "group": "experiment",
+      "run_id": "R562184e0b2b49baee216679e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 3.5,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V20f5250c22486ab8cdb4e93b",
+      "paper": "P01",
+      "group": "publication",
+      "run_id": "R406b489d03d03d1f961430b7",
+      "condition": "publication-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "Vd539e31dd320993c13d1b033",
+      "paper": "P18",
+      "group": "reading",
+      "run_id": "R562184e0b2b49baee216679e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        18,
+        19
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V8fb2a2b540d0a3476d37efe0",
+      "paper": "P01",
+      "group": "experiment",
+      "run_id": "Raf6b280cc5d0a4c5c03277ee",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V2431ad2d6175e4de6de2699f",
+      "paper": "P10",
+      "group": "reading",
+      "run_id": "Reac0b34e7e1585bbda52b02f",
+      "condition": "baseline",
+      "judge_raw": [
+        20,
+        20
+      ],
+      "raw_mean": 20.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V4421c0dd6af1cc73da6d9865",
+      "paper": "P18",
+      "group": "publication",
+      "run_id": "R33af5801ecd6ea691332693b",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        20,
+        23
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 3.5,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "Ve05627568c9327f86cab749b",
+      "paper": "P25",
+      "group": "orchestration",
+      "run_id": "R1920c43a955482734b75497a",
+      "condition": "baseline",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V6959ae1ab1ca3cd5ab77306b",
+      "paper": "P30",
+      "group": "reading",
+      "run_id": "R3607cd194fce23e58260a6f8",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V89e70a80a0dfbb55c3348161",
+      "paper": "P25",
+      "group": "reading",
+      "run_id": "R97b0a5043738edbfcc22d59a",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        17,
+        20
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Vd45dfd4ef5f2fcd2ea87a9a1",
+      "paper": "P21",
+      "group": "experiment",
+      "run_id": "Rb2aa5bcd44c5054a3fa8fc38",
+      "condition": "full",
+      "judge_raw": [
+        21,
+        24
+      ],
+      "raw_mean": 22.5,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V328dfbecb7f4e32df323fcac",
+      "paper": "P18",
+      "group": "reading",
+      "run_id": "R5a0ba01b22f83465590f7615",
+      "condition": "full",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 3.5,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V33ac5d2402a855b6a959d8d5",
+      "paper": "P05",
+      "group": "literature",
+      "run_id": "R4f9f8f4b55076541db1b3029",
+      "condition": "baseline",
+      "judge_raw": [
+        10,
+        12
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "Vfd2c885475288d3df6d71a72",
+      "paper": "P05",
+      "group": "reading",
+      "run_id": "Rf7b0335585963a9e827cc501",
+      "condition": "full",
+      "judge_raw": [
+        17,
+        20
+      ],
+      "raw_mean": 18.5,
+      "normalized_mean": 92.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "V9dbda1207830e4fe01ee2600",
+      "paper": "P32",
+      "group": "publication",
+      "run_id": "R10ee7cdc2dbebc92a73e0e69",
+      "condition": "baseline",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Vf2bc65efa2a664d4636b8eaa",
+      "paper": "P13",
+      "group": "publication",
+      "run_id": "Radd6f7493c9bec0fb09da2ee",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V1de3e6e58be28f08aa8d1149",
+      "paper": "P13",
+      "group": "reading",
+      "run_id": "R0dc81bef92ce093a2d94184e",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        15,
+        19
+      ],
+      "raw_mean": 17.0,
+      "normalized_mean": 85.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 3.5,
+        "R4": 3.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Vcbc946c235cef6e2da9fe4d8",
+      "paper": "P13",
+      "group": "publication",
+      "run_id": "Red6ba1c6019e63413222b8d5",
+      "condition": "publication-only",
+      "judge_raw": [
+        24,
+        24
+      ],
+      "raw_mean": 24.0,
+      "normalized_mean": 100.0,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 4.0
+      }
+    },
+    {
+      "view_id": "Ve8cfc4a2eb7d194c5fcc2730",
+      "paper": "P05",
+      "group": "publication",
+      "run_id": "R4c7c60b5d09747c30e7ec459",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        20,
+        22
+      ],
+      "raw_mean": 21.0,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.0,
+        "P6": 2.5
+      }
+    },
+    {
+      "view_id": "V617af54772ae9504db5bb81a",
+      "paper": "P30",
+      "group": "publication",
+      "run_id": "R3607cd194fce23e58260a6f8",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 3.5,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V27853b592ce51faca1692e86",
+      "paper": "P32",
+      "group": "literature",
+      "run_id": "Rbbed62d9b80e6f8fbfe31930",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        15,
+        14
+      ],
+      "raw_mean": 14.5,
+      "normalized_mean": 90.625,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "V2f6a6fb2bff5ff198c20811c",
+      "paper": "P32",
+      "group": "reading",
+      "run_id": "Ra407c55316c7df3391846f93",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        18,
+        20
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.5,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Vbea76fc456315a43815ab824",
+      "paper": "P12",
+      "group": "publication",
+      "run_id": "R35da98b6329bbc55ca60a9da",
+      "condition": "full",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V174ca0223039d950dc0b4c18",
+      "paper": "P32",
+      "group": "literature",
+      "run_id": "R14a99420bf1c5dd3d6f1a3f3",
+      "condition": "full",
+      "judge_raw": [
+        11,
+        12
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.5,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V180ec045eb88a7e54d37e161",
+      "paper": "P32",
+      "group": "literature",
+      "run_id": "R10ee7cdc2dbebc92a73e0e69",
+      "condition": "baseline",
+      "judge_raw": [
+        12,
+        11
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V92ab8a6dcd72eb6e365bc975",
+      "paper": "P05",
+      "group": "experiment",
+      "run_id": "R89eb7ae548a3f6ff6c27d985",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        20,
+        23
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "E1": 2.5,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 3.5,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V87b95a48de52bf5830e7e874",
+      "paper": "P12",
+      "group": "literature",
+      "run_id": "R37f385f48cdb8aa286392348",
+      "condition": "literature-only",
+      "judge_raw": [
+        15,
+        15
+      ],
+      "raw_mean": 15.0,
+      "normalized_mean": 93.75,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "Vc91e5d64b29edabe0aac101e",
+      "paper": "P21",
+      "group": "literature",
+      "run_id": "Rfc7a2edf137c354eacc61b55",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        12,
+        12
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V412b544d241cf4fa00da904d",
+      "paper": "P30",
+      "group": "literature",
+      "run_id": "R40f6d12ca53b479ec8c1c5a6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        12,
+        11
+      ],
+      "raw_mean": 11.5,
+      "normalized_mean": 71.875,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V8a4436109301a8b62494db2f",
+      "paper": "P01",
+      "group": "reading",
+      "run_id": "Rac4d8ae42e364a35acaf7aba",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        17,
+        18
+      ],
+      "raw_mean": 17.5,
+      "normalized_mean": 87.5,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.0
+      }
+    },
+    {
+      "view_id": "V4a846218aa2541b842fcdce2",
+      "paper": "P10",
+      "group": "reading",
+      "run_id": "R7bb80b47fc29b91c4841cdf1",
+      "condition": "reading-only",
+      "judge_raw": [
+        19,
+        20
+      ],
+      "raw_mean": 19.5,
+      "normalized_mean": 97.5,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 3.5,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "Vff639cfcd86546ea5d58ded1",
+      "paper": "P01",
+      "group": "orchestration",
+      "run_id": "Raed728d5df92a73c80b6799c",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.5,
+        "O3": 3.0,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V79ad350a1325d37f7d2c952f",
+      "paper": "P05",
+      "group": "literature",
+      "run_id": "R89eb7ae548a3f6ff6c27d985",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 3.0,
+        "L2": 3.0,
+        "L3": 3.5,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V5df121dd1e3bd244e4167b9c",
+      "paper": "P10",
+      "group": "literature",
+      "run_id": "Ra8ed493b23d604aa88245a7f",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        11,
+        11
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "V4b8732d0f3a74a627ab8b1e3",
+      "paper": "P10",
+      "group": "orchestration",
+      "run_id": "R11ce6ce9717073aa857551c5",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        13,
+        12
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V640446154d87f63eb8ca7087",
+      "paper": "P18",
+      "group": "literature",
+      "run_id": "R33af5801ecd6ea691332693b",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        12,
+        14
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 3.5,
+        "L2": 2.5,
+        "L3": 4.0,
+        "L4": 3.0
+      }
+    },
+    {
+      "view_id": "Vb7d94844c84d0d9523ce0ef4",
+      "paper": "P21",
+      "group": "reading",
+      "run_id": "R8c8c662b6ef54fac825390e7",
+      "condition": "baseline",
+      "judge_raw": [
+        17,
+        17
+      ],
+      "raw_mean": 17.0,
+      "normalized_mean": 85.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 3.0,
+        "R3": 4.0,
+        "R4": 3.0,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Vdc05a6e4a7c81724799cb147",
+      "paper": "P12",
+      "group": "publication",
+      "run_id": "Re488813d87d524f764f4602c",
+      "condition": "publication-only",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 4.0,
+        "P6": 3.5
+      }
+    },
+    {
+      "view_id": "V93b77ed03b32748ffa5f2694",
+      "paper": "P13",
+      "group": "literature",
+      "run_id": "Ra087b3e76053421c57c6e9c6",
+      "condition": "baseline",
+      "judge_raw": [
+        13,
+        12
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "V6f4bfbf8489f7dd1fd15c689",
+      "paper": "P32",
+      "group": "publication",
+      "run_id": "Ra407c55316c7df3391846f93",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 3.5,
+        "P5": 3.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "Vebf7441183118e7a35686716",
+      "paper": "P25",
+      "group": "publication",
+      "run_id": "R42ba9989c431c8cbc50e365a",
+      "condition": "full",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 3.5,
+        "P4": 4.0,
+        "P5": 3.0,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V86cd1b6ba64152d64fca6359",
+      "paper": "P13",
+      "group": "orchestration",
+      "run_id": "R7cdcb86540148bb121b85d41",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        14,
+        15
+      ],
+      "raw_mean": 14.5,
+      "normalized_mean": 90.625,
+      "item_means": {
+        "O1": 3.5,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 4.0
+      }
+    },
+    {
+      "view_id": "Ve02e3f27c6be134d7a0445f1",
+      "paper": "P18",
+      "group": "orchestration",
+      "run_id": "R562184e0b2b49baee216679e",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        12,
+        13
+      ],
+      "raw_mean": 12.5,
+      "normalized_mean": 78.125,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 3.0,
+        "O4": 3.5
+      }
+    },
+    {
+      "view_id": "V1c08532ba0aa6de0de30ffba",
+      "paper": "P13",
+      "group": "literature",
+      "run_id": "R7cdcb86540148bb121b85d41",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "L1": 2.0,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V7bfc684834645b83c9934642",
+      "paper": "P30",
+      "group": "reading",
+      "run_id": "R40f6d12ca53b479ec8c1c5a6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 3.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 4.0
+      }
+    },
+    {
+      "view_id": "V0224f105d6ca7c7759444207",
+      "paper": "P30",
+      "group": "literature",
+      "run_id": "R9c54b225ffc7717b6c7c0e19",
+      "condition": "full",
+      "judge_raw": [
+        14,
+        15
+      ],
+      "raw_mean": 14.5,
+      "normalized_mean": 90.625,
+      "item_means": {
+        "L1": 3.5,
+        "L2": 3.0,
+        "L3": 4.0,
+        "L4": 4.0
+      }
+    },
+    {
+      "view_id": "V1e9f82253bf142eaf61c8a4b",
+      "paper": "P10",
+      "group": "literature",
+      "run_id": "R630845a854df2fe0a8aa2f2f",
+      "condition": "no-orchestrator",
+      "judge_raw": [
+        13,
+        14
+      ],
+      "raw_mean": 13.5,
+      "normalized_mean": 84.375,
+      "item_means": {
+        "L1": 4.0,
+        "L2": 3.0,
+        "L3": 3.0,
+        "L4": 3.5
+      }
+    },
+    {
+      "view_id": "Vafbb3679c27bc9e033757e48",
+      "paper": "P01",
+      "group": "publication",
+      "run_id": "Rac4d8ae42e364a35acaf7aba",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        21,
+        22
+      ],
+      "raw_mean": 21.5,
+      "normalized_mean": 89.58333333333333,
+      "item_means": {
+        "P1": 4.0,
+        "P2": 4.0,
+        "P3": 4.0,
+        "P4": 4.0,
+        "P5": 2.5,
+        "P6": 3.0
+      }
+    },
+    {
+      "view_id": "V7d053b3e21916a7b07b7e693",
+      "paper": "P32",
+      "group": "reading",
+      "run_id": "R8a7fe92737cce18040aa69b7",
+      "condition": "reading-only",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 4.0,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 3.5,
+        "R5": 3.5
+      }
+    },
+    {
+      "view_id": "Vd426dedeb738cb39a1a568fe",
+      "paper": "P30",
+      "group": "orchestration",
+      "run_id": "R40f6d12ca53b479ec8c1c5a6",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        11,
+        13
+      ],
+      "raw_mean": 12.0,
+      "normalized_mean": 75.0,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 2.5,
+        "O3": 3.5,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "Vbb10b97ad7a3b141699dce2a",
+      "paper": "P10",
+      "group": "orchestration",
+      "run_id": "R5cc98b75f00ae2da15b7c0d6",
+      "condition": "full",
+      "judge_raw": [
+        13,
+        13
+      ],
+      "raw_mean": 13.0,
+      "normalized_mean": 81.25,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 3.0,
+        "O3": 4.0,
+        "O4": 3.0
+      }
+    },
+    {
+      "view_id": "V2765a8887b8a6d2b42f39bf8",
+      "paper": "P25",
+      "group": "experiment",
+      "run_id": "R97b0a5043738edbfcc22d59a",
+      "condition": "orchestra-chain",
+      "judge_raw": [
+        22,
+        24
+      ],
+      "raw_mean": 23.0,
+      "normalized_mean": 95.83333333333333,
+      "item_means": {
+        "E1": 3.5,
+        "E2": 3.5,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 4.0
+      }
+    },
+    {
+      "view_id": "V0f225b833a93753615cc7bce",
+      "paper": "P12",
+      "group": "orchestration",
+      "run_id": "Ra4e48c2eb91b60a399332993",
+      "condition": "kdense-chain",
+      "judge_raw": [
+        10,
+        12
+      ],
+      "raw_mean": 11.0,
+      "normalized_mean": 68.75,
+      "item_means": {
+        "O1": 3.0,
+        "O2": 2.5,
+        "O3": 3.0,
+        "O4": 2.5
+      }
+    },
+    {
+      "view_id": "V13c6eafc6f58b8fe65f9f1ce",
+      "paper": "P01",
+      "group": "experiment",
+      "run_id": "Ra91e9316723cab96675abddf",
+      "condition": "full",
+      "judge_raw": [
+        23,
+        24
+      ],
+      "raw_mean": 23.5,
+      "normalized_mean": 97.91666666666667,
+      "item_means": {
+        "E1": 4.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.5
+      }
+    },
+    {
+      "view_id": "V656565526e018bd42df4a080",
+      "paper": "P13",
+      "group": "experiment",
+      "run_id": "Ra087b3e76053421c57c6e9c6",
+      "condition": "baseline",
+      "judge_raw": [
+        22,
+        22
+      ],
+      "raw_mean": 22.0,
+      "normalized_mean": 91.66666666666667,
+      "item_means": {
+        "E1": 3.0,
+        "E2": 4.0,
+        "E3": 4.0,
+        "E4": 4.0,
+        "E5": 4.0,
+        "E6": 3.0
+      }
+    },
+    {
+      "view_id": "Vbac08cd89142b0190bccabd0",
+      "paper": "P01",
+      "group": "reading",
+      "run_id": "Ra91e9316723cab96675abddf",
+      "condition": "full",
+      "judge_raw": [
+        19,
+        19
+      ],
+      "raw_mean": 19.0,
+      "normalized_mean": 95.0,
+      "item_means": {
+        "R1": 3.5,
+        "R2": 4.0,
+        "R3": 4.0,
+        "R4": 4.0,
+        "R5": 3.5
+      }
+    }
+  ],
+  "conditions": {
+    "baseline": {
+      "max_points": 100,
+      "raw_by_paper": {
+        "P01": 85.0,
+        "P05": 86.0,
+        "P10": 85.0,
+        "P12": 82.0,
+        "P13": 83.0,
+        "P18": 88.0,
+        "P21": 83.0,
+        "P25": 83.0,
+        "P30": 84.5,
+        "P32": 84.5
+      },
+      "normalized_by_paper": {
+        "P01": 85.0,
+        "P05": 86.0,
+        "P10": 85.0,
+        "P12": 82.0,
+        "P13": 83.0,
+        "P18": 88.0,
+        "P21": 83.0,
+        "P25": 83.0,
+        "P30": 84.5,
+        "P32": 84.5
+      },
+      "normalized_mean": 84.4,
+      "normalized_median": 84.5
+    },
+    "full": {
+      "max_points": 100,
+      "raw_by_paper": {
+        "P01": 90.5,
+        "P05": 92.0,
+        "P10": 88.5,
+        "P12": 90.0,
+        "P13": 95.0,
+        "P18": 97.0,
+        "P21": 86.5,
+        "P25": 91.0,
+        "P30": 91.5,
+        "P32": 86.0
+      },
+      "normalized_by_paper": {
+        "P01": 90.5,
+        "P05": 92.0,
+        "P10": 88.5,
+        "P12": 90.0,
+        "P13": 95.0,
+        "P18": 97.0,
+        "P21": 86.5,
+        "P25": 91.0,
+        "P30": 91.5,
+        "P32": 86.0
+      },
+      "normalized_mean": 90.8,
+      "normalized_median": 90.75
+    },
+    "no-orchestrator": {
+      "max_points": 100,
+      "raw_by_paper": {
+        "P01": 88.5,
+        "P05": 90.0,
+        "P10": 90.0,
+        "P12": 85.5,
+        "P13": 87.5,
+        "P18": 89.0,
+        "P21": 91.0,
+        "P25": 89.0,
+        "P30": 92.0,
+        "P32": 90.5
+      },
+      "normalized_by_paper": {
+        "P01": 88.5,
+        "P05": 90.0,
+        "P10": 90.0,
+        "P12": 85.5,
+        "P13": 87.5,
+        "P18": 89.0,
+        "P21": 91.0,
+        "P25": 89.0,
+        "P30": 92.0,
+        "P32": 90.5
+      },
+      "normalized_mean": 89.3,
+      "normalized_median": 89.5
+    },
+    "literature-only": {
+      "max_points": 16,
+      "raw_by_paper": {
+        "P01": 15.0,
+        "P05": 14.5,
+        "P10": 15.5,
+        "P12": 15.0,
+        "P13": 15.0,
+        "P18": 15.0,
+        "P21": 14.0,
+        "P25": 15.0,
+        "P30": 15.5,
+        "P32": 14.0
+      },
+      "normalized_by_paper": {
+        "P01": 93.75,
+        "P05": 90.625,
+        "P10": 96.875,
+        "P12": 93.75,
+        "P13": 93.75,
+        "P18": 93.75,
+        "P21": 87.5,
+        "P25": 93.75,
+        "P30": 96.875,
+        "P32": 87.5
+      },
+      "normalized_mean": 92.8125,
+      "normalized_median": 93.75
+    },
+    "reading-only": {
+      "max_points": 20,
+      "raw_by_paper": {
+        "P01": 20.0,
+        "P05": 20.0,
+        "P10": 19.5,
+        "P12": 20.0,
+        "P13": 19.5,
+        "P18": 20.0,
+        "P21": 19.5,
+        "P25": 20.0,
+        "P30": 20.0,
+        "P32": 19.0
+      },
+      "normalized_by_paper": {
+        "P01": 100.0,
+        "P05": 100.0,
+        "P10": 97.5,
+        "P12": 100.0,
+        "P13": 97.5,
+        "P18": 100.0,
+        "P21": 97.5,
+        "P25": 100.0,
+        "P30": 100.0,
+        "P32": 95.0
+      },
+      "normalized_mean": 98.75,
+      "normalized_median": 100.0
+    },
+    "experiment-only": {
+      "max_points": 24,
+      "raw_by_paper": {
+        "P01": 23.5,
+        "P05": 22.0,
+        "P10": 23.5,
+        "P12": 23.0,
+        "P13": 24.0,
+        "P18": 24.0,
+        "P21": 23.0,
+        "P25": 22.0,
+        "P30": 23.5,
+        "P32": 24.0
+      },
+      "normalized_by_paper": {
+        "P01": 97.91666666666667,
+        "P05": 91.66666666666667,
+        "P10": 97.91666666666667,
+        "P12": 95.83333333333333,
+        "P13": 100.0,
+        "P18": 100.0,
+        "P21": 95.83333333333333,
+        "P25": 91.66666666666667,
+        "P30": 97.91666666666667,
+        "P32": 100.0
+      },
+      "normalized_mean": 96.875,
+      "normalized_median": 97.91666666666667
+    },
+    "publication-only": {
+      "max_points": 24,
+      "raw_by_paper": {
+        "P01": 24.0,
+        "P05": 23.5,
+        "P10": 23.5,
+        "P12": 23.5,
+        "P13": 24.0,
+        "P18": 23.5,
+        "P21": 24.0,
+        "P25": 24.0,
+        "P30": 23.5,
+        "P32": 24.0
+      },
+      "normalized_by_paper": {
+        "P01": 100.0,
+        "P05": 97.91666666666667,
+        "P10": 97.91666666666667,
+        "P12": 97.91666666666667,
+        "P13": 100.0,
+        "P18": 97.91666666666667,
+        "P21": 100.0,
+        "P25": 100.0,
+        "P30": 97.91666666666667,
+        "P32": 100.0
+      },
+      "normalized_mean": 98.95833333333334,
+      "normalized_median": 98.95833333333334
+    },
+    "kdense-chain": {
+      "max_points": 100,
+      "raw_by_paper": {
+        "P01": 83.5,
+        "P05": 85.5,
+        "P10": 83.5,
+        "P12": 84.5,
+        "P13": 86.5,
+        "P18": 87.5,
+        "P21": 87.0,
+        "P25": 87.0,
+        "P30": 93.0,
+        "P32": 90.5
+      },
+      "normalized_by_paper": {
+        "P01": 83.5,
+        "P05": 85.5,
+        "P10": 83.5,
+        "P12": 84.5,
+        "P13": 86.5,
+        "P18": 87.5,
+        "P21": 87.0,
+        "P25": 87.0,
+        "P30": 93.0,
+        "P32": 90.5
+      },
+      "normalized_mean": 86.85,
+      "normalized_median": 86.75
+    },
+    "orchestra-chain": {
+      "max_points": 100,
+      "raw_by_paper": {
+        "P01": 87.5,
+        "P05": 88.0,
+        "P10": 85.5,
+        "P12": 84.5,
+        "P13": 87.5,
+        "P18": 87.0,
+        "P21": 85.0,
+        "P25": 86.5,
+        "P30": 87.0,
+        "P32": 87.5
+      },
+      "normalized_by_paper": {
+        "P01": 87.5,
+        "P05": 88.0,
+        "P10": 85.5,
+        "P12": 84.5,
+        "P13": 87.5,
+        "P18": 87.0,
+        "P21": 85.0,
+        "P25": 86.5,
+        "P30": 87.0,
+        "P32": 87.5
+      },
+      "normalized_mean": 86.6,
+      "normalized_median": 87.0
+    }
+  },
+  "comparisons": {
+    "full-minus-baseline:overall": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 5.5,
+        "P05": 6.0,
+        "P10": 3.5,
+        "P12": 8.0,
+        "P13": 12.0,
+        "P18": 9.0,
+        "P21": 3.5,
+        "P25": 8.0,
+        "P30": 7.0,
+        "P32": 1.5
+      },
+      "mean_difference": 6.4,
+      "median_difference": 6.5,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        4.65,
+        8.25
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-no-orchestrator:overall": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 2.0,
+        "P05": 2.0,
+        "P10": -1.5,
+        "P12": 4.5,
+        "P13": 7.5,
+        "P18": 8.0,
+        "P21": -4.5,
+        "P25": 2.0,
+        "P30": -0.5,
+        "P32": -4.5
+      },
+      "mean_difference": 1.5,
+      "median_difference": 2.0,
+      "wins": 6,
+      "ties": 0,
+      "losses": 4,
+      "bootstrap_percentile_95": [
+        -1.0,
+        4.1
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-kdense-chain:overall": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 7.0,
+        "P05": 6.5,
+        "P10": 5.0,
+        "P12": 5.5,
+        "P13": 8.5,
+        "P18": 9.5,
+        "P21": -0.5,
+        "P25": 4.0,
+        "P30": -1.5,
+        "P32": -4.5
+      },
+      "mean_difference": 3.95,
+      "median_difference": 5.25,
+      "wins": 7,
+      "ties": 0,
+      "losses": 3,
+      "bootstrap_percentile_95": [
+        1.2,
+        6.5
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-orchestra-chain:overall": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 3.0,
+        "P05": 4.0,
+        "P10": 3.0,
+        "P12": 5.5,
+        "P13": 7.5,
+        "P18": 10.0,
+        "P21": 1.5,
+        "P25": 4.5,
+        "P30": 4.5,
+        "P32": -1.5
+      },
+      "mean_difference": 4.2,
+      "median_difference": 4.25,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        2.35,
+        6.1
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-baseline:literature": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 3.125,
+        "P05": 21.875,
+        "P10": 3.125,
+        "P12": 9.375,
+        "P13": 15.625,
+        "P18": 15.625,
+        "P21": 6.25,
+        "P25": 9.375,
+        "P30": 21.875,
+        "P32": 0.0
+      },
+      "mean_difference": 10.625,
+      "median_difference": 9.375,
+      "wins": 9,
+      "ties": 1,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        6.25,
+        15.3125
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-no-orchestrator:literature": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": 9.375,
+        "P10": -9.375,
+        "P12": 6.25,
+        "P13": 12.5,
+        "P18": 6.25,
+        "P21": -3.125,
+        "P25": -3.125,
+        "P30": -3.125,
+        "P32": -18.75
+      },
+      "mean_difference": -0.3125,
+      "median_difference": -1.5625,
+      "wins": 4,
+      "ties": 1,
+      "losses": 5,
+      "bootstrap_percentile_95": [
+        -5.9375,
+        5.0
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-kdense-chain:literature": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 6.25,
+        "P05": 12.5,
+        "P10": -6.25,
+        "P12": 15.625,
+        "P13": 12.5,
+        "P18": 6.25,
+        "P21": 3.125,
+        "P25": 6.25,
+        "P30": -3.125,
+        "P32": -6.25
+      },
+      "mean_difference": 4.6875,
+      "median_difference": 6.25,
+      "wins": 7,
+      "ties": 0,
+      "losses": 3,
+      "bootstrap_percentile_95": [
+        0.0,
+        9.375
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-orchestra-chain:literature": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": 12.5,
+        "P10": 6.25,
+        "P12": 21.875,
+        "P13": 12.5,
+        "P18": 12.5,
+        "P21": 15.625,
+        "P25": 12.5,
+        "P30": 18.75,
+        "P32": 3.125
+      },
+      "mean_difference": 11.5625,
+      "median_difference": 12.5,
+      "wins": 9,
+      "ties": 1,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        7.5,
+        15.625
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-literature-only:literature": {
+      "n": 10,
+      "paper_differences": {
+        "P01": -15.625,
+        "P05": 0.0,
+        "P10": -21.875,
+        "P12": -9.375,
+        "P13": 0.0,
+        "P18": -6.25,
+        "P21": -9.375,
+        "P25": -12.5,
+        "P30": -6.25,
+        "P32": -15.625
+      },
+      "mean_difference": -9.6875,
+      "median_difference": -9.375,
+      "wins": 0,
+      "ties": 2,
+      "losses": 8,
+      "bootstrap_percentile_95": [
+        -13.75,
+        -5.625
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-baseline:reading": {
+      "n": 10,
+      "paper_differences": {
+        "P01": -2.5,
+        "P05": -2.5,
+        "P10": -5.0,
+        "P12": -2.5,
+        "P13": 17.5,
+        "P18": 0.0,
+        "P21": -10.0,
+        "P25": 2.5,
+        "P30": 7.5,
+        "P32": -7.5
+      },
+      "mean_difference": -0.25,
+      "median_difference": -2.5,
+      "wins": 3,
+      "ties": 1,
+      "losses": 6,
+      "bootstrap_percentile_95": [
+        -4.5,
+        4.75
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-no-orchestrator:reading": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": -2.5,
+        "P10": 0.0,
+        "P12": 0.0,
+        "P13": 7.5,
+        "P18": 5.0,
+        "P21": -25.0,
+        "P25": 0.0,
+        "P30": 0.0,
+        "P32": -2.5
+      },
+      "mean_difference": -1.75,
+      "median_difference": 0.0,
+      "wins": 2,
+      "ties": 5,
+      "losses": 3,
+      "bootstrap_percentile_95": [
+        -7.5,
+        2.25
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-kdense-chain:reading": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 7.5,
+        "P05": 2.5,
+        "P10": 25.0,
+        "P12": -10.0,
+        "P13": 12.5,
+        "P18": 10.0,
+        "P21": -20.0,
+        "P25": -5.0,
+        "P30": 5.0,
+        "P32": -17.5
+      },
+      "mean_difference": 1.0,
+      "median_difference": 3.75,
+      "wins": 6,
+      "ties": 0,
+      "losses": 4,
+      "bootstrap_percentile_95": [
+        -7.25,
+        9.25
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-orchestra-chain:reading": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 5.0,
+        "P05": 0.0,
+        "P10": 2.5,
+        "P12": -2.5,
+        "P13": 10.0,
+        "P18": 2.5,
+        "P21": -20.0,
+        "P25": 0.0,
+        "P30": 2.5,
+        "P32": -15.0
+      },
+      "mean_difference": -1.5,
+      "median_difference": 1.25,
+      "wins": 5,
+      "ties": 2,
+      "losses": 3,
+      "bootstrap_percentile_95": [
+        -7.25,
+        3.5
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-reading-only:reading": {
+      "n": 10,
+      "paper_differences": {
+        "P01": -5.0,
+        "P05": -7.5,
+        "P10": -2.5,
+        "P12": -12.5,
+        "P13": 0.0,
+        "P18": -2.5,
+        "P21": -22.5,
+        "P25": -7.5,
+        "P30": -2.5,
+        "P32": -17.5
+      },
+      "mean_difference": -8.0,
+      "median_difference": -6.25,
+      "wins": 0,
+      "ties": 1,
+      "losses": 9,
+      "bootstrap_percentile_95": [
+        -12.5,
+        -4.0
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-baseline:experiment": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 8.333333333333334,
+        "P05": -4.166666666666667,
+        "P10": 8.333333333333334,
+        "P12": 14.583333333333334,
+        "P13": 6.25,
+        "P18": 4.166666666666667,
+        "P21": 0.0,
+        "P25": 16.666666666666668,
+        "P30": 4.166666666666667,
+        "P32": 2.0833333333333335
+      },
+      "mean_difference": 6.041666666666667,
+      "median_difference": 5.208333333333334,
+      "wins": 8,
+      "ties": 1,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        2.5,
+        9.791666666666668
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-no-orchestrator:experiment": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 4.166666666666667,
+        "P05": -6.25,
+        "P10": 2.0833333333333335,
+        "P12": 8.333333333333334,
+        "P13": 2.0833333333333335,
+        "P18": 4.166666666666667,
+        "P21": -4.166666666666667,
+        "P25": 4.166666666666667,
+        "P30": 0.0,
+        "P32": -6.25
+      },
+      "mean_difference": 0.8333333333333335,
+      "median_difference": 2.0833333333333335,
+      "wins": 6,
+      "ties": 1,
+      "losses": 3,
+      "bootstrap_percentile_95": [
+        -2.0833333333333335,
+        3.541666666666667
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-kdense-chain:experiment": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 6.25,
+        "P05": 2.0833333333333335,
+        "P10": 4.166666666666667,
+        "P12": 8.333333333333334,
+        "P13": 6.25,
+        "P18": 2.0833333333333335,
+        "P21": 2.0833333333333335,
+        "P25": 8.333333333333334,
+        "P30": -4.166666666666667,
+        "P32": 0.0
+      },
+      "mean_difference": 3.541666666666667,
+      "median_difference": 3.125,
+      "wins": 8,
+      "ties": 1,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        1.25,
+        5.833333333333334
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-orchestra-chain:experiment": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": -2.0833333333333335,
+        "P10": 2.0833333333333335,
+        "P12": 4.166666666666667,
+        "P13": 8.333333333333334,
+        "P18": 8.333333333333334,
+        "P21": -2.0833333333333335,
+        "P25": 2.0833333333333335,
+        "P30": 0.0,
+        "P32": -2.0833333333333335
+      },
+      "mean_difference": 1.8750000000000002,
+      "median_difference": 1.0416666666666667,
+      "wins": 5,
+      "ties": 2,
+      "losses": 3,
+      "bootstrap_percentile_95": [
+        -0.20833333333333334,
+        4.375
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-experiment-only:experiment": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": 0.0,
+        "P10": -4.166666666666667,
+        "P12": 4.166666666666667,
+        "P13": -2.0833333333333335,
+        "P18": 0.0,
+        "P21": -2.0833333333333335,
+        "P25": 6.25,
+        "P30": -2.0833333333333335,
+        "P32": -6.25
+      },
+      "mean_difference": -0.625,
+      "median_difference": -1.0416666666666667,
+      "wins": 2,
+      "ties": 3,
+      "losses": 5,
+      "bootstrap_percentile_95": [
+        -2.7083333333333335,
+        1.6666666666666667
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-baseline:publication": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 2.0833333333333335,
+        "P05": 10.416666666666666,
+        "P10": 4.166666666666667,
+        "P12": 6.25,
+        "P13": 10.416666666666666,
+        "P18": 6.25,
+        "P21": 14.583333333333334,
+        "P25": 2.0833333333333335,
+        "P30": 2.0833333333333335,
+        "P32": 4.166666666666667
+      },
+      "mean_difference": 6.25,
+      "median_difference": 5.208333333333334,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        3.9583333333333335,
+        8.75
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-no-orchestrator:publication": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": 6.25,
+        "P10": 0.0,
+        "P12": -4.166666666666667,
+        "P13": 6.25,
+        "P18": 6.25,
+        "P21": 6.25,
+        "P25": 0.0,
+        "P30": -2.0833333333333335,
+        "P32": 2.0833333333333335
+      },
+      "mean_difference": 2.0833333333333335,
+      "median_difference": 1.0416666666666667,
+      "wins": 5,
+      "ties": 3,
+      "losses": 2,
+      "bootstrap_percentile_95": [
+        -0.20833333333333343,
+        4.375
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-kdense-chain:publication": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": 8.333333333333334,
+        "P10": -2.0833333333333335,
+        "P12": 4.166666666666667,
+        "P13": 8.333333333333334,
+        "P18": 8.333333333333334,
+        "P21": 8.333333333333334,
+        "P25": 0.0,
+        "P30": -8.333333333333334,
+        "P32": 4.166666666666667
+      },
+      "mean_difference": 3.125,
+      "median_difference": 4.166666666666667,
+      "wins": 6,
+      "ties": 2,
+      "losses": 2,
+      "bootstrap_percentile_95": [
+        -0.4166666666666667,
+        6.25
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-orchestra-chain:publication": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 0.0,
+        "P05": 8.333333333333334,
+        "P10": 4.166666666666667,
+        "P12": 4.166666666666667,
+        "P13": 10.416666666666666,
+        "P18": 6.25,
+        "P21": 12.5,
+        "P25": 0.0,
+        "P30": 0.0,
+        "P32": 4.166666666666667
+      },
+      "mean_difference": 5.0,
+      "median_difference": 4.166666666666667,
+      "wins": 7,
+      "ties": 3,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        2.5,
+        7.5
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-publication-only:publication": {
+      "n": 10,
+      "paper_differences": {
+        "P01": -10.416666666666666,
+        "P05": -2.0833333333333335,
+        "P10": -6.25,
+        "P12": -6.25,
+        "P13": -2.0833333333333335,
+        "P18": 0.0,
+        "P21": -2.0833333333333335,
+        "P25": -10.416666666666666,
+        "P30": -8.333333333333334,
+        "P32": -4.166666666666667
+      },
+      "mean_difference": -5.208333333333333,
+      "median_difference": -5.208333333333334,
+      "wins": 0,
+      "ties": 1,
+      "losses": 9,
+      "bootstrap_percentile_95": [
+        -7.291666666666667,
+        -3.125
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-baseline:orchestration": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 18.75,
+        "P05": 9.375,
+        "P10": 6.25,
+        "P12": 12.5,
+        "P13": 12.5,
+        "P18": 25.0,
+        "P21": 6.25,
+        "P25": 9.375,
+        "P30": 3.125,
+        "P32": 9.375
+      },
+      "mean_difference": 11.25,
+      "median_difference": 9.375,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        7.8125,
+        15.3125
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-no-orchestrator:orchestration": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 6.25,
+        "P05": 6.25,
+        "P10": -3.125,
+        "P12": 15.625,
+        "P13": 12.5,
+        "P18": 21.875,
+        "P21": 3.125,
+        "P25": 9.375,
+        "P30": 3.125,
+        "P32": 0.0
+      },
+      "mean_difference": 7.5,
+      "median_difference": 6.25,
+      "wins": 8,
+      "ties": 1,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        3.4375,
+        12.1875
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-kdense-chain:orchestration": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 18.75,
+        "P05": 9.375,
+        "P10": 3.125,
+        "P12": 12.5,
+        "P13": 3.125,
+        "P18": 25.0,
+        "P21": 3.125,
+        "P25": 12.5,
+        "P30": 6.25,
+        "P32": -6.25
+      },
+      "mean_difference": 8.75,
+      "median_difference": 7.8125,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        3.75,
+        14.0625
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "full-minus-orchestra-chain:orchestration": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 12.5,
+        "P05": 3.125,
+        "P10": 0.0,
+        "P12": 3.125,
+        "P13": -6.25,
+        "P18": 25.0,
+        "P21": 3.125,
+        "P25": 12.5,
+        "P30": 6.25,
+        "P32": 3.125
+      },
+      "mean_difference": 6.25,
+      "median_difference": 3.125,
+      "wins": 8,
+      "ties": 1,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        1.5625,
+        11.5625
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "literature-only-minus-baseline:literature": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 18.75,
+        "P05": 21.875,
+        "P10": 25.0,
+        "P12": 18.75,
+        "P13": 15.625,
+        "P18": 21.875,
+        "P21": 15.625,
+        "P25": 21.875,
+        "P30": 28.125,
+        "P32": 15.625
+      },
+      "mean_difference": 20.3125,
+      "median_difference": 20.3125,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        18.117187500000007,
+        22.8125
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "reading-only-minus-baseline:reading": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 2.5,
+        "P05": 5.0,
+        "P10": -2.5,
+        "P12": 10.0,
+        "P13": 17.5,
+        "P18": 2.5,
+        "P21": 12.5,
+        "P25": 10.0,
+        "P30": 10.0,
+        "P32": 10.0
+      },
+      "mean_difference": 7.75,
+      "median_difference": 10.0,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        4.25,
+        11.0
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "experiment-only-minus-baseline:experiment": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 8.333333333333334,
+        "P05": -4.166666666666667,
+        "P10": 12.5,
+        "P12": 10.416666666666666,
+        "P13": 8.333333333333334,
+        "P18": 4.166666666666667,
+        "P21": 2.0833333333333335,
+        "P25": 10.416666666666666,
+        "P30": 6.25,
+        "P32": 8.333333333333334
+      },
+      "mean_difference": 6.666666666666667,
+      "median_difference": 8.333333333333334,
+      "wins": 9,
+      "ties": 0,
+      "losses": 1,
+      "bootstrap_percentile_95": [
+        3.541666666666667,
+        9.166666666666666
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    },
+    "publication-only-minus-baseline:publication": {
+      "n": 10,
+      "paper_differences": {
+        "P01": 12.5,
+        "P05": 12.5,
+        "P10": 10.416666666666666,
+        "P12": 12.5,
+        "P13": 12.5,
+        "P18": 6.25,
+        "P21": 16.666666666666668,
+        "P25": 12.5,
+        "P30": 10.416666666666666,
+        "P32": 8.333333333333334
+      },
+      "mean_difference": 11.458333333333334,
+      "median_difference": 12.5,
+      "wins": 10,
+      "ties": 0,
+      "losses": 0,
+      "bootstrap_percentile_95": [
+        9.791666666666666,
+        13.125
+      ],
+      "bootstrap_samples": 10000,
+      "bootstrap_seed": 20261212
+    }
+  },
+  "critical_error_reports_by_judge_condition": {
+    "J1:publication-only": 0,
+    "J2:publication-only": 0,
+    "J1:kdense-chain": 1,
+    "J2:kdense-chain": 1,
+    "J1:baseline": 0,
+    "J2:baseline": 0,
+    "J1:reading-only": 0,
+    "J2:reading-only": 0,
+    "J1:full": 0,
+    "J2:full": 0,
+    "J1:orchestra-chain": 0,
+    "J2:orchestra-chain": 0,
+    "J1:no-orchestrator": 0,
+    "J2:no-orchestrator": 0,
+    "J1:experiment-only": 0,
+    "J2:experiment-only": 0,
+    "J1:literature-only": 0,
+    "J2:literature-only": 0
+  },
+  "execution": {
+    "baseline": {
+      "reported_success_count": 10,
+      "total": 10,
+      "reported_success_rate": 1.0,
+      "basis": "Preserved actual-run artifacts; scientific validity judged separately",
+      "runs": [
+        {
+          "paper": "P21",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.017804999999999998,
+          "attempts": 1
+        },
+        {
+          "paper": "P12",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.000172000000000002,
+          "attempts": 1
+        },
+        {
+          "paper": "P25",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.018161999999999998,
+          "attempts": 1
+        },
+        {
+          "paper": "P05",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.000168999999999999,
+          "attempts": 1
+        },
+        {
+          "paper": "P32",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 8.100000000000121e-05,
+          "attempts": 1
+        },
+        {
+          "paper": "P18",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0002680000000000009,
+          "attempts": 1
+        },
+        {
+          "paper": "P10",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00018500000000000114,
+          "attempts": 1
+        },
+        {
+          "paper": "P13",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 7.200000000000262e-05,
+          "attempts": 1
+        },
+        {
+          "paper": "P01",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0020250000000000545,
+          "attempts": 1
+        },
+        {
+          "paper": "P30",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.010243000000000002,
+          "attempts": 1
+        }
+      ]
+    },
+    "full": {
+      "reported_success_count": 10,
+      "total": 10,
+      "reported_success_rate": 1.0,
+      "basis": "Preserved actual-run artifacts; scientific validity judged separately",
+      "runs": [
+        {
+          "paper": "P25",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0011640000000000539,
+          "attempts": 1
+        },
+        {
+          "paper": "P21",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0001910000000000002,
+          "attempts": 1
+        },
+        {
+          "paper": "P01",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0002489999999999992,
+          "attempts": 1
+        },
+        {
+          "paper": "P30",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.005225999999999953,
+          "attempts": 1
+        },
+        {
+          "paper": "P13",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.019717,
+          "attempts": 1
+        },
+        {
+          "paper": "P18",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00021999999999999797,
+          "attempts": 1
+        },
+        {
+          "paper": "P32",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.008216999999999999,
+          "attempts": 1
+        },
+        {
+          "paper": "P10",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0091,
+          "attempts": 1
+        },
+        {
+          "paper": "P05",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.019913,
+          "attempts": 1
+        },
+        {
+          "paper": "P12",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00021300000000000138,
+          "attempts": 1
+        }
+      ]
+    },
+    "no-orchestrator": {
+      "reported_success_count": 10,
+      "total": 10,
+      "reported_success_rate": 1.0,
+      "basis": "Preserved actual-run artifacts; scientific validity judged separately",
+      "runs": [
+        {
+          "paper": "P18",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00010800000000000046,
+          "attempts": 1
+        },
+        {
+          "paper": "P13",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00024400000000000116,
+          "attempts": 1
+        },
+        {
+          "paper": "P12",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.758695,
+          "attempts": 1
+        },
+        {
+          "paper": "P25",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.008440999999999997,
+          "attempts": 1
+        },
+        {
+          "paper": "P10",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00014899999999999983,
+          "attempts": 1
+        },
+        {
+          "paper": "P21",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00016199999999999895,
+          "attempts": 1
+        },
+        {
+          "paper": "P32",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0002669999999999999,
+          "attempts": 1
+        },
+        {
+          "paper": "P05",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.009470999999999997,
+          "attempts": 1
+        },
+        {
+          "paper": "P01",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0021009999999999987,
+          "attempts": 1
+        },
+        {
+          "paper": "P30",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.5872020000000001,
+          "attempts": 1
+        }
+      ]
+    },
+    "kdense-chain": {
+      "reported_success_count": 10,
+      "total": 10,
+      "reported_success_rate": 1.0,
+      "basis": "Preserved actual-run artifacts; scientific validity judged separately",
+      "runs": [
+        {
+          "paper": "P05",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.01015,
+          "attempts": 1
+        },
+        {
+          "paper": "P10",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.493797,
+          "attempts": 1
+        },
+        {
+          "paper": "P21",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 1.8000000000000654e-05,
+          "attempts": 1
+        },
+        {
+          "paper": "P18",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.045875,
+          "attempts": 1
+        },
+        {
+          "paper": "P25",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 6.699999999999762e-05,
+          "attempts": 1
+        },
+        {
+          "paper": "P01",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00010999999999999899,
+          "attempts": 1
+        },
+        {
+          "paper": "P13",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 9.999999999999593e-06,
+          "attempts": 1
+        },
+        {
+          "paper": "P12",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.05848800000000004,
+          "attempts": 1
+        },
+        {
+          "paper": "P32",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.008672000000000006,
+          "attempts": 2
+        },
+        {
+          "paper": "P30",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.7229679999999999,
+          "attempts": 1
+        }
+      ]
+    },
+    "orchestra-chain": {
+      "reported_success_count": 10,
+      "total": 10,
+      "reported_success_rate": 1.0,
+      "basis": "Preserved actual-run artifacts; scientific validity judged separately",
+      "runs": [
+        {
+          "paper": "P13",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0001449999999999993,
+          "attempts": 1
+        },
+        {
+          "paper": "P01",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0002030000000000018,
+          "attempts": 1
+        },
+        {
+          "paper": "P30",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.5994340000000001,
+          "attempts": 1
+        },
+        {
+          "paper": "P10",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.008328999999999996,
+          "attempts": 1
+        },
+        {
+          "paper": "P21",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.007822000000000003,
+          "attempts": 1
+        },
+        {
+          "paper": "P32",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.008114000000000003,
+          "attempts": 1
+        },
+        {
+          "paper": "P05",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00016800000000000148,
+          "attempts": 1
+        },
+        {
+          "paper": "P18",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.763183,
+          "attempts": 1
+        },
+        {
+          "paper": "P12",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.008455999999999998,
+          "attempts": 1
+        },
+        {
+          "paper": "P25",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00016499999999999848,
+          "attempts": 1
+        }
+      ]
+    },
+    "experiment-only": {
+      "reported_success_count": 10,
+      "total": 10,
+      "reported_success_rate": 1.0,
+      "basis": "Preserved actual-run artifacts; scientific validity judged separately",
+      "runs": [
+        {
+          "paper": "P10",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.007865999999999998,
+          "attempts": 1
+        },
+        {
+          "paper": "P18",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.00011900000000000105,
+          "attempts": 1
+        },
+        {
+          "paper": "P13",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.021586,
+          "attempts": 1
+        },
+        {
+          "paper": "P05",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 8.499999999999827e-05,
+          "attempts": 1
+        },
+        {
+          "paper": "P32",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0002020000000000008,
+          "attempts": 1
+        },
+        {
+          "paper": "P12",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.008003000000000003,
+          "attempts": 1
+        },
+        {
+          "paper": "P21",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0212,
+          "attempts": 1
+        },
+        {
+          "paper": "P25",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.0001920000000000012,
+          "attempts": 1
+        },
+        {
+          "paper": "P01",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.039894,
+          "attempts": 1
+        },
+        {
+          "paper": "P30",
+          "success": true,
+          "exit_code": 0,
+          "cpu_seconds": 0.07912400000000006,
+          "attempts": 1
+        }
+      ]
+    }
+  },
+  "disagreements": [
+    {
+      "view_id": "V0404c4a0725ad48f61a5b05e",
+      "item_ids": [],
+      "normalized_total_gap": 25.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V58a959eda649ad9a8e55970a",
+      "item_ids": [],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V94f3f6ef0a828b29124e6776",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Veecc29c47f42983f383502dc",
+      "item_ids": [],
+      "normalized_total_gap": 18.75,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vda1649b770b1095c02318313",
+      "item_ids": [],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V61437cda6d8944874755b2aa",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vee949dcbb965c818cec5018b",
+      "item_ids": [
+        "O4"
+      ],
+      "normalized_total_gap": 25.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V85e6ec38bf57c2217291973d",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V32c5f8b1689285eb495d902c",
+      "item_ids": [
+        "P6"
+      ],
+      "normalized_total_gap": 8.333333333333334,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vb973f67664294ee7aa789367",
+      "item_ids": [],
+      "normalized_total_gap": 18.75,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V4e1ad519fd9cb1676d7316d7",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Va2318477825ebac4e3fbbbad",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V51f210605fee167b94f90cf9",
+      "item_ids": [
+        "E1"
+      ],
+      "normalized_total_gap": 16.666666666666668,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vb52eb1249de052ed479e6e96",
+      "item_ids": [
+        "O3"
+      ],
+      "normalized_total_gap": 18.75,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V1271dcb494fa8bbb6565913a",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V87c8db3039cc1e6b0709111d",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vb30b74c2d2c84327581988e4",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vb579940f1c444e07c2b3f24b",
+      "item_ids": [
+        "E1"
+      ],
+      "normalized_total_gap": 16.666666666666668,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vaa171d5c0994223f446034f0",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V132a41544e3e91897b351bc2",
+      "item_ids": [],
+      "normalized_total_gap": 18.75,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vbd9a7a400c4b27cdf8af328b",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V773006e4f586b36c498d36b6",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V5d267fc497c5c7aeee4211a1",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vaaa85e8fa67cff79f0f0fce7",
+      "item_ids": [],
+      "normalized_total_gap": 10.0,
+      "critical_error_review": true
+    },
+    {
+      "view_id": "Vd749c07720f6b18e55c1bb97",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V3cad4619ecab122c840ae601",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V4a9a2fda220d2bcd748c5797",
+      "item_ids": [],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V227fba529bdab01f35090262",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V262acf4bbd063e2b06920577",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V248019ef13d3c99d1ad6a45c",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vd466e4c88a695eaecde43bee",
+      "item_ids": [
+        "P6"
+      ],
+      "normalized_total_gap": 8.333333333333334,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vddc26dca02e6c50ae081cfff",
+      "item_ids": [
+        "R3"
+      ],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V29a80783d7e05c7361ce65ba",
+      "item_ids": [],
+      "normalized_total_gap": 20.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V016872629dd7f8d3ae5ce772",
+      "item_ids": [],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V56c00cf1e9630bd6f4a9ac72",
+      "item_ids": [],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V4421c0dd6af1cc73da6d9865",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V89e70a80a0dfbb55c3348161",
+      "item_ids": [],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vd45dfd4ef5f2fcd2ea87a9a1",
+      "item_ids": [
+        "E1"
+      ],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V33ac5d2402a855b6a959d8d5",
+      "item_ids": [
+        "L3"
+      ],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vfd2c885475288d3df6d71a72",
+      "item_ids": [],
+      "normalized_total_gap": 15.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V1de3e6e58be28f08aa8d1149",
+      "item_ids": [],
+      "normalized_total_gap": 20.0,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V92ab8a6dcd72eb6e365bc975",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V640446154d87f63eb8ca7087",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "Vd426dedeb738cb39a1a568fe",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    },
+    {
+      "view_id": "V0f225b833a93753615cc7bce",
+      "item_ids": [],
+      "normalized_total_gap": 12.5,
+      "critical_error_review": false
+    }
+  ],
+  "score_sha256": {
+    "J1/P01.json": "5c894306d987c5b1e36bc2b660eaedcfdad88f27e81def20dcd8362a8bdb1fa7",
+    "J1/P05.json": "2a1ad4ada79d4db3a67fd06a478725975f366fcb2cc8ce8779c7b29a4fd83634",
+    "J1/P10.json": "9deaa719b23212d8cc97f22ee544584a76a8e4e06490a9b2998f7c139516e9f1",
+    "J1/P12.json": "273479918e44ec9cd4836866fd68f1483eab73c0a7820f3a82b6023c079dc328",
+    "J1/P13.json": "034c0a59093c740ad911fe71401cac5d0b974b5121e2434f43702457db403a9a",
+    "J1/P18.json": "b22522f6749285843850c1c5d34412cec1b01a6269760949b336612135f7cb29",
+    "J1/P21.json": "e7084d88eb891f9fd6857ea133a3b0a3b8295e06a88500321036ada2312c6820",
+    "J1/P25.json": "2d630c55f717582135a827a4c013ca1bbd8b2038f6cc872756fda3a9b2e70826",
+    "J1/P30.json": "11c15790531acab407946c41a91b3dc5399ddd5181d39ded3659353679e6969e",
+    "J1/P32.json": "8576fdf3738365f90f9a27b2c5b5f82b0415b2722f2353e591ce129fee9c9cc2",
+    "J2/P01.json": "233177afe70ee1a6019b3bb88b08b6d510d4ab0d79a3ba5c6778200d0ec76b97",
+    "J2/P05.json": "eb9a330ee9a80b68bb29bfebdf41e3193acb509374093261e5fc22733898cb8b",
+    "J2/P10.json": "df08e4dc6a5e165da746a1993a358a6225591b57a84bfa2ab29d6ad68197222a",
+    "J2/P12.json": "ccd3b5008cc67a01a7f8457c1be0e48195e4829a29a69d5a29e8ae68ba4072e4",
+    "J2/P13.json": "6b79ad79d829464fbf2c398683cb1365d1df7e00eb115222a5205df3301291bc",
+    "J2/P18.json": "c35e13da965461999dcb2804e19e2d0724304d0855f63e433f546fe4e09de050",
+    "J2/P21.json": "9139a609743d077d3b593b479dbe8f2c92a6a5c7c4b1a06eb8035013e362199e",
+    "J2/P25.json": "b5f3a71f69d449785a6c36083a16091939e727aa3b09bf34f7f4c81cc97f2f11",
+    "J2/P30.json": "7f88fed07ed2ba0e4f1eb232db1af158213425e36498c103c2c0f1011cc3e32b",
+    "J2/P32.json": "eeb00b3569c9b603313920f0650098cd750cef8ce8c1bdf37bdbc4f14399faf8"
+  }
+}

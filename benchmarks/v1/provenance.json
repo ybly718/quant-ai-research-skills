@@ -1,0 +1,30 @@
+{
+  "scope": "First 20 score files copied byte-for-byte from the sealed historical run; conditions unblinded after completed evidence review.",
+  "score_file_count": 20,
+  "sha256": {
+    "scores/J1/P01.json": "5c894306d987c5b1e36bc2b660eaedcfdad88f27e81def20dcd8362a8bdb1fa7",
+    "scores/J1/P05.json": "2a1ad4ada79d4db3a67fd06a478725975f366fcb2cc8ce8779c7b29a4fd83634",
+    "scores/J1/P10.json": "9deaa719b23212d8cc97f22ee544584a76a8e4e06490a9b2998f7c139516e9f1",
+    "scores/J1/P12.json": "273479918e44ec9cd4836866fd68f1483eab73c0a7820f3a82b6023c079dc328",
+    "scores/J1/P13.json": "034c0a59093c740ad911fe71401cac5d0b974b5121e2434f43702457db403a9a",
+    "scores/J1/P18.json": "b22522f6749285843850c1c5d34412cec1b01a6269760949b336612135f7cb29",
+    "scores/J1/P21.json": "e7084d88eb891f9fd6857ea133a3b0a3b8295e06a88500321036ada2312c6820",
+    "scores/J1/P25.json": "2d630c55f717582135a827a4c013ca1bbd8b2038f6cc872756fda3a9b2e70826",
+    "scores/J1/P30.json": "11c15790531acab407946c41a91b3dc5399ddd5181d39ded3659353679e6969e",
+    "scores/J1/P32.json": "8576fdf3738365f90f9a27b2c5b5f82b0415b2722f2353e591ce129fee9c9cc2",
+    "scores/J2/P01.json": "233177afe70ee1a6019b3bb88b08b6d510d4ab0d79a3ba5c6778200d0ec76b97",
+    "scores/J2/P05.json": "eb9a330ee9a80b68bb29bfebdf41e3193acb509374093261e5fc22733898cb8b",
+    "scores/J2/P10.json": "df08e4dc6a5e165da746a1993a358a6225591b57a84bfa2ab29d6ad68197222a",
+    "scores/J2/P12.json": "ccd3b5008cc67a01a7f8457c1be0e48195e4829a29a69d5a29e8ae68ba4072e4",
+    "scores/J2/P13.json": "6b79ad79d829464fbf2c398683cb1365d1df7e00eb115222a5205df3301291bc",
+    "scores/J2/P18.json": "c35e13da965461999dcb2804e19e2d0724304d0855f63e433f546fe4e09de050",
+    "scores/J2/P21.json": "9139a609743d077d3b593b479dbe8f2c92a6a5c7c4b1a06eb8035013e362199e",
+    "scores/J2/P25.json": "b5f3a71f69d449785a6c36083a16091939e727aa3b09bf34f7f4c81cc97f2f11",
+    "scores/J2/P30.json": "7f88fed07ed2ba0e4f1eb232db1af158213425e36498c103c2c0f1011cc3e32b",
+    "scores/J2/P32.json": "eeb00b3569c9b603313920f0650098cd750cef8ce8c1bdf37bdbc4f14399faf8",
+    "rubric.json": "459a6597dc9ce7c6dd1f4ce48e2c553a6d901cf1b4ffa257f93511e42d56d4fb",
+    "papers.json": "6ff66eb94aedac9bee09b95bcca8bac7e26979e709f1bbf04959d44c518bb6b5",
+    "views.json": "6bbaf1e6120877d3e77a5b7b38a76d02d285c9859d3b113340c0de1ac50615e6",
+    "aggregate.json": "92ceba5e3da10a3034a626724cf3fcb6c6c16014cbdc2e134cec38e156067ff2"
+  }
+}

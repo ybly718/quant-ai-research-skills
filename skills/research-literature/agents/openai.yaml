@@ -1,0 +1,6 @@
+interface:
+  display_name: "科研文献调研"
+  short_description: "核对多库文献、全文版本与原文证据，形成可研究的缺口与证据矩阵"
+  default_prompt: "用 $research-literature 调研这个问题，给出版本可追溯的证据矩阵和可检验缺口。"
+policy:
+  allow_implicit_invocation: true

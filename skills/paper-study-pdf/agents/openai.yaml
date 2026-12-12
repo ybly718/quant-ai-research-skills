@@ -1,0 +1,7 @@
+interface:
+  display_name: "论文讲解与代码对照PDF"
+  short_description: "先讲清论文，再核对作者代码；附中文全文译文与原文PDF"
+  default_prompt: "使用 $paper-study-pdf，将这篇论文整理为论文讲解、作者代码对照、中文全文译文和末尾原文PDF的合订阅读材料。"
+
+policy:
+  allow_implicit_invocation: true

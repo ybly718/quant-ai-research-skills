@@ -1,0 +1,6 @@
+interface:
+  display_name: "量化与 AI 科研全流程"
+  short_description: "组织选题检索、论文精读、受控实验、写作审阅与复现归档的完整科研链条"
+  default_prompt: "使用 $quant-ai-research，接续当前材料，按阶段证据推进量化或 AI 科研任务。"
+policy:
+  allow_implicit_invocation: true

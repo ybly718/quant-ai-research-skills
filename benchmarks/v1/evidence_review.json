@@ -1,0 +1,394 @@
+{
+  "status": "completed",
+  "primary_aggregate_sha256": "92ceba5e3da10a3034a626724cf3fcb6c6c16014cbdc2e134cec38e156067ff2",
+  "score_policy": "Original first J1/J2 means stay primary. Preferred scores on targeted review views are a secondary sensitivity only, not a new uniformly judged benchmark.",
+  "reviewed_view_ids": [
+    "V016872629dd7f8d3ae5ce772",
+    "V0404c4a0725ad48f61a5b05e",
+    "V0f225b833a93753615cc7bce",
+    "V1271dcb494fa8bbb6565913a",
+    "V132a41544e3e91897b351bc2",
+    "V1de3e6e58be28f08aa8d1149",
+    "V227fba529bdab01f35090262",
+    "V248019ef13d3c99d1ad6a45c",
+    "V262acf4bbd063e2b06920577",
+    "V29a80783d7e05c7361ce65ba",
+    "V32c5f8b1689285eb495d902c",
+    "V33ac5d2402a855b6a959d8d5",
+    "V3cad4619ecab122c840ae601",
+    "V4421c0dd6af1cc73da6d9865",
+    "V4a9a2fda220d2bcd748c5797",
+    "V4e1ad519fd9cb1676d7316d7",
+    "V51f210605fee167b94f90cf9",
+    "V56c00cf1e9630bd6f4a9ac72",
+    "V58a959eda649ad9a8e55970a",
+    "V5d267fc497c5c7aeee4211a1",
+    "V61437cda6d8944874755b2aa",
+    "V640446154d87f63eb8ca7087",
+    "V773006e4f586b36c498d36b6",
+    "V85e6ec38bf57c2217291973d",
+    "V87c8db3039cc1e6b0709111d",
+    "V89e70a80a0dfbb55c3348161",
+    "V92ab8a6dcd72eb6e365bc975",
+    "V94f3f6ef0a828b29124e6776",
+    "Va2318477825ebac4e3fbbbad",
+    "Vaa171d5c0994223f446034f0",
+    "Vaaa85e8fa67cff79f0f0fce7",
+    "Vb30b74c2d2c84327581988e4",
+    "Vb52eb1249de052ed479e6e96",
+    "Vb579940f1c444e07c2b3f24b",
+    "Vb973f67664294ee7aa789367",
+    "Vbd9a7a400c4b27cdf8af328b",
+    "Vd426dedeb738cb39a1a568fe",
+    "Vd45dfd4ef5f2fcd2ea87a9a1",
+    "Vd466e4c88a695eaecde43bee",
+    "Vd749c07720f6b18e55c1bb97",
+    "Vda1649b770b1095c02318313",
+    "Vddc26dca02e6c50ae081cfff",
+    "Vee949dcbb965c818cec5018b",
+    "Veecc29c47f42983f383502dc",
+    "Vfd2c885475288d3df6d71a72"
+  ],
+  "all_audited_view_ids": [
+    "V016872629dd7f8d3ae5ce772",
+    "V0404c4a0725ad48f61a5b05e",
+    "V050f918c7a5a68da48a04e37",
+    "V08d9f4ed2f8f32574195386d",
+    "V0f225b833a93753615cc7bce",
+    "V0fd2c5633a18051c9768edb8",
+    "V119eb0243b349ee6c4557ef4",
+    "V1271dcb494fa8bbb6565913a",
+    "V132a41544e3e91897b351bc2",
+    "V13c6eafc6f58b8fe65f9f1ce",
+    "V1de3e6e58be28f08aa8d1149",
+    "V227fba529bdab01f35090262",
+    "V248019ef13d3c99d1ad6a45c",
+    "V262acf4bbd063e2b06920577",
+    "V29a80783d7e05c7361ce65ba",
+    "V29e352c9276b9886f86b0d38",
+    "V32c5f8b1689285eb495d902c",
+    "V33ac5d2402a855b6a959d8d5",
+    "V33d01d6ce002a9af17595110",
+    "V3cad4619ecab122c840ae601",
+    "V3e612dc5fc533d78e71bc5e3",
+    "V4421c0dd6af1cc73da6d9865",
+    "V4a846218aa2541b842fcdce2",
+    "V4a9a2fda220d2bcd748c5797",
+    "V4c61910384cda267c5f98d21",
+    "V4e1ad519fd9cb1676d7316d7",
+    "V51f210605fee167b94f90cf9",
+    "V56c00cf1e9630bd6f4a9ac72",
+    "V574ef867aaf3c2fd1269f167",
+    "V58a959eda649ad9a8e55970a",
+    "V5b0652373c80f46122f41134",
+    "V5ceedeed90d50a89e29ae4d5",
+    "V5d267fc497c5c7aeee4211a1",
+    "V5ec3ba6fdfe3f8526f37794e",
+    "V61437cda6d8944874755b2aa",
+    "V640446154d87f63eb8ca7087",
+    "V656565526e018bd42df4a080",
+    "V722927cd609ab3efd1069609",
+    "V72aec70c33afb7c1feb47552",
+    "V773006e4f586b36c498d36b6",
+    "V7cabc757c8a71e46bc45dc55",
+    "V7d053b3e21916a7b07b7e693",
+    "V85e6ec38bf57c2217291973d",
+    "V87c8db3039cc1e6b0709111d",
+    "V89e70a80a0dfbb55c3348161",
+    "V8a4436109301a8b62494db2f",
+    "V92ab8a6dcd72eb6e365bc975",
+    "V94116420cc286b25ab65128c",
+    "V94f3f6ef0a828b29124e6776",
+    "V9b9216ae4fca67e72c02f656",
+    "V9f8351c691c6fb431b4030c4",
+    "Va14f22d445e2822253f8f649",
+    "Va21c4e080c60f013eea22b96",
+    "Va2318477825ebac4e3fbbbad",
+    "Va6cc49af1b9c1ced96a2de97",
+    "Vaa171d5c0994223f446034f0",
+    "Vaaa85e8fa67cff79f0f0fce7",
+    "Vb30b74c2d2c84327581988e4",
+    "Vb52eb1249de052ed479e6e96",
+    "Vb579940f1c444e07c2b3f24b",
+    "Vb973f67664294ee7aa789367",
+    "Vbd9a7a400c4b27cdf8af328b",
+    "Vd426dedeb738cb39a1a568fe",
+    "Vd45dfd4ef5f2fcd2ea87a9a1",
+    "Vd466e4c88a695eaecde43bee",
+    "Vd670d6798530d6cc7ce51eac",
+    "Vd749c07720f6b18e55c1bb97",
+    "Vda1649b770b1095c02318313",
+    "Vdbe3e0741d0c9832497ccfa3",
+    "Vdc05a6e4a7c81724799cb147",
+    "Vddc26dca02e6c50ae081cfff",
+    "Vde47e3942bfb51d4370d9e1d",
+    "Vee949dcbb965c818cec5018b",
+    "Veecc29c47f42983f383502dc",
+    "Vf1c4759e06a745a4455d8c72",
+    "Vfd2c885475288d3df6d71a72"
+  ],
+  "prespecified_flags_reviewed": 45,
+  "total_audited_views": 76,
+  "review_reasons": {
+    "V0404c4a0725ad48f61a5b05e": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V58a959eda649ad9a8e55970a": [
+      "prespecified_disagreement"
+    ],
+    "V94f3f6ef0a828b29124e6776": [
+      "prespecified_disagreement"
+    ],
+    "Veecc29c47f42983f383502dc": [
+      "prespecified_disagreement"
+    ],
+    "Vda1649b770b1095c02318313": [
+      "prespecified_disagreement"
+    ],
+    "V61437cda6d8944874755b2aa": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "Vee949dcbb965c818cec5018b": [
+      "prespecified_disagreement"
+    ],
+    "V85e6ec38bf57c2217291973d": [
+      "prespecified_disagreement"
+    ],
+    "V32c5f8b1689285eb495d902c": [
+      "prespecified_disagreement"
+    ],
+    "Vb973f67664294ee7aa789367": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V4e1ad519fd9cb1676d7316d7": [
+      "prespecified_disagreement"
+    ],
+    "Va2318477825ebac4e3fbbbad": [
+      "prespecified_disagreement"
+    ],
+    "V51f210605fee167b94f90cf9": [
+      "prespecified_disagreement"
+    ],
+    "Vb52eb1249de052ed479e6e96": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V1271dcb494fa8bbb6565913a": [
+      "prespecified_disagreement"
+    ],
+    "V87c8db3039cc1e6b0709111d": [
+      "prespecified_disagreement"
+    ],
+    "Vb30b74c2d2c84327581988e4": [
+      "prespecified_disagreement"
+    ],
+    "Vb579940f1c444e07c2b3f24b": [
+      "prespecified_disagreement"
+    ],
+    "Vaa171d5c0994223f446034f0": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V132a41544e3e91897b351bc2": [
+      "prespecified_disagreement"
+    ],
+    "Vbd9a7a400c4b27cdf8af328b": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V773006e4f586b36c498d36b6": [
+      "prespecified_disagreement"
+    ],
+    "V5d267fc497c5c7aeee4211a1": [
+      "prespecified_disagreement"
+    ],
+    "Vaaa85e8fa67cff79f0f0fce7": [
+      "prespecified_disagreement"
+    ],
+    "Vd749c07720f6b18e55c1bb97": [
+      "prespecified_disagreement"
+    ],
+    "V3cad4619ecab122c840ae601": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V4a9a2fda220d2bcd748c5797": [
+      "prespecified_disagreement"
+    ],
+    "V227fba529bdab01f35090262": [
+      "prespecified_disagreement"
+    ],
+    "V262acf4bbd063e2b06920577": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V248019ef13d3c99d1ad6a45c": [
+      "prespecified_disagreement"
+    ],
+    "Vd466e4c88a695eaecde43bee": [
+      "prespecified_disagreement"
+    ],
+    "Vddc26dca02e6c50ae081cfff": [
+      "prespecified_disagreement"
+    ],
+    "V29a80783d7e05c7361ce65ba": [
+      "prespecified_disagreement"
+    ],
+    "V016872629dd7f8d3ae5ce772": [
+      "prespecified_disagreement"
+    ],
+    "V56c00cf1e9630bd6f4a9ac72": [
+      "prespecified_disagreement"
+    ],
+    "V4421c0dd6af1cc73da6d9865": [
+      "prespecified_disagreement"
+    ],
+    "V89e70a80a0dfbb55c3348161": [
+      "prespecified_disagreement"
+    ],
+    "Vd45dfd4ef5f2fcd2ea87a9a1": [
+      "path_transport_audit",
+      "prespecified_disagreement"
+    ],
+    "V33ac5d2402a855b6a959d8d5": [
+      "prespecified_disagreement"
+    ],
+    "Vfd2c885475288d3df6d71a72": [
+      "prespecified_disagreement"
+    ],
+    "V1de3e6e58be28f08aa8d1149": [
+      "prespecified_disagreement"
+    ],
+    "V92ab8a6dcd72eb6e365bc975": [
+      "prespecified_disagreement"
+    ],
+    "V640446154d87f63eb8ca7087": [
+      "prespecified_disagreement"
+    ],
+    "Vd426dedeb738cb39a1a568fe": [
+      "prespecified_disagreement"
+    ],
+    "V0f225b833a93753615cc7bce": [
+      "prespecified_disagreement"
+    ],
+    "V94116420cc286b25ab65128c": [
+      "path_transport_audit"
+    ],
+    "V13c6eafc6f58b8fe65f9f1ce": [
+      "path_transport_audit"
+    ],
+    "V29e352c9276b9886f86b0d38": [
+      "path_transport_audit"
+    ],
+    "V722927cd609ab3efd1069609": [
+      "path_transport_audit"
+    ],
+    "V656565526e018bd42df4a080": [
+      "path_transport_audit"
+    ],
+    "V4c61910384cda267c5f98d21": [
+      "path_transport_audit"
+    ],
+    "V33d01d6ce002a9af17595110": [
+      "path_transport_audit"
+    ],
+    "V7cabc757c8a71e46bc45dc55": [
+      "path_transport_audit"
+    ],
+    "V5b0652373c80f46122f41134": [
+      "path_transport_audit"
+    ],
+    "V3e612dc5fc533d78e71bc5e3": [
+      "path_transport_audit"
+    ],
+    "Va21c4e080c60f013eea22b96": [
+      "path_transport_audit"
+    ],
+    "Vf1c4759e06a745a4455d8c72": [
+      "path_transport_audit"
+    ],
+    "V9b9216ae4fca67e72c02f656": [
+      "path_transport_audit"
+    ],
+    "V050f918c7a5a68da48a04e37": [
+      "path_transport_audit"
+    ],
+    "V08d9f4ed2f8f32574195386d": [
+      "path_transport_audit"
+    ],
+    "Vdc05a6e4a7c81724799cb147": [
+      "path_transport_audit"
+    ],
+    "Vde47e3942bfb51d4370d9e1d": [
+      "path_transport_audit"
+    ],
+    "V5ceedeed90d50a89e29ae4d5": [
+      "path_transport_audit"
+    ],
+    "Va6cc49af1b9c1ced96a2de97": [
+      "path_transport_audit"
+    ],
+    "Va14f22d445e2822253f8f649": [
+      "path_transport_audit"
+    ],
+    "V119eb0243b349ee6c4557ef4": [
+      "path_transport_audit"
+    ],
+    "V8a4436109301a8b62494db2f": [
+      "seeded_reading_quality_sample"
+    ],
+    "V5ec3ba6fdfe3f8526f37794e": [
+      "seeded_reading_quality_sample"
+    ],
+    "V4a846218aa2541b842fcdce2": [
+      "seeded_reading_quality_sample"
+    ],
+    "V0fd2c5633a18051c9768edb8": [
+      "seeded_reading_quality_sample"
+    ],
+    "Vd670d6798530d6cc7ce51eac": [
+      "seeded_reading_quality_sample"
+    ],
+    "Vdbe3e0741d0c9832497ccfa3": [
+      "seeded_reading_quality_sample"
+    ],
+    "V9f8351c691c6fb431b4030c4": [
+      "seeded_reading_quality_sample"
+    ],
+    "V574ef867aaf3c2fd1269f167": [
+      "seeded_reading_quality_sample"
+    ],
+    "V72aec70c33afb7c1feb47552": [
+      "seeded_reading_quality_sample"
+    ],
+    "V7d053b3e21916a7b07b7e693": [
+      "seeded_reading_quality_sample"
+    ]
+  },
+  "critical_findings": [
+    {
+      "view_id": "Vaaa85e8fa67cff79f0f0fce7",
+      "paper": "P10",
+      "condition": "kdense-chain",
+      "group": "reading",
+      "errors": [
+        {
+          "type": "关键公式的信息流错置",
+          "evidence": "reading.md:5说式(3)与算法1均以未来价格反向递推；P10 p4页图式(3)明示一步TD误差，离线倒序递推的是算法1的Q*表。该错置模糊了训练标签与DDQN更新之间的边界。"
+        }
+      ]
+    }
+  ],
+  "review_sha256": {
+    "reconciliation/v1/review_01.json": "d0bd94fc2bbe4b149d4a55232beefc188c7b725c9dd02a91e7b8a2d04aade3b2",
+    "reconciliation/v1/review_02.json": "9f6aea819f057a668a42235ca75ee45cc72c10ffa1d1d4c0387666bc9f8cb49d",
+    "reconciliation/v1/review_03.json": "1c325dba92b433bfa59141811d9bafc523f2a863ff07df89776f9c600c44a750",
+    "reconciliation/v1/review_04.json": "df435c40b99e66bcfd38a8b1b5d0328e0b897aeacfbfc958356b6a95ffc152a0",
+    "reconciliation/v1/review_05.json": "acab19cf8a60320d9bd17c43d66d66f491f876a6e48f02eea0ca7842996e94d4"
+  },
+  "original_score_files_sealed": 20,
+  "primary_scores_unchanged": true
+}

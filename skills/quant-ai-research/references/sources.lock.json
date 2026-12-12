@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "verified_date": "2026-12-12",
+  "scope": "source inspection; no upstream executable code imported",
+  "additional_reviewed_modules": [
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/hypothesis-generation/SKILL.md",
+      "blob_sha": "cac00e1e0980402f14722af084e9305fdf965a57",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/hypothesis-generation/SKILL.md"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/experimental-design/SKILL.md",
+      "blob_sha": "ee14f9ed795c791ac80e3ea946858d97d09c3e50",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/experimental-design/SKILL.md"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/scientific-critical-thinking/SKILL.md",
+      "blob_sha": "2a2fc151b5b13e4e11ece7410f21a14d5b25e30d",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-critical-thinking/SKILL.md"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/scientific-writing/SKILL.md",
+      "blob_sha": "446993fcd4716ae54ab74bc2a91e3bc5af5235c7",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-writing/SKILL.md"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/peer-review/SKILL.md",
+      "blob_sha": "d4f3c3e3b5c19fec2518d569ded7e37ac96a964b",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/peer-review/SKILL.md"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/statistical-analysis/SKILL.md",
+      "blob_sha": "4ea7453a12e63f0dbc31d7a47ed41fe3ff4c4c1a",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/statistical-analysis/SKILL.md"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/scientific-visualization/SKILL.md",
+      "blob_sha": "44ea38c24fb5015535254bfd9b5ae9a856195408",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/SKILL.md"
+    },
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "path": "skills/statistical-power/SKILL.md",
+      "blob_sha": "012cc67f7794ac280ad39383add39afda7ac719a",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/statistical-power/SKILL.md"
+    },
+    {
+      "repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "path": "0-autoresearch-skill/SKILL.md",
+      "blob_sha": "cf2ef23d6f571624bc950d3b0de4797308cd9955",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/0-autoresearch-skill/SKILL.md"
+    },
+    {
+      "repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "path": "20-ml-paper-writing/ml-paper-writing/SKILL.md",
+      "blob_sha": "2090941c1d1e6b619e5ab32147741546c8dbdb09",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/20-ml-paper-writing/ml-paper-writing/SKILL.md"
+    },
+    {
+      "repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "path": "21-research-ideation/brainstorming-research-ideas/SKILL.md",
+      "blob_sha": "f5427a507c009fe0a91e51e213b340987334adb4",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/21-research-ideation/brainstorming-research-ideas/SKILL.md"
+    },
+    {
+      "repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "path": "22-agent-native-research-artifact/research-manager/SKILL.md",
+      "blob_sha": "64c7ceab1dc14cd8294463f973b47b0134256330",
+      "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/22-agent-native-research-artifact/research-manager/SKILL.md"
+    }
+  ],
+  "repositories": [
+    {
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "skills/paper-lookup/SKILL.md",
+          "blob_sha": "d0b277b07be6f2688fcc2bacee1b58c971ece2f7",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/paper-lookup/SKILL.md"
+        },
+        {
+          "path": "skills/literature-review/SKILL.md",
+          "blob_sha": "5178dce6419cee412155e7b9dd523d5b2ef703f5",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "22-agent-native-research-artifact/compiler/SKILL.md",
+          "blob_sha": "cff93e181256f836fc31ee49e5dc5fe2cc77f5c9",
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/22-agent-native-research-artifact/compiler/SKILL.md"
+        },
+        {
+          "path": "22-agent-native-research-artifact/rigor-reviewer/SKILL.md",
+          "blob_sha": "dd13ded1423352c47860f40c8b1df971b1259ba3",
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/22-agent-native-research-artifact/rigor-reviewer/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "Future-House/paper-qa",
+      "commit": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "src/paperqa/docs.py",
+          "blob_sha": "82e6a8526fa39e61922d5a7e68a1f53d96a82247",
+          "url": "https://github.com/Future-House/paper-qa/blob/c692d0dfeac4a0296599f7fe21a253a58b7ac12a/src/paperqa/docs.py"
+        },
+        {
+          "path": "src/paperqa/agents/tools.py",
+          "blob_sha": "77b382167dbd2aa4680211709870c4a998a74885",
+          "url": "https://github.com/Future-House/paper-qa/blob/c692d0dfeac4a0296599f7fe21a253a58b7ac12a/src/paperqa/agents/tools.py"
+        }
+      ]
+    },
+    {
+      "repo": "binary-husky/gpt_academic",
+      "commit": "d6bde0fa54373309bd05823a49bda8da019d2c77",
+      "license": "GPL-3.0",
+      "files": [
+        {
+          "path": "crazy_functions/PDF_QA.py",
+          "blob_sha": "c066d5d18bf36f4952f7b6b387ca8ead9d9a802f",
+          "url": "https://github.com/binary-husky/gpt_academic/blob/d6bde0fa54373309bd05823a49bda8da019d2c77/crazy_functions/PDF_QA.py"
+        }
+      ]
+    },
+    {
+      "repo": "kaixindelele/ChatPaper",
+      "commit": "f19b3a4510c24d49a14549a41de4ad4dd32dc6c1",
+      "license": "CC-BY-NC-ND-4.0",
+      "files": [
+        {
+          "path": "chat_paper.py",
+          "blob_sha": "38fa60f99bd92283b72bb3772058c9620c0b1bb6",
+          "url": "https://github.com/kaixindelele/ChatPaper/blob/f19b3a4510c24d49a14549a41de4ad4dd32dc6c1/chat_paper.py"
+        }
+      ]
+    },
+    {
+      "repo": "PDFMathTranslate/PDFMathTranslate",
+      "commit": "2d09ac3f27dc942e4eb2e51e979b9b7938110961",
+      "license": "AGPL-3.0",
+      "files": [
+        {
+          "path": "pdf2zh/converter.py",
+          "blob_sha": "ff6dce83de0a9d46affaf035acfd58c7a70164ec",
+          "url": "https://github.com/PDFMathTranslate/PDFMathTranslate/blob/2d09ac3f27dc942e4eb2e51e979b9b7938110961/pdf2zh/converter.py"
+        }
+      ]
+    },
+    {
+      "repo": "zotero/zotero",
+      "commit": "f6c78ad89f9d87261561525e4917e520d27a86d0",
+      "license": "AGPL-3.0",
+      "files": [
+        {
+          "path": "chrome/content/zotero/xpcom/annotations.js",
+          "blob_sha": "7a50b11fe5846d8b4a7281dd81defe27b79183e7",
+          "url": "https://github.com/zotero/zotero/blob/f6c78ad89f9d87261561525e4917e520d27a86d0/chrome/content/zotero/xpcom/annotations.js"
+        }
+      ]
+    },
+    {
+      "repo": "HKUDS/DeepTutor",
+      "commit": "9fb92e0e84b9c5bebf684438964a3750c2a4ec5d",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "deeptutor/tools/research_tools.py",
+          "blob_sha": "9e38d5798538f472e9fe2e1d5b529ac2af99de28",
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/deeptutor/tools/research_tools.py"
+        },
+        {
+          "path": "deeptutor/capabilities/reading/tools.py",
+          "blob_sha": "68df91f51ac2cdcc87f66676990bbf70f56a430c",
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/deeptutor/capabilities/reading/tools.py"
+        }
+      ]
+    }
+  ]
+}

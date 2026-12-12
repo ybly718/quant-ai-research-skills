@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "papers": [
+    {
+      "paper_id": "P01",
+      "library_rank": 1,
+      "title": "AlphaAgent: LLM-Driven Alpha Mining with Regularized Exploration to Counteract Alpha Decay",
+      "original_sha256": "cf620c3b33a98edd4124230458b65741e1767fa37a3a180828de1035ded52ab1",
+      "pages": 10,
+      "text_characters": 60384,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "source_url": "https://arxiv.org/pdf/2502.16789"
+    },
+    {
+      "paper_id": "P05",
+      "library_rank": 5,
+      "title": "AlphaForge: A Framework to Mine and Dynamically Combine Formulaic Alpha Factors",
+      "original_sha256": "8b7ea3ea0f5b981536b8273db02ac8501987ac616039cf707f1a799b33e9bd36",
+      "pages": 9,
+      "text_characters": 47371,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "source_url": "https://ojs.aaai.org/index.php/AAAI/article/download/33365/35520"
+    },
+    {
+      "paper_id": "P10",
+      "library_rank": 10,
+      "title": "EarnHFT: Efficient Hierarchical Reinforcement Learning for High Frequency Trading",
+      "original_sha256": "27945e1362f5428d7ce2e75d6ab59ac024d9e9bcbb092cb27c30bd34e4e1035e",
+      "pages": 8,
+      "text_characters": 41473,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "source_url": "https://ojs.aaai.org/index.php/AAAI/article/download/29384/30614"
+    },
+    {
+      "paper_id": "P12",
+      "library_rank": 12,
+      "title": "LOB-Bench: Benchmarking Generative AI for Finance -- an Application to Limit Order Book Data",
+      "original_sha256": "093cc21a6d24bfbe9c34c109a26f33a284003fa2acf57060c8c38b215cf51ce4",
+      "pages": 24,
+      "text_characters": 62670,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        9,
+        10
+      ],
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/nagy25a/nagy25a.pdf"
+    },
+    {
+      "paper_id": "P13",
+      "library_rank": 13,
+      "title": "Pre-training Time Series Models with Stock Data Customization",
+      "original_sha256": "7338c8cb7738af06422ccadce9301be6bbeef2ede2a0e7f0c8bb6d4c17a394ba",
+      "pages": 12,
+      "text_characters": 75296,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        9
+      ],
+      "source_url": "https://arxiv.org/pdf/2506.16746"
+    },
+    {
+      "paper_id": "P18",
+      "library_rank": 18,
+      "title": "Mamba Meets Financial Markets: A Graph-Mamba Approach for Stock Price Prediction",
+      "original_sha256": "bdd66b30d88eb50d1e73ca284929c55e5f4793d2567cb3a03256d11e243b1c2b",
+      "pages": 5,
+      "text_characters": 28974,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "source_url": "https://arxiv.org/pdf/2410.03707"
+    },
+    {
+      "paper_id": "P21",
+      "library_rank": 21,
+      "title": "Order Book Filtration and Directional Signal Extraction at High Frequency",
+      "original_sha256": "17dcb47fb7282bfe2195625ca43adc6b6064b0a5c820182a489d140349d33831",
+      "pages": 21,
+      "text_characters": 76126,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        12,
+        14,
+        15
+      ],
+      "source_url": "https://arxiv.org/pdf/2507.22712"
+    },
+    {
+      "paper_id": "P25",
+      "library_rank": 25,
+      "title": "Factor Momentum and the Momentum Factor",
+      "original_sha256": "00af3d637aedf63d0c10023ec474614335d807c72b547fdecbe2dc2da634fdd3",
+      "pages": 54,
+      "text_characters": 100905,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        36
+      ],
+      "source_url": "https://www.nber.org/papers/w25551.pdf"
+    },
+    {
+      "paper_id": "P30",
+      "library_rank": 30,
+      "title": "Latent Variable Estimation in Bayesian Black-Litterman Models",
+      "original_sha256": "3c02db9abbed9491bb1c574acbf2e8c4f159ff63be05cfbc4e17474ee1629ea4",
+      "pages": 48,
+      "text_characters": 83902,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        19,
+        20
+      ],
+      "source_url": "https://arxiv.org/pdf/2505.02185"
+    },
+    {
+      "paper_id": "P32",
+      "library_rank": 32,
+      "title": "Does Overnight News Explain Overnight Returns?",
+      "original_sha256": "9ac5796c29529683383b82c08dfca7e57d1eb7c3e039df1d59a56dd339cc19bd",
+      "pages": 43,
+      "text_characters": 86600,
+      "selected_pages": [
+        1,
+        2,
+        3,
+        4,
+        22,
+        23,
+        25
+      ],
+      "source_url": "https://arxiv.org/pdf/2507.04481"
+    }
+  ]
+}

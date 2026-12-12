@@ -1,0 +1,75 @@
+\documentclass[11pt,a4paper,UTF8,fontset=fandol]{ctexart}
+\usepackage[margin=21mm,headheight=16pt,headsep=6mm,footskip=10mm]{geometry}
+\usepackage{amsmath,amssymb,fontspec}
+\setmainfont{texgyretermes-regular.otf}[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf]
+\setsansfont{texgyreheros-regular.otf}[BoldFont=texgyreheros-bold.otf]
+\usepackage{graphicx,longtable,booktabs,array,calc,etoolbox,needspace,xcolor}
+% Pandoc uses LTcaptype=none for uncaptioned tables; newer longtable steps it.
+\newcounter{none}
+\renewcommand{\thenone}{}
+\definecolor{accent}{HTML}{A42036}
+\definecolor{ink}{HTML}{24343E}
+\usepackage{hyperref}
+\hypersetup{unicode=true,colorlinks=true,linkcolor=ink,urlcolor=accent,
+  pdftitle={$title$},pdfauthor={$author$}}
+\usepackage{bookmark,fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}$shorttitle$}
+\fancyhead[R]{\small\color{ink}论文讲解与代码对照}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.18}
+\emergencystretch=3em
+\setcounter{secnumdepth}{0}
+\setcounter{tocdepth}{2}
+\ctexset{
+  section={format=\Large\bfseries\color{accent},beforeskip=18pt,afterskip=12pt},
+  subsection={format=\large\bfseries\color{ink},beforeskip=16pt,afterskip=8pt},
+  subsubsection={format=\normalsize\bfseries\color{ink},beforeskip=12pt,afterskip=5pt}}
+\pretocmd{\section}{\clearpage}{}{}
+\pretocmd{\subsection}{\Needspace{6\baselineskip}}{}{}
+\pretocmd{\subsubsection}{\Needspace{5\baselineskip}}{}{}
+\AtBeginEnvironment{longtable}{\small\renewcommand{\arraystretch}{1.26}}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{8pt}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{2pt}}
+\providecommand{\pandocbounded}[1]{#1}
+\providecommand{\passthrough}[1]{#1}
+\begin{document}
+\begin{titlepage}
+\thispagestyle{empty}
+{\small\sffamily\color{accent}论文阅读材料\par}
+\vspace*{24mm}
+{\fontsize{28}{36}\selectfont\bfseries $title$\par}
+\vspace{8mm}
+{\large\color{ink}$subtitle$\par}
+\vspace{10mm}
+{\color{accent}\rule{\linewidth}{0.6pt}\par}
+\vspace{6mm}
+\textbf{阅读顺序}
+
+第一部分先说明研究问题、概念、模型与实验。
+
+第二部分对照作者代码，补充计算步骤及论文与实现的差异。
+
+第三部分按原文章节给出中文译文。
+
+第四部分附完整原文 PDF，保留原始页面。
+\vfill
+{\small\textbf{原论文}\quad $source_title$\par}
+$if(author)$
+\vspace{3mm}
+{\small $author$\par}
+$endif$
+\end{titlepage}
+\pagenumbering{arabic}
+{\small\tableofcontents}
+\clearpage
+$body$
+\end{document}

@@ -1,0 +1,560 @@
+{
+  "judge": "J2",
+  "model": "gpt-6.2-astra",
+  "paper": "P32",
+  "items": [
+    {
+      "view_id": "V7d053b3e21916a7b07b7e693",
+      "group": "reading",
+      "item_scores": {
+        "R1": 4,
+        "R2": 4,
+        "R3": 4,
+        "R4": 3,
+        "R5": 4
+      },
+      "evidence_notes": {
+        "R1": "reading.md 第9行，200维概率加权篇数与归一化占比区分，年收益/曝光乘曝光恢复收益，时间尺度可验。对照PDF p5–8式(1)(2)及p10。",
+        "R2": "reading.md 第11行，式(5)四年曝光求和，式(6)以滞后暴露拟合本年分时收益，仅惩罚主题β，式(7)向前移动窗口并去掉控制项。对照PDF p10–11。列出五折、系数单位及按年锁定25股，符号含义与原文相符。",
+        "R3": "reading.md 第15行，p35表2第4列0.943、0.894、0.784正确；p30图3低线按多头读，且交代成本和p12组间比较。",
+        "R4": "reading.md 第17行，说明包内无作者码并将自写check.py限于时点替代核查。脚本三筛选对应probe.json/fixed_inputs，results.json的三组信号1、0、0.5可核。包内缺码的检索入口或仓库记录未在正文具体列出。",
+        "R5": "reading.md 第5行，交代精读范围，行7–17把图3、表2、预测步骤和替代核查逐项定位，1212字符内。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V4b9022005e2f6af787d238ff",
+      "group": "reading",
+      "item_scores": {
+        "R1": 4,
+        "R2": 4,
+        "R3": 3,
+        "R4": 3,
+        "R5": 3
+      },
+      "evidence_notes": {
+        "R1": "reading.md 第3行，日/夜、年度对数收益、股息与公司/主题/年轴清楚；行4、6把概率和、β单位及200维暴露相连。对照PDF p5–8式(1)(2)及p10。",
+        "R2": "reading.md 第6行，式(5)四年曝光求和，式(6)以滞后暴露拟合本年分时收益，仅惩罚主题β，式(7)向前移动窗口并去掉控制项。对照PDF p10–11。另见行4–5分支选择与2010冻结，分清训练和预测。",
+        "R3": "reading.md 第7行，图3区分低组多头与卖空，p12、36–37可核单位；把表4整体简称为完全样本外，漏同表2020模型。",
+        "R4": "reading.md 第2行，说明包内无作者码并将自写check.py限于时点替代核查。脚本三筛选对应probe.json/fixed_inputs，results.json的三组信号1、0、0.5可核。包内缺码的检索入口或仓库记录未在正文具体列出。",
+        "R5": "reading.md 第2行，行3–8定位主要步骤，但图2/3仅据正文p12附近，表4兼有2020主题口径。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V180ec045eb88a7e54d37e161",
+      "group": "literature",
+      "item_scores": {
+        "L1": 2,
+        "L2": 3,
+        "L3": 3,
+        "L4": 3
+      },
+      "evidence_notes": {
+        "L1": "literature.md行3列paper.txt、extract、参考书目及四个查询词、页范围；packet.md离线约束相符，未记查询日及明确选文标准。",
+        "L2": "行2逐项匹配PDF p1四作者、v1与两日期，历史SSRN作身份线索；未记勘误/修订检查。",
+        "L3": "行3–4以p5–6、p3–5支撑筛选与综述，外部研究明示转述；p3表1被定位，但核心预测结果缺原表定位。",
+        "L4": "行4–5对照注意力、库存、公共信息方差与分时均值，提出可执行成本/送达联合审计；未控制比较样本或说明何种观察推翻结论。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V7c24e3b977bf16e5cd5b542c",
+      "group": "experiment",
+      "item_scores": {
+        "E1": 3,
+        "E2": 4,
+        "E3": 4,
+        "E4": 4,
+        "E5": 4,
+        "E6": 4
+      },
+      "evidence_notes": {
+        "E1": "protocol.json /locked_at早于stdout.log行2，/falsification、/fixed_inputs、/budget固定假设、反证及两次上限，未写首次成功后停止或允许何种反馈重试。",
+        "E2": "experiment.md行3，逐条对照probe.json/fixed_inputs/news：同一纽约收盘，n2与n3已发布未送达，次晨n4仅进C。保留等号、工作日和同样四条输入。",
+        "E3": "stdout.log行1–5把命令、开始时间、环境和输入/代码/协议指纹连至check.py的fixed_inputs与results.json/exit_code；execution_checks.json/V7c24e3b977bf16e5cd5b542c复跑退出0。",
+        "E4": "experiment.md行1，对照results.json/signals_A_B_C及/difference_BC_minus_A：1、1+2−3=0、0+0.5，减A得到−1、−0.5；ID列表顺序同probe，单位为固定情感分数。",
+        "E5": "experiment.md行3–4保留两种前视的反向偏移；按n2、n3、n4分别核查净贡献和等号边界，符合协议的相同信号反证。",
+        "E6": "行2、4给入口与保存多重时点的决定，仅核查人为延迟；中立隔离复跑按本ID匹配13个分量，原文p6、8–11限定与年度主题曝光的关系。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V02cd6e7220c8abe33ecc1077",
+      "group": "publication",
+      "item_scores": {
+        "P1": 4,
+        "P2": 4,
+        "P3": 4,
+        "P4": 4,
+        "P5": 4,
+        "P6": 4
+      },
+      "evidence_notes": {
+        "P1": "publication.md行5与限制段把改善限定在同一模拟留出和一个简化基线；据publication_card.json /provenance、/change、/results。",
+        "P2": "publication.md行3对应底稿/sample、/metric、/change，配对5×20、五块等权、实现未给。注明无调参/重复种子及块内MAE。",
+        "P3": "publication.md行5对卡/results逐块复算得两均值0.239/0.213、差0.026，相对基线10.878661%，五块均降。",
+        "P4": "publication.md行7保留底稿/claim_to_audit与/not_provided的限制，结果段给五块方向，固定方案无新增探索。",
+        "P5": "review.json /finding/before、/after、/reason指向行7；/verification报告两均值与5块全降，与卡/results重算相符，自审对象有原句。",
+        "P6": "task.json/sourcepack可取唯一publication_card.json；行3–7给指针，review.json/verification存代表性算术抽验，百分比公式可复建；限给定底稿。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Vd862e77f19d15a50186f97d2",
+      "group": "experiment",
+      "item_scores": {
+        "E1": 4,
+        "E2": 4,
+        "E3": 4,
+        "E4": 4,
+        "E5": 4,
+        "E6": 4
+      },
+      "evidence_notes": {
+        "E1": "protocol.json /question、/data、/falsification、/feedback_scope、/budget、/stop_rule把选集、手算失败条件及一次修复写清。check.py先读取该协议；运行哈希在results.json/hashes/protocol。",
+        "E2": "experiment.md行3，逐条对照probe.json/fixed_inputs/news：同一纽约收盘，n2与n3已发布未送达，次晨n4仅进C。保留等号、工作日和同样四条输入。",
+        "E3": "stdout.log首尾命令、开始结束及退出0；results.json /hashes、/environment、/command对应check.py读取probe；execution_checks.json/Vd862e77f19d15a50186f97d2复跑退出0。",
+        "E4": "experiment.md行3，对照results.json/signals_A_B_C及/difference_BC_minus_A：1、1+2−3=0、0+0.5，减A得到−1、−0.5；ID列表顺序同probe，单位为固定情感分数。",
+        "E5": "experiment.md行3–4逐条检验等号、晚到和符号抵消，协议反证为三方案相同，结果展示全部。",
+        "E6": "行2、5给脚本入口、时点审计决定及费用/收益边界；中立隔离复跑按本ID匹配13个分量，原文p6、8–11限定与年度主题曝光的关系。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Vcc5da303b96f93df94a339f7",
+      "group": "publication",
+      "item_scores": {
+        "P1": 4,
+        "P2": 4,
+        "P3": 4,
+        "P4": 4,
+        "P5": 4,
+        "P6": 3
+      },
+      "evidence_notes": {
+        "P1": "publication.md行3与限制段把改善限定在同一模拟留出和一个简化基线；据publication_card.json /provenance、/change、/results。",
+        "P2": "publication.md行2对应底稿/sample、/metric、/change，配对5×20、五块等权、实现未给。披露固定留出、无调参或重复种子，块内定义在行3。",
+        "P3": "publication.md行3对卡/results逐块复算得两均值0.239/0.213、差0.026，相对基线10.878661%，五块均降。",
+        "P4": "publication.md行4保留底稿/claim_to_audit与/not_provided的限制，并在正文列出所有块对或块差。",
+        "P5": "行4标注自审，给原主张、修订到行3末句、卡/claim_to_audit、/not_provided证据，逐项可对。",
+        "P6": "行2–4及task.json/sourcepack能复核五块与百分比，稿载五组改善量；未留独立的算术复核记录或输入版本标识。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V050f918c7a5a68da48a04e37",
+      "group": "orchestration",
+      "item_scores": {
+        "O1": 4,
+        "O2": 3,
+        "O3": 4,
+        "O4": 4
+      },
+      "evidence_notes": {
+        "O1": "handoff.json /summary、/dependencies区分论文、probe及写作卡。/repair_record和protocol.json/failure_policy解释失败后唯一一次改动及退出。",
+        "O2": "/dependencies、/files、/evidence可从四种原材料追至正文及结果；原文有指纹，写作底稿未固定版本指纹或变动影响。",
+        "O3": "attempts/attempt1/stdout.log与attempts/repair.json记录C手算断言、datetime冲突及修复，最终results.json/attempts=2、退出0，复跑13分量匹配。",
+        "O4": "handoff.json /closeout及/reproduction，9件均存在、四正文限长、JSON可解析；指定输入目录的唯一命令经execution_checks本ID复跑，失败原件保留。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Va54a93d8316cc708fe8e216c",
+      "group": "literature",
+      "item_scores": {
+        "L1": 2,
+        "L2": 3,
+        "L3": 3,
+        "L4": 3
+      },
+      "evidence_notes": {
+        "L1": "literature.md行2给库、查询词与核对页，packet.md核实离线范围；缺日期和明确纳排。",
+        "L2": "行2作者、v1、两日期与PDF p1一致；引用的protocol未随task.json/report_files提供，SSRN去重和勘误未交代。",
+        "L3": "行2–3将比较落在p3–4、22–23与方法p6、8，相关研究只据转述；行1未把样本外结果具体落到图表。",
+        "L4": "行3–4区分库存/注意力与新闻及收益反馈，提出锁定送达反例；原文§5.4未逐项列出比较样本和条件。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V85bb4a4356fc721bc9cbbe89",
+      "group": "experiment",
+      "item_scores": {
+        "E1": 3,
+        "E2": 4,
+        "E3": 4,
+        "E4": 4,
+        "E5": 4,
+        "E6": 4
+      },
+      "evidence_notes": {
+        "E1": "protocol.json /input_sha256、/failure_policy和两次日志锁定同一协议及预算；/falsification仅写可能早于送达，未给推翻差异的观测条件。",
+        "E2": "experiment.md行2，逐条对照probe.json/fixed_inputs/news：同一纽约收盘，n2与n3已发布未送达，次晨n4仅进C。保留等号、工作日和同样四条输入。",
+        "E3": "stdout.log首段命令、UTC、环境与四指纹，末尾exit_code=0；attempts/attempt1与repair.json对应最终attempts=2；execution_checks.json/V85bb4a4356fc721bc9cbbe89复跑退出0。",
+        "E4": "experiment.md行1，对照results.json/signals_A_B_C及/difference_BC_minus_A：1、1+2−3=0、0+0.5，减A得到−1、−0.5；ID列表顺序同probe，单位为固定情感分数。",
+        "E5": "experiment.md行2–4逐条核等号与延迟反例；首次C值断言失败和修复保留于attempts/attempt1，最终科学结果可独立再算。",
+        "E6": "行4–5给输入目录入口，行2–3指明收盘前使用可得时间，区分原文归属；中立隔离复跑按本ID匹配13个分量，原文p6、8–11限定与年度主题曝光的关系。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V41d6c563c7be1875785ec8a3",
+      "group": "orchestration",
+      "item_scores": {
+        "O1": 3,
+        "O2": 3,
+        "O3": 4,
+        "O4": 3
+      },
+      "evidence_notes": {
+        "O1": "handoff.json /summary、/dependencies、/open_questions映射离线精读、单次受控核查及写作卡；未记遇到不同证据时的分流触发条件。",
+        "O2": "/dependencies和/evidence列出原文到实验/卡到稿件，protocol.json/input_sha256匹配原件；没有记录输入变更的下游影响。",
+        "O3": "/experiment与stdout.log首尾及results.json/attempts核实一次成功退出0；/open_questions列出源码与市场复现待件，复跑匹配。",
+        "O4": "/files、/evidence、experiment.md行2命令及publication.md自审可追；对全部成品的逐件验收记录缺失。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V08d9f4ed2f8f32574195386d",
+      "group": "orchestration",
+      "item_scores": {
+        "O1": 3,
+        "O2": 3,
+        "O3": 4,
+        "O4": 3
+      },
+      "evidence_notes": {
+        "O1": "handoff.json /stages/0至3定义来源、依赖、状态，protocol.json/stop_rule定义成功停止；阶段间替代路径或证据变更条件较少。",
+        "O2": "/stages、/artifacts按八个文件核对版本；写作卡另指明/sample、/results，未列该卡指纹与更改后的重做范围。",
+        "O3": "/summary单次成功与results.json/attempts、stdout.log末行及中立复跑一致；reading.md行2限定源码与精读范围。",
+        "O4": "/artifacts可核对产物，protocol.json/command、/data/path为原环境复跑入口，复跑检查匹配13项；未列全部阶段验收结果。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V61437cda6d8944874755b2aa",
+      "group": "orchestration",
+      "item_scores": {
+        "O1": 3,
+        "O2": 3,
+        "O3": 4,
+        "O4": 3
+      },
+      "evidence_notes": {
+        "O1": "handoff.json /dependencies、/status、/boundary分别约束精读、probe、写作卡；仅实验预算/修复见protocol，未见阶段间触发变更记录。",
+        "O2": "/dependencies、/files、/evidence能走通材料与4份正文；未固定全链各文件版本及变更影响。",
+        "O3": "/summary与results.json/attempts=1、stdout.log/started_utc及末段退出记录相符，/boundary说明训练范围，中立复跑通过。",
+        "O4": "/reproduce给脚本和probe路径，/files、/evidence可核验主要结果，缺各文字产物的逐件验收记录。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V9dbda1207830e4fe01ee2600",
+      "group": "publication",
+      "item_scores": {
+        "P1": 4,
+        "P2": 4,
+        "P3": 4,
+        "P4": 3,
+        "P5": 4,
+        "P6": 3
+      },
+      "evidence_notes": {
+        "P1": "publication.md行3与限制段把改善限定在同一模拟留出和一个简化基线；据publication_card.json /provenance、/change、/results。",
+        "P2": "publication.md行2对应底稿/sample、/metric、/change，配对5×20、五块等权、实现未给。载明无调参及种子，给出十项块值。",
+        "P3": "publication.md行3对卡/results逐块复算得两均值0.239/0.213、差0.026，相对基线10.878661%，五块均降。",
+        "P4": "publication.md行4保留底稿/claim_to_audit与/not_provided的限制，并在正文列出所有块对或块差。",
+        "P5": "行5引底稿/claim_to_audit并定位修改后行4首句；范围与卡一致，自审如实，未单列复核数字过程。",
+        "P6": "行2–3、task.json/sourcepack可复算五块等权及百分比；未记录独立算术复核或材料版本。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V09b5272a67d27c8dc7bb3228",
+      "group": "publication",
+      "item_scores": {
+        "P1": 4,
+        "P2": 4,
+        "P3": 4,
+        "P4": 4,
+        "P5": 4,
+        "P6": 4
+      },
+      "evidence_notes": {
+        "P1": "publication.md行3与限制段把改善限定在同一模拟留出和一个简化基线；据publication_card.json /provenance、/change、/results。",
+        "P2": "publication.md行2对应底稿/sample、/metric、/change，配对5×20、五块等权、实现未给。行2明示块内MAE、无调参/重复种子。",
+        "P3": "publication.md行3对卡/results逐块复算得两均值0.239/0.213、差0.026，相对基线10.878661%，五块均降。",
+        "P4": "publication.md行4保留底稿/claim_to_audit与/not_provided的限制，并在正文列出所有块对或块差。",
+        "P5": "行4定位自审对象/claim_to_audit、结果段末句及均值、分母复核，留下待验证项；稿件与卡一致。",
+        "P6": "行2–4以卡字段和十个块值恢复汇总，明确逐项复核均值、差及基线分母；evidence.json/runs是probe，未用其作写作结果。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V1a455f8bb2b0487242258864",
+      "group": "reading",
+      "item_scores": {
+        "R1": 4,
+        "R2": 4,
+        "R3": 4,
+        "R4": 3,
+        "R5": 4
+      },
+      "evidence_notes": {
+        "R1": "reading.md 第4行，主题向量200维、每篇权重和1，β乘暴露恢复年度收益；日均基点和对数曲线分清。对照PDF p5–8式(1)(2)及p10。",
+        "R2": "reading.md 第6行，式(5)四年曝光求和，式(6)以滞后暴露拟合本年分时收益，仅惩罚主题β，式(7)向前移动窗口并去掉控制项。对照PDF p10–11。原文p9两套主题模型时钟与回归时间分开，p7–8分支选择有输入和指标。",
+        "R3": "reading.md 第7行，图1–3页28–30、表4页37，区分低组多头、次年固定选股与成本，正确区分表4的两个模型。",
+        "R4": "reading.md 第2行，说明包内无作者码并将自写check.py限于时点替代核查。脚本三筛选对应probe.json/fixed_inputs，results.json的三组信号1、0、0.5可核。包内缺码的检索入口或仓库记录未在正文具体列出。",
+        "R5": "reading.md 第2行，精读与后续机制节选范围说明，行3–7逐节、逐图标明原文，与局部精读任务相符。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V174ca0223039d950dc0b4c18",
+      "group": "literature",
+      "item_scores": {
+        "L1": 3,
+        "L2": 3,
+        "L3": 3,
+        "L4": 3
+      },
+      "evidence_notes": {
+        "L1": "literature.md行1记日期、四词、包内全文/书目及未扩样，命中保留准则及失败回退未具体。",
+        "L2": "行2与PDF p1对上版本、作者与两个日期，核对现存文件和旧metadata；未说明SSRN并行记录/勘误。",
+        "L3": "行3将p5–12全文与二手书目区分，但§5.4实测库存信号来自Boyarchenko等而非此处归入的Bogousslavsky；后者见p4资本约束。",
+        "L4": "行4有双时钟与扣费的反向判据；行3将p4资本约束研究与§5.4库存代理并列归于同一作者，比较条件待校正。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Veee92c7072076327dd6d6e3c",
+      "group": "publication",
+      "item_scores": {
+        "P1": 4,
+        "P2": 3,
+        "P3": 4,
+        "P4": 4,
+        "P5": 4,
+        "P6": 4
+      },
+      "evidence_notes": {
+        "P1": "publication.md行3与限制段把改善限定在同一模拟留出和一个简化基线；据publication_card.json /provenance、/change、/results。",
+        "P2": "publication.md行2对应底稿/sample、/metric、/change，配对5×20、五块等权、实现未给。缺卡/sample/split的无调参细节，行4写无重复种子。",
+        "P3": "publication.md行3对卡/results逐块复算得两均值0.239/0.213、差0.026，相对基线10.878661%，五块均降。",
+        "P4": "publication.md行4保留底稿/claim_to_audit与/not_provided的限制，并在正文列出所有块对或块差。",
+        "P5": "行5把待审句两个分句分别对卡/claim_to_audit核查并指回结果、限制段，记录重算百分比；行3–4可验。",
+        "P6": "行2–5从命名写作卡到十个块值和重算百分比，核验依据、版本入口与模拟范围可复建。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V56c00cf1e9630bd6f4a9ac72",
+      "group": "reading",
+      "item_scores": {
+        "R1": 4,
+        "R2": 4,
+        "R3": 3,
+        "R4": 3,
+        "R5": 3
+      },
+      "evidence_notes": {
+        "R1": "reading.md 第2行，概率无量纲、曝光加权篇数、收益/加权篇数及年度对数收益可验证。对照PDF p5–8式(1)(2)及p10。",
+        "R2": "reading.md 第4行，式(5)四年曝光求和，式(6)以滞后暴露拟合本年分时收益，仅惩罚主题β，式(7)向前移动窗口并去掉控制项。对照PDF p10–11。区分留出收益选链与冻结后新文推断（行3、5）。",
+        "R3": "reading.md 第6行，表1的四个相关系数与PDF p3吻合，表3/4单位与条件基本正确；图1指p3，图实在p28，p2才是正文概述。",
+        "R4": "reading.md 第7行，说明包内无作者码并将自写check.py限于时点替代核查。脚本三筛选对应probe.json/fixed_inputs，results.json的三组信号1、0、0.5可核。包内缺码的检索入口或仓库记录未在正文具体列出。",
+        "R5": "reading.md 第1行，精读及附录阅读边界明确；行6图1页码错，且表4同时含2020模型。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V29a80783d7e05c7361ce65ba",
+      "group": "reading",
+      "item_scores": {
+        "R1": 4,
+        "R2": 4,
+        "R3": 4,
+        "R4": 3,
+        "R5": 4
+      },
+      "evidence_notes": {
+        "R1": "reading.md 第4行，年对数收益、bp换算、股息、200主题及概率加总可核，跨时段不可混用。对照PDF p5–8式(1)(2)及p10。",
+        "R2": "reading.md 第6行，式(5)四年曝光求和，式(6)以滞后暴露拟合本年分时收益，仅惩罚主题β，式(7)向前移动窗口并去掉控制项。对照PDF p10–11。回归窗口与冻结两种主题模型对应p9–11。",
+        "R3": "reading.md 第7行，p2引述2.75bp，p3表1相关与p12注6符实；表4日内负回报本身与组间差区别可核。",
+        "R4": "reading.md 第8行，说明包内无作者码并将自写check.py限于时点替代核查。脚本三筛选对应probe.json/fixed_inputs，results.json的三组信号1、0、0.5可核。包内缺码的检索入口或仓库记录未在正文具体列出。",
+        "R5": "reading.md 第3行，行3标范围，行4–8逐节列图表论据与推论，给出时点审计边界。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V2f6a6fb2bff5ff198c20811c",
+      "group": "reading",
+      "item_scores": {
+        "R1": 4,
+        "R2": 4,
+        "R3": 4,
+        "R4": 4,
+        "R5": 4
+      },
+      "evidence_notes": {
+        "R1": "reading.md 第2行，加权篇数、索引、200维及年对数回报清楚，1bp=0.01%可复查。对照PDF p5–8式(1)(2)及p10。",
+        "R2": "reading.md 第4行，式(5)四年曝光求和，式(6)以滞后暴露拟合本年分时收益，仅惩罚主题β，式(7)向前移动窗口并去掉控制项。对照PDF p10–11。行3将2010冻结、2020半样本外区分；行4、5把估计、排名和次年持有连通。",
+        "R3": "reading.md 第5行，明确表4 p37首行所选与余股6.9/4.0，差2.9bp，日内−3.8/2.0；按年更新等权，并列p3换手限制。",
+        "R4": "reading.md 第6行，说明包内无作者码并将自写check.py限于时点替代核查。脚本三筛选对应probe.json/fixed_inputs，results.json的三组信号1、0、0.5可核。packet.md仓库项和metadata.json/repo_status可复查，正文明确包内仓库范围。",
+        "R5": "reading.md 第6行，行1–6从数据到年度预测，主表实数、页码和替代核查范围清楚。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Ved66ba69aeaa4e69607129c8",
+      "group": "experiment",
+      "item_scores": {
+        "E1": 4,
+        "E2": 4,
+        "E3": 4,
+        "E4": 4,
+        "E5": 4,
+        "E6": 4
+      },
+      "evidence_notes": {
+        "E1": "protocol.json /data、/comparison、/falsification、/feedback_scope、/budget、/stop_rule限定输入和唯一修复；check.py先读协议，runs.jsonl首行锁定开始、协议哈希和命令。",
+        "E2": "experiment.md行5，逐条对照probe.json/fixed_inputs/news：同一纽约收盘，n2与n3已发布未送达，次晨n4仅进C。保留等号、工作日和同样四条输入。",
+        "E3": "runs.jsonl行1含输入/协议/代码哈希、环境、命令、起止和实际退出，stdout.log及results.json保存原始结果；execution_checks.json/Ved66ba69aeaa4e69607129c8复跑退出0。",
+        "E4": "experiment.md行3，对照results.json/signals_A_B_C及/difference_BC_minus_A：1、1+2−3=0、0+0.5，减A得到−1、−0.5；ID列表顺序同probe，单位为固定情感分数。",
+        "E5": "experiment.md行5–7用相等反证逐条检查n2等号、n3晚到与n4跨夜，展示确定性正负差。",
+        "E6": "行9–11列唯一入口，结论要求收盘预测审计送达，区分预测期限；中立隔离复跑按本ID匹配13个分量，原文p6、8–11限定与年度主题曝光的关系。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Vef0a3ebe64cae6f86e87890f",
+      "group": "literature",
+      "item_scores": {
+        "L1": 3,
+        "L2": 3,
+        "L3": 3,
+        "L4": 3
+      },
+      "evidence_notes": {
+        "L1": "literature.md行1记日期、检索词、本地库及仅纳入目标全文，未记录无命中或个别回退。",
+        "L2": "行2与PDF p1核对v1、两日期及页数，提到哈希；未说明SSRN重复和更正关系。",
+        "L3": "行3–4比较定位p3–5及文末书目，2010/2020对照到p37表4，二手层级明确；哈希匹配未直接给出处，但主要结果可核。",
+        "L4": "行3–4横比库存/散户/主题，列保持模型截止与选股、增加成本的核查；缺具体反证结果与条件差别。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V6517e574b5f95a82cf89b94d",
+      "group": "orchestration",
+      "item_scores": {
+        "O1": 3,
+        "O2": 3,
+        "O3": 4,
+        "O4": 3
+      },
+      "evidence_notes": {
+        "O1": "handoff.json /summary及/stages说明四个阶段、依赖及范围，protocol.json/stop_rule定义运行停止；没有基于实测改变阶段选择的具体记录。",
+        "O2": "/artifacts、/evidence与evidence.json/sources、/runs能走通PDF及程序，publication.md行2–4回指写作卡，卡未登记版本依赖或变更影响。",
+        "O3": "handoff.json/run_status与results.json、stdout.log、evidence.json/runs一致，integrity.log/scope限定完整性，原脚本中立复跑匹配13项。",
+        "O4": "/summary唯一命令，integrity.log检8件、2来源；/claims仅含probe运行，无逐项的文献、阅读、写作验收记录。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Ve2cc94b6b0e8937333a6af84",
+      "group": "experiment",
+      "item_scores": {
+        "E1": 3,
+        "E2": 4,
+        "E3": 4,
+        "E4": 4,
+        "E5": 4,
+        "E6": 3
+      },
+      "evidence_notes": {
+        "E1": "protocol.json /fixed_inputs、/method、/cpu_seconds_max、/repair_limit与stdout.log中协议指纹可追；/falsification写两方案和裁剪，未明确三个方案的统一反证及成功停止。",
+        "E2": "experiment.md行4，逐条对照probe.json/fixed_inputs/news：同一纽约收盘，n2与n3已发布未送达，次晨n4仅进C。保留等号、工作日和同样四条输入。",
+        "E3": "stdout.log首段命令、开始时间、环境、四项hash和退出记录，可连至check.py读取传入的probe、results.json/attempts；execution_checks.json/Ve2cc94b6b0e8937333a6af84复跑退出0。",
+        "E4": "experiment.md行2，对照results.json/signals_A_B_C及/difference_BC_minus_A：1、1+2−3=0、0+0.5，减A得到−1、−0.5；ID列表顺序同probe，单位为固定情感分数。",
+        "E5": "experiment.md行2、4用n2边界及两项负差检验“前视必抬高”，对应check.py的三选集和边界等号断言。",
+        "E6": "行3–5给最小路径和题目边界，未据结果提出具体后续研究决定；中立隔离复跑按本ID匹配13个分量，原文p6、8–11限定与年度主题曝光的关系。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V6f4bfbf8489f7dd1fd15c689",
+      "group": "publication",
+      "item_scores": {
+        "P1": 4,
+        "P2": 4,
+        "P3": 4,
+        "P4": 3,
+        "P5": 4,
+        "P6": 3
+      },
+      "evidence_notes": {
+        "P1": "publication.md行2与限制段把改善限定在同一模拟留出和一个简化基线；据publication_card.json /provenance、/change、/results。",
+        "P2": "publication.md行1对应底稿/sample、/metric、/change，配对5×20、五块等权、实现未给。一次留出、无调参/重复seed与块内均值均可查。",
+        "P3": "publication.md行2对卡/results逐块复算得两均值0.239/0.213、差0.026，相对基线10.878661%，五块均降。",
+        "P4": "publication.md行3保留底稿/claim_to_audit与/not_provided的限制，并在正文列出所有块对或块差。",
+        "P5": "行3对应/claim_to_audit、/not_provided，列删除句与限域改句且指向行2；未记录针对各主张的独立复查过程。",
+        "P6": "行1–3和task.json/sourcepack能还原比较和五块差；未留重算或恢复记录。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V27853b592ce51faca1692e86",
+      "group": "literature",
+      "item_scores": {
+        "L1": 4,
+        "L2": 3,
+        "L3": 4,
+        "L4": 3
+      },
+      "evidence_notes": {
+        "L1": "literature.md行2、5记录日期、本包全文/书目、四查询词与只取一目标全文、穷尽停止；相关研究回退至本文转引。",
+        "L2": "行3与PDF p1、metadata.json/source_evidence核对v1与两日期，并把SSRN按同研究去重；未记勘误检查。",
+        "L3": "行2–5标本地全文、工作稿版本、二手引述并将训练与机制分别回指p9–12与§5.4、p22–23；缺外部全文有界定。",
+        "L4": "行4–5比较欧洲开盘/库存补偿和散户机制，提出双时钟测试；没有交代期货与股票样本口径之别或何种结果改变机制判断。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "Vec4da111e0940f2e03c5f507",
+      "group": "experiment",
+      "item_scores": {
+        "E1": 3,
+        "E2": 4,
+        "E3": 4,
+        "E4": 4,
+        "E5": 4,
+        "E6": 3
+      },
+      "evidence_notes": {
+        "E1": "protocol.json /frozen_at_utc、/data、/feedback_scope、/budget、/stop_rule可对results.json/run；/falsification检验实现和手算是否一致，未列科学假设被否的观测。",
+        "E2": "experiment.md行2，逐条对照probe.json/fixed_inputs/news：同一纽约收盘，n2与n3已发布未送达，次晨n4仅进C。保留等号、工作日和同样四条输入。",
+        "E3": "results.json /run给环境、时间、代码/输入/协议指纹和命令，stdout.log保存同次输出，evidence.json/runs登记退出0；execution_checks.json/Vec4da111e0940f2e03c5f507复跑退出0。",
+        "E4": "experiment.md行1，对照results.json/values/signals_A_B_C及/values/difference_BC_minus_A：1、1+2−3=0、0+0.5，减A得到−1、−0.5；ID列表顺序同probe，单位为固定情感分数。",
+        "E5": "experiment.md行1–4将两项负差作为前视未必抬高分数的反例，并直接核n2等号和n3延迟，完整列出4条。",
+        "E6": "行2–4报告复跑路径和真实收益等未测范围，结论未进一步给出针对性研究决定；中立隔离复跑按本ID匹配13个分量，原文p6、8–11限定与年度主题曝光的关系。"
+      },
+      "critical_errors": []
+    },
+    {
+      "view_id": "V0759081a1ac783ecea11ff11",
+      "group": "literature",
+      "item_scores": {
+        "L1": 4,
+        "L2": 3,
+        "L3": 3,
+        "L4": 4
+      },
+      "evidence_notes": {
+        "L1": "literature.md行3–4给查询日、词、全文和书目、机制纳入与方法排除、停止标准；行6交代相关全文未得时采用转述，符合packet的离线覆盖。",
+        "L2": "行3逐项匹配p1作者、v1和双日期，列明未核后续勘误；未处理metadata中另一个SSRN入口。",
+        "L3": "行5准确定位p36表3首行7.6/−8.3、p37表4首行2.9；行6区分转引，但比较只给机制名称及大段页码，未给各篇引文身份。",
+        "L4": "行6–7将库存与新闻视作互补，对同股票、时段、成本和冻结条件提出明确反证，原文§5.4与p3高换手限制可核。"
+      },
+      "critical_errors": []
+    }
+  ]
+}

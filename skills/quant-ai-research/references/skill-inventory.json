@@ -1,0 +1,3488 @@
+{
+  "schema_version": 1,
+  "verified_date": "2026-12-12",
+  "repositories": [
+    {
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+      "truncated": false,
+      "skill_files": [
+        {
+          "path": "skills/13c-metabolic-flux/SKILL.md",
+          "blob_sha": "66081586c20b2e042496bee48a4921cf617e7716",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/13c-metabolic-flux/SKILL.md"
+        },
+        {
+          "path": "skills/adaptyv/SKILL.md",
+          "blob_sha": "da6ae7d3eb08602cf2c02535de7921b9cf790712",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/adaptyv/SKILL.md"
+        },
+        {
+          "path": "skills/aeon/SKILL.md",
+          "blob_sha": "2a08747d404a77c7dd7d46ce3e3688d998f36882",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/aeon/SKILL.md"
+        },
+        {
+          "path": "skills/alphagenome/SKILL.md",
+          "blob_sha": "87117aa6afef6ce92b08120bf7c928f8208d1c8b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/alphagenome/SKILL.md"
+        },
+        {
+          "path": "skills/analytical-method-validation/SKILL.md",
+          "blob_sha": "27f59e7e543d076b55c930c13f776a8612bd7cde",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/analytical-method-validation/SKILL.md"
+        },
+        {
+          "path": "skills/anndata/SKILL.md",
+          "blob_sha": "c07814b8785967d62a172692fb5d3a948c3bb12e",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/anndata/SKILL.md"
+        },
+        {
+          "path": "skills/arbor/SKILL.md",
+          "blob_sha": "2625b4351b6380d6398a43752c280d70d560d0fe",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/arbor/SKILL.md"
+        },
+        {
+          "path": "skills/arboreto/SKILL.md",
+          "blob_sha": "c4863e6fc542c2b21f22234a97ae74d801bd5375",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/arboreto/SKILL.md"
+        },
+        {
+          "path": "skills/astropy/SKILL.md",
+          "blob_sha": "4fea5000c63c3b2c4884c070a63f16eb85f13f66",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/astropy/SKILL.md"
+        },
+        {
+          "path": "skills/autoskill/SKILL.md",
+          "blob_sha": "a9eb95dd53035439fa8ef91d90b8522b441f5baa",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/autoskill/SKILL.md"
+        },
+        {
+          "path": "skills/benchling-integration/SKILL.md",
+          "blob_sha": "fa9539266a9ea41d24bea882da1aeaad4efd0df1",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/benchling-integration/SKILL.md"
+        },
+        {
+          "path": "skills/bgpt-paper-search/SKILL.md",
+          "blob_sha": "a9c13151600fd910db786b79b08d4c2ebe4cab75",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/bgpt-paper-search/SKILL.md"
+        },
+        {
+          "path": "skills/bids/SKILL.md",
+          "blob_sha": "0436279f5822fa8b5fec1a137eca4bbcdb6aec32",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/bids/SKILL.md"
+        },
+        {
+          "path": "skills/biopython/SKILL.md",
+          "blob_sha": "0394ffc8a5a03a06c32999ab5fbe3fdc5aa8c185",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/biopython/SKILL.md"
+        },
+        {
+          "path": "skills/bioservices/SKILL.md",
+          "blob_sha": "f7e598612df1d81d665d54cfaf25007113ed95ee",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/bioservices/SKILL.md"
+        },
+        {
+          "path": "skills/bulk-rnaseq/SKILL.md",
+          "blob_sha": "6ff6d3c7c585dd3d1859166cefe5383d304941d6",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/bulk-rnaseq/SKILL.md"
+        },
+        {
+          "path": "skills/cantera/SKILL.md",
+          "blob_sha": "8c004860ef2cdf04ed4e43d654a134a1ec57b68a",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/cantera/SKILL.md"
+        },
+        {
+          "path": "skills/cellprofiler/SKILL.md",
+          "blob_sha": "e68a8b4e77871fa31887e90d5d16e4b2e775d971",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/cellprofiler/SKILL.md"
+        },
+        {
+          "path": "skills/cellxgene-census/SKILL.md",
+          "blob_sha": "e0caaab56be37dce020cf3c28a4b98061013e827",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/cellxgene-census/SKILL.md"
+        },
+        {
+          "path": "skills/cirq/SKILL.md",
+          "blob_sha": "d83e8bfeb78ba10828f4327c629b41f357b573fc",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/cirq/SKILL.md"
+        },
+        {
+          "path": "skills/citation-management/SKILL.md",
+          "blob_sha": "b63b589d4d423969a63e032e62c2b74969147c1c",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/citation-management/SKILL.md"
+        },
+        {
+          "path": "skills/clinical-decision-support/SKILL.md",
+          "blob_sha": "23622c2917d8a944af861687b068f55d1a09d27d",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-decision-support/SKILL.md"
+        },
+        {
+          "path": "skills/clinical-reports/SKILL.md",
+          "blob_sha": "0d8e48e786764da375823906c1ca34f13b660701",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/clinical-reports/SKILL.md"
+        },
+        {
+          "path": "skills/cobrapy/SKILL.md",
+          "blob_sha": "fe0f307cde6f81f4a263d5ed998265f60e94fe4c",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/cobrapy/SKILL.md"
+        },
+        {
+          "path": "skills/consciousness-council/SKILL.md",
+          "blob_sha": "bbb11c23221ed1d65f3194e9d0ff2202967657e1",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/consciousness-council/SKILL.md"
+        },
+        {
+          "path": "skills/dask/SKILL.md",
+          "blob_sha": "db2f8e7b31a219cb40ea2af2d56cfa4e4f6b3072",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/dask/SKILL.md"
+        },
+        {
+          "path": "skills/database-lookup/SKILL.md",
+          "blob_sha": "f5f3d4921ed5a0a205f07e643fbaf48fc39521f6",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/database-lookup/SKILL.md"
+        },
+        {
+          "path": "skills/datalad/SKILL.md",
+          "blob_sha": "7f54f85b7bedc05794a704c0ebc90683cc41b5f1",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/datalad/SKILL.md"
+        },
+        {
+          "path": "skills/datamol/SKILL.md",
+          "blob_sha": "4dfa8686f63bdc9492dc94a56476ddd95a0c3da2",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/datamol/SKILL.md"
+        },
+        {
+          "path": "skills/deepchem/SKILL.md",
+          "blob_sha": "be31f697f99831a587da25e892e21221ec654cad",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/deepchem/SKILL.md"
+        },
+        {
+          "path": "skills/deepspot-m/SKILL.md",
+          "blob_sha": "629487ca20bc9993aa83956d2e9b0f28090f8fc5",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/deepspot-m/SKILL.md"
+        },
+        {
+          "path": "skills/deeptools/SKILL.md",
+          "blob_sha": "6d5a7d7a527e3bdb4ab2b2335d2ffd4ec346cfa2",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/deeptools/SKILL.md"
+        },
+        {
+          "path": "skills/depmap/SKILL.md",
+          "blob_sha": "646ee21e9c87d217cf199a139e9851a5b176da19",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/depmap/SKILL.md"
+        },
+        {
+          "path": "skills/dhdna-profiler/SKILL.md",
+          "blob_sha": "ef30a1b1527abb6f14512019db491e4aa166a06f",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/dhdna-profiler/SKILL.md"
+        },
+        {
+          "path": "skills/diffdock/SKILL.md",
+          "blob_sha": "a4c6e9c243878274345d234e189b91889812de03",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/diffdock/SKILL.md"
+        },
+        {
+          "path": "skills/dnanexus-integration/SKILL.md",
+          "blob_sha": "aa8ddd97235cbe11cea7554807a436f23676af9c",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/dnanexus-integration/SKILL.md"
+        },
+        {
+          "path": "skills/esm/SKILL.md",
+          "blob_sha": "378c008e0cee28ce8445cced64ded88e98679d0b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/esm/SKILL.md"
+        },
+        {
+          "path": "skills/etetoolkit/SKILL.md",
+          "blob_sha": "b43a4a889808234612f52c3670fd7bdd8a7cce07",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/etetoolkit/SKILL.md"
+        },
+        {
+          "path": "skills/exa-search/SKILL.md",
+          "blob_sha": "3f9ba4d45b1281832e89236416be1c4da367d911",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/exa-search/SKILL.md"
+        },
+        {
+          "path": "skills/experimental-design/SKILL.md",
+          "blob_sha": "ee14f9ed795c791ac80e3ea946858d97d09c3e50",
+          "stages": [
+            "protocol"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/experimental-design/SKILL.md"
+        },
+        {
+          "path": "skills/exploratory-data-analysis/SKILL.md",
+          "blob_sha": "c461f99dea057872298ce6f04e7c090a83d80d01",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/exploratory-data-analysis/SKILL.md"
+        },
+        {
+          "path": "skills/fictiv/SKILL.md",
+          "blob_sha": "5fc90aaaccaf6804578685bb5b131c46b09b84e0",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/fictiv/SKILL.md"
+        },
+        {
+          "path": "skills/flowio/SKILL.md",
+          "blob_sha": "6cbf727e8d05c422d94a07df7613149941b1dc86",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/flowio/SKILL.md"
+        },
+        {
+          "path": "skills/flowkit/SKILL.md",
+          "blob_sha": "29d2f2488ea9ec16b3bb8919432d636c5bb4290a",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/flowkit/SKILL.md"
+        },
+        {
+          "path": "skills/fluidsim/SKILL.md",
+          "blob_sha": "28ae0813b2a35438612cb5e748a7860e21f4a51c",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/fluidsim/SKILL.md"
+        },
+        {
+          "path": "skills/folklore-variant-evidence/SKILL.md",
+          "blob_sha": "84f3fd02fab81f0aea248b7f8fce4b74e606c609",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/folklore-variant-evidence/SKILL.md"
+        },
+        {
+          "path": "skills/generate-image/SKILL.md",
+          "blob_sha": "7389c55a049c9dd6ef62fccbe89f23786a3d11ef",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/generate-image/SKILL.md"
+        },
+        {
+          "path": "skills/geniml/SKILL.md",
+          "blob_sha": "ddfa31aaa72764cf6cc3c5dec62f927ef974bcbf",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/geniml/SKILL.md"
+        },
+        {
+          "path": "skills/genomic-coordinates/SKILL.md",
+          "blob_sha": "582ef692616a7ac5c4765ea96b1504d80b91616f",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/genomic-coordinates/SKILL.md"
+        },
+        {
+          "path": "skills/genomic-intelligence/SKILL.md",
+          "blob_sha": "a895ee654c6fe5b4d99ef49e2e7b3da405a5a610",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/genomic-intelligence/SKILL.md"
+        },
+        {
+          "path": "skills/geomaster/SKILL.md",
+          "blob_sha": "aa91810c5b9be21e0d832d1358e7f700ae8ad635",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/geomaster/SKILL.md"
+        },
+        {
+          "path": "skills/geopandas/SKILL.md",
+          "blob_sha": "c8f1aa3a3912306b8df89805c6d63c697f27f827",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/geopandas/SKILL.md"
+        },
+        {
+          "path": "skills/get-available-resources/SKILL.md",
+          "blob_sha": "f81efbf4cd407dfe6a8aaa53eedc95c0bbefad86",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/get-available-resources/SKILL.md"
+        },
+        {
+          "path": "skills/gget/SKILL.md",
+          "blob_sha": "c6a98857462d7df4f5e2fea1cf7e26c99a713464",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/gget/SKILL.md"
+        },
+        {
+          "path": "skills/ginkgo-cloud-lab/SKILL.md",
+          "blob_sha": "f80e48551f6d2ba683dc971e5159562c5ae2d559",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/ginkgo-cloud-lab/SKILL.md"
+        },
+        {
+          "path": "skills/glycoengineering/SKILL.md",
+          "blob_sha": "c9ad1e217d693ea0edf61ec4ac978d9122d0d5da",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/glycoengineering/SKILL.md"
+        },
+        {
+          "path": "skills/gtars/SKILL.md",
+          "blob_sha": "a6514dff05372acf9fd56ce14ec40c7cdf11e01b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/gtars/SKILL.md"
+        },
+        {
+          "path": "skills/histolab/SKILL.md",
+          "blob_sha": "07ecf539e78c381b3633227f8e013f51cb8db6aa",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/histolab/SKILL.md"
+        },
+        {
+          "path": "skills/hugging-science/SKILL.md",
+          "blob_sha": "9ca2c59dc856c511bb2ca72c7da0f06f4f74030e",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/hugging-science/SKILL.md"
+        },
+        {
+          "path": "skills/hypogenic/SKILL.md",
+          "blob_sha": "cb9cff944a77f2ad5258e65c1cb9c0efe604287b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/hypogenic/SKILL.md"
+        },
+        {
+          "path": "skills/hypothesis-generation/SKILL.md",
+          "blob_sha": "cac00e1e0980402f14722af084e9305fdf965a57",
+          "stages": [
+            "protocol"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/hypothesis-generation/SKILL.md"
+        },
+        {
+          "path": "skills/imaging-data-commons/SKILL.md",
+          "blob_sha": "9eefc0f2c3bc5beeb0063fd8ddf612b0876d28b6",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/imaging-data-commons/SKILL.md"
+        },
+        {
+          "path": "skills/infographics/SKILL.md",
+          "blob_sha": "075153e7d61cefdae881364210c60cd57ebf9873",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/infographics/SKILL.md"
+        },
+        {
+          "path": "skills/iso-standards-readiness/SKILL.md",
+          "blob_sha": "c9dffcff25a86111f243e2bcf6450e354748a540",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/iso-standards-readiness/SKILL.md"
+        },
+        {
+          "path": "skills/lab-hardware-cad/SKILL.md",
+          "blob_sha": "1d925b978826579707c226ba3fff1e337f913443",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/lab-hardware-cad/SKILL.md"
+        },
+        {
+          "path": "skills/labarchive-integration/SKILL.md",
+          "blob_sha": "cc0fb8ad0eb2d012d01c067116d666769fb5e7f3",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/labarchive-integration/SKILL.md"
+        },
+        {
+          "path": "skills/lamindb/SKILL.md",
+          "blob_sha": "5ce539ad18332aa2a12e5a136d4cd921e1a3bab6",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/lamindb/SKILL.md"
+        },
+        {
+          "path": "skills/latchbio-integration/SKILL.md",
+          "blob_sha": "da04c33b2f9f7b3fd8539c828eabfa5035c31228",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/latchbio-integration/SKILL.md"
+        },
+        {
+          "path": "skills/latex-posters/SKILL.md",
+          "blob_sha": "b4e21b6ef09013a494efbeb04c2bfdc1597a74a8",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/latex-posters/SKILL.md"
+        },
+        {
+          "path": "skills/liteparse/SKILL.md",
+          "blob_sha": "fbc0e936973baf3ccf52a3df40e825a625288c26",
+          "stages": [
+            "reading"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/liteparse/SKILL.md"
+        },
+        {
+          "path": "skills/literature-review/SKILL.md",
+          "blob_sha": "5178dce6419cee412155e7b9dd523d5b2ef703f5",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/literature-review/SKILL.md"
+        },
+        {
+          "path": "skills/mageck/SKILL.md",
+          "blob_sha": "ee44ab1545ed6d81bec2afd46b7b978817d47f49",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/mageck/SKILL.md"
+        },
+        {
+          "path": "skills/marine-carbonate-chemistry/SKILL.md",
+          "blob_sha": "3b46a3b83644b09f58dc5377f18f5d26d1fcb0a2",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/marine-carbonate-chemistry/SKILL.md"
+        },
+        {
+          "path": "skills/markdown-mermaid-writing/SKILL.md",
+          "blob_sha": "b9ba161092e8dc26584d22111bdadbee2b8f5428",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/markdown-mermaid-writing/SKILL.md"
+        },
+        {
+          "path": "skills/market-research-reports/SKILL.md",
+          "blob_sha": "b49b023b7a95b70d1c61e9cfa820d01ddb79ae83",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/market-research-reports/SKILL.md"
+        },
+        {
+          "path": "skills/markitdown/SKILL.md",
+          "blob_sha": "e59db02cb8ba0809b2d72f6a423898d38e9e48d1",
+          "stages": [
+            "reading"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/markitdown/SKILL.md"
+        },
+        {
+          "path": "skills/matchms/SKILL.md",
+          "blob_sha": "8afbc206522754c9d4dc7663ae20f8109e759fd7",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/matchms/SKILL.md"
+        },
+        {
+          "path": "skills/matlab/SKILL.md",
+          "blob_sha": "7d521444a2b94ff43e3fc32fcb78e023915c658e",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/matlab/SKILL.md"
+        },
+        {
+          "path": "skills/matplotlib/SKILL.md",
+          "blob_sha": "d85bd0d9aab3f9be3240a0530100481cbaa194d6",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/matplotlib/SKILL.md"
+        },
+        {
+          "path": "skills/medchem/SKILL.md",
+          "blob_sha": "fd722ce76900260947707428339841d8a10fcd08",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/medchem/SKILL.md"
+        },
+        {
+          "path": "skills/modal/SKILL.md",
+          "blob_sha": "75474c9ebd8c4db8e5871fba8cb477130142216a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/modal/SKILL.md"
+        },
+        {
+          "path": "skills/molecular-dynamics/SKILL.md",
+          "blob_sha": "e1a81a09291e33467dee3fda41c4581b8db7fe18",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/molecular-dynamics/SKILL.md"
+        },
+        {
+          "path": "skills/molfeat/SKILL.md",
+          "blob_sha": "8bb82b9f85afcc2343ebffc10b93cb51ce3cbf01",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/molfeat/SKILL.md"
+        },
+        {
+          "path": "skills/ncats-arax/SKILL.md",
+          "blob_sha": "eff884528e08e31d95fbaf29c0ce8b08576341bf",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/ncats-arax/SKILL.md"
+        },
+        {
+          "path": "skills/networkx/SKILL.md",
+          "blob_sha": "148367741e1b568eb9a8838931beb7786738e373",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/networkx/SKILL.md"
+        },
+        {
+          "path": "skills/neurokit2/SKILL.md",
+          "blob_sha": "3aa8fe2cad25ded70b97b6ae98cbf6303e700fe2",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/neurokit2/SKILL.md"
+        },
+        {
+          "path": "skills/neuropixels-analysis/SKILL.md",
+          "blob_sha": "d66b7b45838808a7ccb8ceaea355c612c77fa057",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/neuropixels-analysis/SKILL.md"
+        },
+        {
+          "path": "skills/nextflow/SKILL.md",
+          "blob_sha": "984e3b0fc06fbad95168d363bcb87d57ca3da8d0",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/nextflow/SKILL.md"
+        },
+        {
+          "path": "skills/nmrglue/SKILL.md",
+          "blob_sha": "87c142a5b98e4fca3a82b75bdd08a4577382aa92",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/nmrglue/SKILL.md"
+        },
+        {
+          "path": "skills/nwb-conversion/SKILL.md",
+          "blob_sha": "65d262c2ac32bfc2235ad8435adb8daba38281a9",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/nwb-conversion/SKILL.md"
+        },
+        {
+          "path": "skills/omero-integration/SKILL.md",
+          "blob_sha": "62da1ebc27818607f7b07d77184969d6c59e6321",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/omero-integration/SKILL.md"
+        },
+        {
+          "path": "skills/onekgpd/SKILL.md",
+          "blob_sha": "2045502f2be029cf9da32efbb284acde3a117925",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/onekgpd/SKILL.md"
+        },
+        {
+          "path": "skills/ontology-term-resolution/SKILL.md",
+          "blob_sha": "1a8604e379bac2dd15c242025ddf3c1e5816b83d",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/ontology-term-resolution/SKILL.md"
+        },
+        {
+          "path": "skills/open-notebook/SKILL.md",
+          "blob_sha": "42f99386cbbcea03f54a8bb0a83e9ebbb03df8ad",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/open-notebook/SKILL.md"
+        },
+        {
+          "path": "skills/openpiv/SKILL.md",
+          "blob_sha": "a90338bcef844441101889530224d1d57ec61e8d",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/openpiv/SKILL.md"
+        },
+        {
+          "path": "skills/opentrons-integration/SKILL.md",
+          "blob_sha": "af09abc34db631ea2141942b8e2f7ca28108331e",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/opentrons-integration/SKILL.md"
+        },
+        {
+          "path": "skills/optimize-for-gpu/SKILL.md",
+          "blob_sha": "e146e8190fcacc78b26a491a34a9028d0a78712b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/optimize-for-gpu/SKILL.md"
+        },
+        {
+          "path": "skills/pacsomatic/SKILL.md",
+          "blob_sha": "c028aecd746a2afa5899815f64c1549409d311af",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pacsomatic/SKILL.md"
+        },
+        {
+          "path": "skills/paper-lookup/SKILL.md",
+          "blob_sha": "d0b277b07be6f2688fcc2bacee1b58c971ece2f7",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/paper-lookup/SKILL.md"
+        },
+        {
+          "path": "skills/paperclip/SKILL.md",
+          "blob_sha": "0fec767a06a7e1a222467c855872ac7d8a6b3cbe",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/paperclip/SKILL.md"
+        },
+        {
+          "path": "skills/paperzilla/SKILL.md",
+          "blob_sha": "027f88dd90716c309591c45ab93d1c2743950761",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/paperzilla/SKILL.md"
+        },
+        {
+          "path": "skills/parallel-web/SKILL.md",
+          "blob_sha": "4148a1750c4cca56779633362e510d382ed09f68",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/parallel-web/SKILL.md"
+        },
+        {
+          "path": "skills/pathml/SKILL.md",
+          "blob_sha": "b110c57d59bc9dcb89880f5d554bf8dd3b01e758",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pathml/SKILL.md"
+        },
+        {
+          "path": "skills/pathogen-variant-surveillance/SKILL.md",
+          "blob_sha": "8a1b65361705fd70f96fd3680da858c6aab2c152",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pathogen-variant-surveillance/SKILL.md"
+        },
+        {
+          "path": "skills/pathway-enrichment/SKILL.md",
+          "blob_sha": "c9d3479b6edb958c17ab0c77f981bb6dfb546bc7",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pathway-enrichment/SKILL.md"
+        },
+        {
+          "path": "skills/peer-review/SKILL.md",
+          "blob_sha": "d4f3c3e3b5c19fec2518d569ded7e37ac96a964b",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/peer-review/SKILL.md"
+        },
+        {
+          "path": "skills/pennylane/SKILL.md",
+          "blob_sha": "75a26e2fbb3dab157069a211d8019f21487fa803",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pennylane/SKILL.md"
+        },
+        {
+          "path": "skills/phylogenetics/SKILL.md",
+          "blob_sha": "c09caa7c1918a8049318ed145916f1bf342e7c4d",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/phylogenetics/SKILL.md"
+        },
+        {
+          "path": "skills/pi-agent/SKILL.md",
+          "blob_sha": "00f81fdcd9ab784ab32e9b090c3074f39adab295",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pi-agent/SKILL.md"
+        },
+        {
+          "path": "skills/pkpd-modeling/SKILL.md",
+          "blob_sha": "e38127b040b5a67187a876cbd443a3dffeec0687",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pkpd-modeling/SKILL.md"
+        },
+        {
+          "path": "skills/polars-bio/SKILL.md",
+          "blob_sha": "53092285989b21e2457677df5e725eea73b5b797",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/polars-bio/SKILL.md"
+        },
+        {
+          "path": "skills/polars/SKILL.md",
+          "blob_sha": "b72f1b0e334d889023f5524b99379ebe0f9821f1",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/polars/SKILL.md"
+        },
+        {
+          "path": "skills/pptx-posters/SKILL.md",
+          "blob_sha": "04a323b515537dcbcbea248b6d4c23aba36aa4f3",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pptx-posters/SKILL.md"
+        },
+        {
+          "path": "skills/primekg/SKILL.md",
+          "blob_sha": "f49ba0af63deca43653d1e6d3e0c4c39d965fa7c",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/primekg/SKILL.md"
+        },
+        {
+          "path": "skills/primer-design/SKILL.md",
+          "blob_sha": "f5c795bd29b9918a7d17c3179075e8dab7fe3c4c",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/primer-design/SKILL.md"
+        },
+        {
+          "path": "skills/protocolsio-integration/SKILL.md",
+          "blob_sha": "3e1ed368f3ce734e5b48ea045a7b365a9e3917c1",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/protocolsio-integration/SKILL.md"
+        },
+        {
+          "path": "skills/pufferlib/SKILL.md",
+          "blob_sha": "b3957bf3a8236e19924f88b88a71d363b65eb8e0",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pufferlib/SKILL.md"
+        },
+        {
+          "path": "skills/pybamm/SKILL.md",
+          "blob_sha": "65a59a45863c4b44235430ee147de14b34320313",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pybamm/SKILL.md"
+        },
+        {
+          "path": "skills/pycalphad/SKILL.md",
+          "blob_sha": "c10c2098f3386a2a4bef08e728a2b8b8b41f2667",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pycalphad/SKILL.md"
+        },
+        {
+          "path": "skills/pydeseq2/SKILL.md",
+          "blob_sha": "d9499e1f7a2e728dc44cba00b4e3081e917fc97d",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pydeseq2/SKILL.md"
+        },
+        {
+          "path": "skills/pydicom/SKILL.md",
+          "blob_sha": "0838076f751c64e4669a3d5e3ab5b94847e36e58",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pydicom/SKILL.md"
+        },
+        {
+          "path": "skills/pyhealth/SKILL.md",
+          "blob_sha": "5b9783f1eb09158c788af90a486544e74d720739",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pyhealth/SKILL.md"
+        },
+        {
+          "path": "skills/pylabrobot/SKILL.md",
+          "blob_sha": "83647870dcf0e38f0260a5d4432818753f5b3b53",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pylabrobot/SKILL.md"
+        },
+        {
+          "path": "skills/pymatgen/SKILL.md",
+          "blob_sha": "1d08398cef5cab8950679deef6ea14783a36e317",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pymatgen/SKILL.md"
+        },
+        {
+          "path": "skills/pymc/SKILL.md",
+          "blob_sha": "7fe1b3f1942fe27962162ab13193aa47dbce48b9",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pymc/SKILL.md"
+        },
+        {
+          "path": "skills/pymoo/SKILL.md",
+          "blob_sha": "d9ed51c8b5f129393c43383b03ba993ec96ea2c4",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pymoo/SKILL.md"
+        },
+        {
+          "path": "skills/pyopenms/SKILL.md",
+          "blob_sha": "6040f5f40ae2fbe27a76c07275c89bf1d17fe7e7",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pyopenms/SKILL.md"
+        },
+        {
+          "path": "skills/pysam/SKILL.md",
+          "blob_sha": "d3f6d6e5383890c3c43d8aabcd5074fcde4de087",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pysam/SKILL.md"
+        },
+        {
+          "path": "skills/pytdc/SKILL.md",
+          "blob_sha": "702017b5bcb831349af598fb75c93450aa20bb74",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pytdc/SKILL.md"
+        },
+        {
+          "path": "skills/pytorch-lightning/SKILL.md",
+          "blob_sha": "c34088a4cf9d09210ee10cc4cf101bc11ae2252a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pytorch-lightning/SKILL.md"
+        },
+        {
+          "path": "skills/pyzotero/SKILL.md",
+          "blob_sha": "aa3e5da33f1875505f842711d755bea27fa356d2",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pyzotero/SKILL.md"
+        },
+        {
+          "path": "skills/qiime2-amplicon/SKILL.md",
+          "blob_sha": "9b0847a056cf76f04f09c485ef244f02117f2fdb",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/qiime2-amplicon/SKILL.md"
+        },
+        {
+          "path": "skills/qiskit/SKILL.md",
+          "blob_sha": "7784f0a19c9e04e5d2671a73be0d94ac7d5f8fdf",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/qiskit/SKILL.md"
+        },
+        {
+          "path": "skills/qutip/SKILL.md",
+          "blob_sha": "ae87536eb5e90c26d1e848cfad1f2b277c454c49",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/qutip/SKILL.md"
+        },
+        {
+          "path": "skills/rdkit/SKILL.md",
+          "blob_sha": "c5cd692e59278038cc633b114ca41e5dacdc7d6b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/rdkit/SKILL.md"
+        },
+        {
+          "path": "skills/relion/SKILL.md",
+          "blob_sha": "c1fde2308f0662dfd1e2e09c0f827ff44abeb5cd",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/relion/SKILL.md"
+        },
+        {
+          "path": "skills/relsa-severity-assessment/SKILL.md",
+          "blob_sha": "57e864f610026ece40bc6867e841e1beb1c664d2",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/relsa-severity-assessment/SKILL.md"
+        },
+        {
+          "path": "skills/research-grants/SKILL.md",
+          "blob_sha": "2c936ee59af1bf40481e073574e93636d857ba70",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/research-grants/SKILL.md"
+        },
+        {
+          "path": "skills/research-lookup/SKILL.md",
+          "blob_sha": "a337950e3425001a2edc93a531fc420d62b65db7",
+          "stages": [
+            "discovery"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/research-lookup/SKILL.md"
+        },
+        {
+          "path": "skills/rowan/SKILL.md",
+          "blob_sha": "b4e30e57a1a5f22f4ea9ec2b90751afcf522207b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/rowan/SKILL.md"
+        },
+        {
+          "path": "skills/scanpy/SKILL.md",
+          "blob_sha": "8c071306c10ebaf6b23da5d4fbacdaa597e5c8a8",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scanpy/SKILL.md"
+        },
+        {
+          "path": "skills/scholar-evaluation/SKILL.md",
+          "blob_sha": "900bc621e6165f7ec27ba29095774fa464c4d368",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scholar-evaluation/SKILL.md"
+        },
+        {
+          "path": "skills/scientific-brainstorming/SKILL.md",
+          "blob_sha": "487a1a0e31c6bf270b3e80818798bab9b4ebc0b9",
+          "stages": [
+            "protocol"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-brainstorming/SKILL.md"
+        },
+        {
+          "path": "skills/scientific-critical-thinking/SKILL.md",
+          "blob_sha": "2a2fc151b5b13e4e11ece7410f21a14d5b25e30d",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-critical-thinking/SKILL.md"
+        },
+        {
+          "path": "skills/scientific-schematics/SKILL.md",
+          "blob_sha": "5f2ff1b3f73818b05c649438e71f50961d01f2eb",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-schematics/SKILL.md"
+        },
+        {
+          "path": "skills/scientific-slides/SKILL.md",
+          "blob_sha": "54587177e2de11324f23f5985ff9d152fb998e03",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-slides/SKILL.md"
+        },
+        {
+          "path": "skills/scientific-visualization/SKILL.md",
+          "blob_sha": "44ea38c24fb5015535254bfd9b5ae9a856195408",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-visualization/SKILL.md"
+        },
+        {
+          "path": "skills/scientific-writing/SKILL.md",
+          "blob_sha": "446993fcd4716ae54ab74bc2a91e3bc5af5235c7",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scientific-writing/SKILL.md"
+        },
+        {
+          "path": "skills/scikit-bio/SKILL.md",
+          "blob_sha": "31046cbe62ba3a7210f1abdd8880acb27d6b34bb",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scikit-bio/SKILL.md"
+        },
+        {
+          "path": "skills/scikit-learn/SKILL.md",
+          "blob_sha": "9e26cff8bd282c523b645719c817c1415e0ddb3f",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scikit-learn/SKILL.md"
+        },
+        {
+          "path": "skills/scikit-survival/SKILL.md",
+          "blob_sha": "e736ab76c0188ee3f24814ab10d209d1aa7d5f1e",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scikit-survival/SKILL.md"
+        },
+        {
+          "path": "skills/scvelo/SKILL.md",
+          "blob_sha": "c9c905d10529ff69fb547a0302c00cb16453e140",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scvelo/SKILL.md"
+        },
+        {
+          "path": "skills/scvi-tools/SKILL.md",
+          "blob_sha": "9866ed884a40f643a8f2813d8b072520789aba64",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/scvi-tools/SKILL.md"
+        },
+        {
+          "path": "skills/seaborn/SKILL.md",
+          "blob_sha": "89aafe0b2b051e017f7340b76c57e37b1d39de0a",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/seaborn/SKILL.md"
+        },
+        {
+          "path": "skills/shap/SKILL.md",
+          "blob_sha": "b04b316bc8871705dbbaef72f5f3f88c2972df1f",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/shap/SKILL.md"
+        },
+        {
+          "path": "skills/simpy/SKILL.md",
+          "blob_sha": "951601caa5bc475d2e3eadc3f2c11e2eaf59ed0c",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/simpy/SKILL.md"
+        },
+        {
+          "path": "skills/stable-baselines3/SKILL.md",
+          "blob_sha": "51a6e672466b1bc7837f361a065bf9e0e6d7dc2b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/stable-baselines3/SKILL.md"
+        },
+        {
+          "path": "skills/statistical-analysis/SKILL.md",
+          "blob_sha": "4ea7453a12e63f0dbc31d7a47ed41fe3ff4c4c1a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/statistical-analysis/SKILL.md"
+        },
+        {
+          "path": "skills/statistical-power/SKILL.md",
+          "blob_sha": "012cc67f7794ac280ad39383add39afda7ac719a",
+          "stages": [
+            "protocol"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/statistical-power/SKILL.md"
+        },
+        {
+          "path": "skills/statsmodels/SKILL.md",
+          "blob_sha": "0af65089389b2602e857d503c7874154c6c9de4c",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/statsmodels/SKILL.md"
+        },
+        {
+          "path": "skills/sympy/SKILL.md",
+          "blob_sha": "6eb0e837c3cf88c0b1a8107cfba3cbd18557d9e6",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/sympy/SKILL.md"
+        },
+        {
+          "path": "skills/tamarind/SKILL.md",
+          "blob_sha": "86aa865aaa2aaec784a6fcf92f1ceb9c185e7b45",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/tamarind/SKILL.md"
+        },
+        {
+          "path": "skills/tellurium/SKILL.md",
+          "blob_sha": "833a8d96d580c5c354ba270a96c260383d185c41",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/tellurium/SKILL.md"
+        },
+        {
+          "path": "skills/tiledbvcf/SKILL.md",
+          "blob_sha": "3900052a467fdb7d0a06aa48641f6f5422cf636e",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/tiledbvcf/SKILL.md"
+        },
+        {
+          "path": "skills/timesfm-forecasting/SKILL.md",
+          "blob_sha": "dd484e3f3d9096fedf927995fe5f62e87d04da31",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/timesfm-forecasting/SKILL.md"
+        },
+        {
+          "path": "skills/torch-geometric/SKILL.md",
+          "blob_sha": "49a32f3936ad133d4dd76dcd98f2eb43dec70204",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/torch-geometric/SKILL.md"
+        },
+        {
+          "path": "skills/torchdrug/SKILL.md",
+          "blob_sha": "46a50e09ea4a835ac8d3c32aea6faf24bcbc08cd",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/torchdrug/SKILL.md"
+        },
+        {
+          "path": "skills/transformers/SKILL.md",
+          "blob_sha": "96348190164b67fbe2f565d48f2bb5942deb587a",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/transformers/SKILL.md"
+        },
+        {
+          "path": "skills/treatment-plans/SKILL.md",
+          "blob_sha": "2ebb9995e3702ffca7cc92bbfbf016bdd0386d08",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/treatment-plans/SKILL.md"
+        },
+        {
+          "path": "skills/umap-learn/SKILL.md",
+          "blob_sha": "1c93bb08bf860d2eb891143942ae1c36c6f8d5e8",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/umap-learn/SKILL.md"
+        },
+        {
+          "path": "skills/uncertainty-and-units/SKILL.md",
+          "blob_sha": "28bcc333961e29f41681a7b7afdd01f402d54646",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/uncertainty-and-units/SKILL.md"
+        },
+        {
+          "path": "skills/usfiscaldata/SKILL.md",
+          "blob_sha": "a92c6cd02dc7e4bba3a57cea0653fb9c828d70da",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/usfiscaldata/SKILL.md"
+        },
+        {
+          "path": "skills/vaex/SKILL.md",
+          "blob_sha": "58cccd31b9a162b204528a711f92efa3a5c4b796",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/vaex/SKILL.md"
+        },
+        {
+          "path": "skills/venue-templates/SKILL.md",
+          "blob_sha": "74e9d03ff7d3cc4029cbafadf9ab93a27cb66712",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/venue-templates/SKILL.md"
+        },
+        {
+          "path": "skills/waypoint-bio/SKILL.md",
+          "blob_sha": "6aa6a18feea3097049fbd00c30b09968f9f1b821",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/waypoint-bio/SKILL.md"
+        },
+        {
+          "path": "skills/what-if-oracle/SKILL.md",
+          "blob_sha": "dc6b38f8dd501155017f5d23099bdc0513fe5ab9",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/what-if-oracle/SKILL.md"
+        },
+        {
+          "path": "skills/zarr-python/SKILL.md",
+          "blob_sha": "780de6f9a4284409d68d91b548dace2815c8dd1c",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/zarr-python/SKILL.md"
+        }
+      ],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    },
+    {
+      "repository": "Orchestra-Research/AI-Research-SKILLs",
+      "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "truncated": false,
+      "skill_files": [
+        {
+          "path": "0-autoresearch-skill/SKILL.md",
+          "blob_sha": "cf2ef23d6f571624bc950d3b0de4797308cd9955",
+          "stages": [
+            "orchestration",
+            "release"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/0-autoresearch-skill/SKILL.md"
+        },
+        {
+          "path": "01-model-architecture/litgpt/SKILL.md",
+          "blob_sha": "4fc77cb621f902a20c4df8ad578db1b0d8ee7149",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/01-model-architecture/litgpt/SKILL.md"
+        },
+        {
+          "path": "01-model-architecture/mamba/SKILL.md",
+          "blob_sha": "8dd0ee2e6dbc85e9fdb9b69967482a8b54c4da26",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/01-model-architecture/mamba/SKILL.md"
+        },
+        {
+          "path": "01-model-architecture/nanogpt/SKILL.md",
+          "blob_sha": "3b77abf9a8f7408f1b5db7bcbeb31a187f6ac148",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/01-model-architecture/nanogpt/SKILL.md"
+        },
+        {
+          "path": "01-model-architecture/rwkv/SKILL.md",
+          "blob_sha": "d8f00673a85979d6aba406003deb3f3b5c993941",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/01-model-architecture/rwkv/SKILL.md"
+        },
+        {
+          "path": "01-model-architecture/torchtitan/SKILL.md",
+          "blob_sha": "7b08ed5366cf7444fd08a6484cc791797d4844d2",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/01-model-architecture/torchtitan/SKILL.md"
+        },
+        {
+          "path": "02-tokenization/huggingface-tokenizers/SKILL.md",
+          "blob_sha": "a7f399f7a51af6bc9d2a4669f5a4845d853e466d",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/02-tokenization/huggingface-tokenizers/SKILL.md"
+        },
+        {
+          "path": "02-tokenization/sentencepiece/SKILL.md",
+          "blob_sha": "c525d171eb905a4c8df2368b3c7d97f85a0ef056",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/02-tokenization/sentencepiece/SKILL.md"
+        },
+        {
+          "path": "03-fine-tuning/axolotl/SKILL.md",
+          "blob_sha": "216d07e8a0808b98fdc059098b70eb00445a2963",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/03-fine-tuning/axolotl/SKILL.md"
+        },
+        {
+          "path": "03-fine-tuning/llama-factory/SKILL.md",
+          "blob_sha": "c3d592ce83b42f27946d7ba4da88c01301554ad2",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/03-fine-tuning/llama-factory/SKILL.md"
+        },
+        {
+          "path": "03-fine-tuning/peft/SKILL.md",
+          "blob_sha": "fee4108b968e2b295fa3df5debf66eb5fee93222",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/03-fine-tuning/peft/SKILL.md"
+        },
+        {
+          "path": "03-fine-tuning/unsloth/SKILL.md",
+          "blob_sha": "2cafc0fb699221a329734f30dd5a5b40040c07c1",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/03-fine-tuning/unsloth/SKILL.md"
+        },
+        {
+          "path": "04-mechanistic-interpretability/nnsight/SKILL.md",
+          "blob_sha": "48472d111ab6acd1e02c2d775c3febe974664f09",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/04-mechanistic-interpretability/nnsight/SKILL.md"
+        },
+        {
+          "path": "04-mechanistic-interpretability/pyvene/SKILL.md",
+          "blob_sha": "c62d2530552059fb908f2ebde294c65297695706",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/04-mechanistic-interpretability/pyvene/SKILL.md"
+        },
+        {
+          "path": "04-mechanistic-interpretability/saelens/SKILL.md",
+          "blob_sha": "f70208aa61d52a3c90cb872b54ca7967fbb1f09c",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/04-mechanistic-interpretability/saelens/SKILL.md"
+        },
+        {
+          "path": "04-mechanistic-interpretability/transformer-lens/SKILL.md",
+          "blob_sha": "0575eb2733387fbbb186fac7c8fd477690997927",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/04-mechanistic-interpretability/transformer-lens/SKILL.md"
+        },
+        {
+          "path": "05-data-processing/nemo-curator/SKILL.md",
+          "blob_sha": "f07d7c9530ec50d7e40d60cd9df21e4cf8200f1c",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/05-data-processing/nemo-curator/SKILL.md"
+        },
+        {
+          "path": "05-data-processing/ray-data/SKILL.md",
+          "blob_sha": "50fc4ab0a76f3792c1c54f1195c1deb8cbc8cda8",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/05-data-processing/ray-data/SKILL.md"
+        },
+        {
+          "path": "06-post-training/grpo-rl-training/SKILL.md",
+          "blob_sha": "11873ce71ed933ecb62754122fac29ea12f1a789",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/grpo-rl-training/SKILL.md"
+        },
+        {
+          "path": "06-post-training/miles/SKILL.md",
+          "blob_sha": "0427abd0ab9a12d172f433d6ff12bb90af06109e",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/miles/SKILL.md"
+        },
+        {
+          "path": "06-post-training/openrlhf/SKILL.md",
+          "blob_sha": "a82ed34ad3993a4dc74635c8985754dffe47813e",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/openrlhf/SKILL.md"
+        },
+        {
+          "path": "06-post-training/simpo/SKILL.md",
+          "blob_sha": "6a5e0fec4b1788468efbf864a9070f7944b55070",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/simpo/SKILL.md"
+        },
+        {
+          "path": "06-post-training/slime/SKILL.md",
+          "blob_sha": "8f5a17b8fb31edf27af4f42de6a501ed3932425d",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/slime/SKILL.md"
+        },
+        {
+          "path": "06-post-training/torchforge/SKILL.md",
+          "blob_sha": "ca35ce550685614ecc53091f2508d8421e3cdc2a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/torchforge/SKILL.md"
+        },
+        {
+          "path": "06-post-training/trl-fine-tuning/SKILL.md",
+          "blob_sha": "db36dd8c05b82dfd520a837dfaaf811499e3256c",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/trl-fine-tuning/SKILL.md"
+        },
+        {
+          "path": "06-post-training/verl/SKILL.md",
+          "blob_sha": "f42820c1acd8e92329410d63b0f1ae4d14592268",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/06-post-training/verl/SKILL.md"
+        },
+        {
+          "path": "07-safety-alignment/constitutional-ai/SKILL.md",
+          "blob_sha": "4c96f987ab8c567efc1016d441d738e49f9ef53d",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/07-safety-alignment/constitutional-ai/SKILL.md"
+        },
+        {
+          "path": "07-safety-alignment/llamaguard/SKILL.md",
+          "blob_sha": "69a6b24144268434db5f316a4231fbdf4be38a88",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/07-safety-alignment/llamaguard/SKILL.md"
+        },
+        {
+          "path": "07-safety-alignment/nemo-guardrails/SKILL.md",
+          "blob_sha": "b85b1d5f4abe4bc7dc288dc33f100c4afcbc5822",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/07-safety-alignment/nemo-guardrails/SKILL.md"
+        },
+        {
+          "path": "07-safety-alignment/prompt-guard/SKILL.md",
+          "blob_sha": "909499b249b7b9b3c02dc1521b49980a61d2b559",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/07-safety-alignment/prompt-guard/SKILL.md"
+        },
+        {
+          "path": "08-distributed-training/accelerate/SKILL.md",
+          "blob_sha": "f44898099cb7628133d68ff6cd7fca380bcbab77",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/08-distributed-training/accelerate/SKILL.md"
+        },
+        {
+          "path": "08-distributed-training/deepspeed/SKILL.md",
+          "blob_sha": "cf35db7e735118e2bf26269600dba6bdaa0cf4fd",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/08-distributed-training/deepspeed/SKILL.md"
+        },
+        {
+          "path": "08-distributed-training/megatron-core/SKILL.md",
+          "blob_sha": "8c96e20e89782dce448c02187e7a4763a7f6e1e1",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/08-distributed-training/megatron-core/SKILL.md"
+        },
+        {
+          "path": "08-distributed-training/pytorch-fsdp2/SKILL.md",
+          "blob_sha": "30d159316c8845e8d2f0bdf617959324a97227b3",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/08-distributed-training/pytorch-fsdp2/SKILL.md"
+        },
+        {
+          "path": "08-distributed-training/pytorch-lightning/SKILL.md",
+          "blob_sha": "042facd430b317aea0c11cc99da8c4d104921e59",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/08-distributed-training/pytorch-lightning/SKILL.md"
+        },
+        {
+          "path": "08-distributed-training/ray-train/SKILL.md",
+          "blob_sha": "8219595547113da2c4d074f6c1a356324e73ae27",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/08-distributed-training/ray-train/SKILL.md"
+        },
+        {
+          "path": "09-infrastructure/lambda-labs/SKILL.md",
+          "blob_sha": "adc9e1150239b73e96f0023f7dbbdbc55a5e0a58",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/09-infrastructure/lambda-labs/SKILL.md"
+        },
+        {
+          "path": "09-infrastructure/modal/SKILL.md",
+          "blob_sha": "bca49254c978d3017e1bea7564f0b2e553152326",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/09-infrastructure/modal/SKILL.md"
+        },
+        {
+          "path": "09-infrastructure/skypilot/SKILL.md",
+          "blob_sha": "e2db30e31510cfea1cf62748d2e0551ec6ea231b",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/09-infrastructure/skypilot/SKILL.md"
+        },
+        {
+          "path": "10-optimization/awq/SKILL.md",
+          "blob_sha": "f3b5b8049aaa10cb8a68948e43e42c051ff6c85d",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/10-optimization/awq/SKILL.md"
+        },
+        {
+          "path": "10-optimization/bitsandbytes/SKILL.md",
+          "blob_sha": "81e7e81d0f1ca68f3c9861166c1e6a9df1738979",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/10-optimization/bitsandbytes/SKILL.md"
+        },
+        {
+          "path": "10-optimization/flash-attention/SKILL.md",
+          "blob_sha": "b8a7245efc973e81e7d932e0aa848f95fdc80ec2",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/10-optimization/flash-attention/SKILL.md"
+        },
+        {
+          "path": "10-optimization/gguf/SKILL.md",
+          "blob_sha": "0a8cc60f3fea1ded6ddd8620d6f3394d39e883f0",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/10-optimization/gguf/SKILL.md"
+        },
+        {
+          "path": "10-optimization/gptq/SKILL.md",
+          "blob_sha": "3117bde3c59686c66ac606cd40f26deb2151434a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/10-optimization/gptq/SKILL.md"
+        },
+        {
+          "path": "10-optimization/hqq/SKILL.md",
+          "blob_sha": "4a73b9b1a5587a960148c8f3f64cca69820a8c9a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/10-optimization/hqq/SKILL.md"
+        },
+        {
+          "path": "10-optimization/ml-training-recipes/SKILL.md",
+          "blob_sha": "7c0517adc904241f39bbd5ec34d9d22c60f8f5e7",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/10-optimization/ml-training-recipes/SKILL.md"
+        },
+        {
+          "path": "11-evaluation/bigcode-evaluation-harness/SKILL.md",
+          "blob_sha": "8d231073a90e47e78d6f933c11206285bb9dfb3a",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/11-evaluation/bigcode-evaluation-harness/SKILL.md"
+        },
+        {
+          "path": "11-evaluation/lm-evaluation-harness/SKILL.md",
+          "blob_sha": "9dec810a96cfdfee2431e9105c38121482b1da83",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/11-evaluation/lm-evaluation-harness/SKILL.md"
+        },
+        {
+          "path": "11-evaluation/nemo-evaluator/SKILL.md",
+          "blob_sha": "aff0cb8be39f17cfa4e433de1aacc0d01a89a6b3",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/11-evaluation/nemo-evaluator/SKILL.md"
+        },
+        {
+          "path": "12-inference-serving/llama-cpp/SKILL.md",
+          "blob_sha": "ed41a5dedf43478838b3d9eeae76986418e70e75",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/llama-cpp/SKILL.md"
+        },
+        {
+          "path": "12-inference-serving/sglang/SKILL.md",
+          "blob_sha": "9e1e044f8b8bc6960733081de9dcb61332a00edc",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/sglang/SKILL.md"
+        },
+        {
+          "path": "12-inference-serving/tensorrt-llm/SKILL.md",
+          "blob_sha": "1cf338f48a4634ea8e8a676bf58aeaf67c0431af",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/tensorrt-llm/SKILL.md"
+        },
+        {
+          "path": "12-inference-serving/vllm/SKILL.md",
+          "blob_sha": "36b260ba4db56fb36af7bf73614157049b04f9a6",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/12-inference-serving/vllm/SKILL.md"
+        },
+        {
+          "path": "13-mlops/mlflow/SKILL.md",
+          "blob_sha": "8c3e445b6a1a1b35c0dab72f88000ed84d38b83e",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/13-mlops/mlflow/SKILL.md"
+        },
+        {
+          "path": "13-mlops/swanlab/SKILL.md",
+          "blob_sha": "5b85a385bedff40ba12ab1d3591198d3eeb6c843",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/13-mlops/swanlab/SKILL.md"
+        },
+        {
+          "path": "13-mlops/tensorboard/SKILL.md",
+          "blob_sha": "2764d52fa4ec393b1b300b576ef76189e6e8e269",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/13-mlops/tensorboard/SKILL.md"
+        },
+        {
+          "path": "13-mlops/weights-and-biases/SKILL.md",
+          "blob_sha": "81d2e335f1ba6dc41f3a8f688310dbf1972d8dc4",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/13-mlops/weights-and-biases/SKILL.md"
+        },
+        {
+          "path": "14-agents/a-evolve/SKILL.md",
+          "blob_sha": "3102bcbf05752d9359081ccf14af6f34ca71a0d8",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/14-agents/a-evolve/SKILL.md"
+        },
+        {
+          "path": "14-agents/autogpt/SKILL.md",
+          "blob_sha": "8d811a5dd9ddbeaafa7a954646b3a046096aa2d6",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/14-agents/autogpt/SKILL.md"
+        },
+        {
+          "path": "14-agents/crewai/SKILL.md",
+          "blob_sha": "cf27744ddd9f60faee2670d6a47a3a676560f5ac",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/14-agents/crewai/SKILL.md"
+        },
+        {
+          "path": "14-agents/langchain/SKILL.md",
+          "blob_sha": "cf667923a29c7d4d03af2ddea8a916935bb9cea8",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/14-agents/langchain/SKILL.md"
+        },
+        {
+          "path": "14-agents/llamaindex/SKILL.md",
+          "blob_sha": "a32d8a067d1ecfe3fa64ee476aec85ab0b5b6c53",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/14-agents/llamaindex/SKILL.md"
+        },
+        {
+          "path": "15-rag/chroma/SKILL.md",
+          "blob_sha": "ef842181883cfc2b2ce5532a75b1f1dcdb75ed7a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/chroma/SKILL.md"
+        },
+        {
+          "path": "15-rag/faiss/SKILL.md",
+          "blob_sha": "a9ead285182767a0faba34f7b937362d1cdb93e8",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/faiss/SKILL.md"
+        },
+        {
+          "path": "15-rag/pinecone/SKILL.md",
+          "blob_sha": "c54a8eed77acacbccbddfe8c3400426fb6d66995",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/pinecone/SKILL.md"
+        },
+        {
+          "path": "15-rag/qdrant/SKILL.md",
+          "blob_sha": "a2427142bde8fdd21aa9a9aa4466d925ffdae000",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/qdrant/SKILL.md"
+        },
+        {
+          "path": "15-rag/sentence-transformers/SKILL.md",
+          "blob_sha": "e3d50bc4c46377c9e8b9d54b4b90f6c743c7ac89",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/15-rag/sentence-transformers/SKILL.md"
+        },
+        {
+          "path": "16-prompt-engineering/dspy/SKILL.md",
+          "blob_sha": "9e473d536887e0f6e2fbcc8fe393f583eb46164c",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/16-prompt-engineering/dspy/SKILL.md"
+        },
+        {
+          "path": "16-prompt-engineering/guidance/SKILL.md",
+          "blob_sha": "6135adfc712587523e883372ebf8314f46bf8acf",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/16-prompt-engineering/guidance/SKILL.md"
+        },
+        {
+          "path": "16-prompt-engineering/instructor/SKILL.md",
+          "blob_sha": "9db7c8070ca7155002aed50e0d1df408ae12d587",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/16-prompt-engineering/instructor/SKILL.md"
+        },
+        {
+          "path": "16-prompt-engineering/outlines/SKILL.md",
+          "blob_sha": "e42792a14bcc37c521e4260e4b9078a6fbb7105d",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/16-prompt-engineering/outlines/SKILL.md"
+        },
+        {
+          "path": "17-observability/langsmith/SKILL.md",
+          "blob_sha": "68db9e4dbb4c1e23dd9abf002cceb0575d9d1254",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/17-observability/langsmith/SKILL.md"
+        },
+        {
+          "path": "17-observability/phoenix/SKILL.md",
+          "blob_sha": "30f7d3de91339d42529a52bb309b982addca510a",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/17-observability/phoenix/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/audiocraft/SKILL.md",
+          "blob_sha": "03b900a0b718c1057945483e0f107876ccdb9ae2",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/audiocraft/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/blip-2/SKILL.md",
+          "blob_sha": "749b17c2656c538e79e277dc0aad886e5e03c448",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/blip-2/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/clip/SKILL.md",
+          "blob_sha": "e5282aeb047785130b98f0b8398ec70d2d0ad10c",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/clip/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/cosmos-policy/SKILL.md",
+          "blob_sha": "4f79afb30fc6d24c2991e1b11d9206c2216b670b",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/cosmos-policy/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/llava/SKILL.md",
+          "blob_sha": "f44b2ca6ea45daec60fbb77975eb2ae5ba10f89e",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/llava/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/openpi/SKILL.md",
+          "blob_sha": "705328851021ff3ba23fb32b0bd6fca54b560ef7",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/openpi/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/openvla-oft/SKILL.md",
+          "blob_sha": "508f8e7bf03179125dd1f51f221508db0dd2d482",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/openvla-oft/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/segment-anything/SKILL.md",
+          "blob_sha": "47526d145b42e61b47fc2dbd17478176d98f7c78",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/segment-anything/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/stable-diffusion/SKILL.md",
+          "blob_sha": "8ee958a4252c90c76e243763126131f081a004ee",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/stable-diffusion/SKILL.md"
+        },
+        {
+          "path": "18-multimodal/whisper/SKILL.md",
+          "blob_sha": "4d751897cc8c2da4ff2db200e4100aae2bc2d1f1",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/18-multimodal/whisper/SKILL.md"
+        },
+        {
+          "path": "19-emerging-techniques/knowledge-distillation/SKILL.md",
+          "blob_sha": "6817e5a1c46efcd387d726947519a94fe618f561",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/19-emerging-techniques/knowledge-distillation/SKILL.md"
+        },
+        {
+          "path": "19-emerging-techniques/long-context/SKILL.md",
+          "blob_sha": "0a3ec677fb5838cdf92aad51fd1ed1c2e833cc57",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/19-emerging-techniques/long-context/SKILL.md"
+        },
+        {
+          "path": "19-emerging-techniques/model-merging/SKILL.md",
+          "blob_sha": "bde09c5c6b064eb347d2a9d131253c0a62a94106",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/19-emerging-techniques/model-merging/SKILL.md"
+        },
+        {
+          "path": "19-emerging-techniques/model-pruning/SKILL.md",
+          "blob_sha": "5017efe27ba7059908f34116bab2a0c85ecad18d",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/19-emerging-techniques/model-pruning/SKILL.md"
+        },
+        {
+          "path": "19-emerging-techniques/moe-training/SKILL.md",
+          "blob_sha": "e7ebe8b6c0025be80a3906b61021a6f5378c91c7",
+          "stages": [
+            "experiment",
+            "analysis"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/19-emerging-techniques/moe-training/SKILL.md"
+        },
+        {
+          "path": "19-emerging-techniques/speculative-decoding/SKILL.md",
+          "blob_sha": "e556e4a979368f5e5bcd9ac9a4412a4bf83356d3",
+          "stages": [
+            "domain_plugin"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/19-emerging-techniques/speculative-decoding/SKILL.md"
+        },
+        {
+          "path": "20-ml-paper-writing/academic-plotting/SKILL.md",
+          "blob_sha": "ee4ff26d6db646baa106c2d516dc1451e9bb1a4d",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/20-ml-paper-writing/academic-plotting/SKILL.md"
+        },
+        {
+          "path": "20-ml-paper-writing/ml-paper-writing/SKILL.md",
+          "blob_sha": "2090941c1d1e6b619e5ab32147741546c8dbdb09",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/20-ml-paper-writing/ml-paper-writing/SKILL.md"
+        },
+        {
+          "path": "20-ml-paper-writing/presenting-conference-talks/SKILL.md",
+          "blob_sha": "b65c36207dd0da9c9d583a816f488458820bcc26",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/20-ml-paper-writing/presenting-conference-talks/SKILL.md"
+        },
+        {
+          "path": "20-ml-paper-writing/systems-paper-writing/SKILL.md",
+          "blob_sha": "c7607cfa79cd4114f0f2df071bcc4f9e24ef6b4d",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/20-ml-paper-writing/systems-paper-writing/SKILL.md"
+        },
+        {
+          "path": "21-research-ideation/brainstorming-research-ideas/SKILL.md",
+          "blob_sha": "f5427a507c009fe0a91e51e213b340987334adb4",
+          "stages": [
+            "protocol"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/21-research-ideation/brainstorming-research-ideas/SKILL.md"
+        },
+        {
+          "path": "21-research-ideation/creative-thinking-for-research/SKILL.md",
+          "blob_sha": "a76b01c979bcaf6fd77e97826ac14444547c809d",
+          "stages": [
+            "protocol"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/21-research-ideation/creative-thinking-for-research/SKILL.md"
+        },
+        {
+          "path": "22-agent-native-research-artifact/compiler/SKILL.md",
+          "blob_sha": "cff93e181256f836fc31ee49e5dc5fe2cc77f5c9",
+          "stages": [
+            "orchestration",
+            "release"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/22-agent-native-research-artifact/compiler/SKILL.md"
+        },
+        {
+          "path": "22-agent-native-research-artifact/research-manager/SKILL.md",
+          "blob_sha": "64c7ceab1dc14cd8294463f973b47b0134256330",
+          "stages": [
+            "orchestration",
+            "release"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/22-agent-native-research-artifact/research-manager/SKILL.md"
+        },
+        {
+          "path": "22-agent-native-research-artifact/rigor-reviewer/SKILL.md",
+          "blob_sha": "dd13ded1423352c47860f40c8b1df971b1259ba3",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": true,
+          "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs/blob/773a52944ba4747a18bd4ae9ade53fff041adcbc/22-agent-native-research-artifact/rigor-reviewer/SKILL.md"
+        }
+      ],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    },
+    {
+      "repository": "Future-House/paper-qa",
+      "commit": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+      "truncated": false,
+      "skill_files": [],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    },
+    {
+      "repository": "binary-husky/gpt_academic",
+      "commit": "d6bde0fa54373309bd05823a49bda8da019d2c77",
+      "truncated": false,
+      "skill_files": [],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    },
+    {
+      "repository": "kaixindelele/ChatPaper",
+      "commit": "f19b3a4510c24d49a14549a41de4ad4dd32dc6c1",
+      "truncated": false,
+      "skill_files": [],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    },
+    {
+      "repository": "PDFMathTranslate/PDFMathTranslate",
+      "commit": "2d09ac3f27dc942e4eb2e51e979b9b7938110961",
+      "truncated": false,
+      "skill_files": [],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    },
+    {
+      "repository": "zotero/zotero",
+      "commit": "f6c78ad89f9d87261561525e4917e520d27a86d0",
+      "truncated": false,
+      "skill_files": [],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    },
+    {
+      "repository": "HKUDS/DeepTutor",
+      "commit": "9fb92e0e84b9c5bebf684438964a3750c2a4ec5d",
+      "truncated": false,
+      "skill_files": [
+        {
+          "path": ".github/skills/code-contributor/SKILL.md",
+          "blob_sha": "e51d92fb532dcdffb3f34ea3900264e7b45da1c5",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/.github/skills/code-contributor/SKILL.md"
+        },
+        {
+          "path": ".github/skills/content-contributor/SKILL.md",
+          "blob_sha": "ba92923ca781d82a7d3f4c2ae01f50620a7bd008",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/.github/skills/content-contributor/SKILL.md"
+        },
+        {
+          "path": ".github/skills/contributor/SKILL.md",
+          "blob_sha": "adf5fc154f5f945b8d360a34658ff74ff86a1362",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/.github/skills/contributor/SKILL.md"
+        },
+        {
+          "path": ".github/skills/issue-maintainer/SKILL.md",
+          "blob_sha": "3a738d58d21bc13fb7949034b3593cee1027d7c4",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/.github/skills/issue-maintainer/SKILL.md"
+        },
+        {
+          "path": ".github/skills/pr-maintainer/SKILL.md",
+          "blob_sha": "a49e380eda8915755e9ea638c19a4234a2f7e403",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/.github/skills/pr-maintainer/SKILL.md"
+        },
+        {
+          "path": "SKILL.md",
+          "blob_sha": "51ee9fe1fd3c6c252c2f2755c4e0abe7749d2e0c",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/SKILL.md"
+        },
+        {
+          "path": "deeptutor/skills/builtin/docx/SKILL.md",
+          "blob_sha": "0e25bc08b3482ef881406329b0dbb40b49033532",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/deeptutor/skills/builtin/docx/SKILL.md"
+        },
+        {
+          "path": "deeptutor/skills/builtin/pdf/SKILL.md",
+          "blob_sha": "cfde16033f2ec1fbbf1f68d36eccde6e98b6a5b9",
+          "stages": [
+            "reading"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/deeptutor/skills/builtin/pdf/SKILL.md"
+        },
+        {
+          "path": "deeptutor/skills/builtin/pptx/SKILL.md",
+          "blob_sha": "5e7866795b4ee2290997eff5d82ae76ceb982172",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/deeptutor/skills/builtin/pptx/SKILL.md"
+        },
+        {
+          "path": "deeptutor/skills/builtin/skill-creator/SKILL.md",
+          "blob_sha": "1eebdd0794d490eefd9abad842c98e318b61159f",
+          "stages": [
+            "orchestration",
+            "release"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/deeptutor/skills/builtin/skill-creator/SKILL.md"
+        },
+        {
+          "path": "deeptutor/skills/builtin/xlsx/SKILL.md",
+          "blob_sha": "b06a62160d7b89c5c1376bedb049c98ee93028e6",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/deeptutor/skills/builtin/xlsx/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/1469181822/llm-learning-coach/SKILL.md",
+          "blob_sha": "a877dcf5b483d7a8b758fdf9408faaf0b0347b5b",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/1469181822/llm-learning-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/6-H-Z/erjian-mep-coach/SKILL.md",
+          "blob_sha": "dec320d788f011794fffa6fd71adedfc50a8e99e",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/6-H-Z/erjian-mep-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/9penny/grill-me/SKILL.md",
+          "blob_sha": "5cf3949d496d8d15004eb8b227462cf44b623ed6",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/9penny/grill-me/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/Aris-lijinhe/openmaic-en/SKILL.md",
+          "blob_sha": "9bfe0aeed76fce4b66798c59805423c77acfb5d4",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/Aris-lijinhe/openmaic-en/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/Aris-lijinhe/openmaic/SKILL.md",
+          "blob_sha": "ff8f87c52b87ec86a10a9b46db9c3a6a61efa1a3",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/Aris-lijinhe/openmaic/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/Der-Zauberberg-52/paper-reading-notes/SKILL.md",
+          "blob_sha": "36e300c5502a2caff2836122aecf5af9769ce052",
+          "stages": [
+            "reading"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/Der-Zauberberg-52/paper-reading-notes/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/HKUDS/deep-study-starter/SKILL.md",
+          "blob_sha": "93ec836267719af153b94c8c524eaf6f856c1d0f",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/HKUDS/deep-study-starter/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/MaoM-Han/readboy-ai-study-room/SKILL.md",
+          "blob_sha": "cf57d4a0cf0ea6f2ff83f71d8da28ac284e11350",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/MaoM-Han/readboy-ai-study-room/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/NoxsMedia/explain-it-back/SKILL.md",
+          "blob_sha": "cd0b440f7a1eed15ad3c1747646dce16239e1efe",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/NoxsMedia/explain-it-back/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/NoxsMedia/learn-to-apply/SKILL.md",
+          "blob_sha": "b35318e89cb2cb0dfe245c3c4ea913d5daf61e2b",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/NoxsMedia/learn-to-apply/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/NoxsMedia/unblock-reading/SKILL.md",
+          "blob_sha": "7843a2a4c422aed8dd174646192ab849cdcc38cf",
+          "stages": [
+            "reading"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/NoxsMedia/unblock-reading/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/PedroDnT/quant-ai-builder-coach/SKILL.md",
+          "blob_sha": "40518cc82186d61875a03fd3b1d1f4a037d107a9",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/PedroDnT/quant-ai-builder-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/The-LiYu/review-coach/SKILL.md",
+          "blob_sha": "b831e61cb4cbf7cc2506c86e0d4fcb8dcc9e161e",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/The-LiYu/review-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s01-san-gui/SKILL.md",
+          "blob_sha": "b6bf126f05070cb3b330da3378053113391a0c65",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s01-san-gui/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s02-control-variable/SKILL.md",
+          "blob_sha": "dc74f9391109a54b4ed297ed21ae64f128f87731",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s02-control-variable/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s03-memory/SKILL.md",
+          "blob_sha": "7bf11c6ec01546aee6c8864171a417e344120784",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s03-memory/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s04-understanding/SKILL.md",
+          "blob_sha": "94355f6cd228bea153c0f39f5d2f38f95bc3965b",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s04-understanding/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s05-review-model/SKILL.md",
+          "blob_sha": "3e11c25d03ef7f06a854eaa5d04a27a507671bd5",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s05-review-model/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s06-six-step-reading/SKILL.md",
+          "blob_sha": "515660f9d6479ef65f7418ede81fa10fb2dacac4",
+          "stages": [
+            "reading"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s06-six-step-reading/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s07-model-definition/SKILL.md",
+          "blob_sha": "c872eaa83164c48e0f3e961088403d80f7a1ec58",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s07-model-definition/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s08-knowledge-system/SKILL.md",
+          "blob_sha": "fb76f2a0bfdee6b622fba1734af755346549b63b",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s08-knowledge-system/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s09-first-principles/SKILL.md",
+          "blob_sha": "23c4ccdfe6509f5cd7d79be9f23c655441a638bc",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s09-first-principles/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s10-transfer-create/SKILL.md",
+          "blob_sha": "8fbc2f272cbfeb93f67e0397d3bc1039c4878de3",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s10-transfer-create/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s11-model-tree-four-steps/SKILL.md",
+          "blob_sha": "5500799b065046c713a7bef55ab793396723e99c",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s11-model-tree-four-steps/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/hongruilin/s12-prune-model-tree/SKILL.md",
+          "blob_sha": "eb30521bfc0ff4f7bc5e9f972aa2abc56ae7e257",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/hongruilin/s12-prune-model-tree/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.google.pathtoresiliencebv/learn-ai-architect/SKILL.md",
+          "blob_sha": "51ac844669640ea275f26df7519d0ce9010db0d7",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.google.pathtoresiliencebv/learn-ai-architect/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-acg-rust-teacher/SKILL.md",
+          "blob_sha": "de8f93437287fc8cb348e937c4ae2441309dfa86",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-acg-rust-teacher/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-calculus-lobster-teacher/SKILL.md",
+          "blob_sha": "306f13ba517c85e437c36fad26c56b7c683f5557",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-calculus-lobster-teacher/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-codex-goal-decomposer/SKILL.md",
+          "blob_sha": "13a7bfd85040e06d66a40c987d0aeeb628e5c571",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-codex-goal-decomposer/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-english-homework-grader/SKILL.md",
+          "blob_sha": "1f8dda9e4836de642aa3bcbe7d9d708da360b45a",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-english-homework-grader/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-fenbi/SKILL.md",
+          "blob_sha": "e51c7ed5e48052273a22c283f3791c0b471eceea",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-fenbi/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-flashcards/SKILL.md",
+          "blob_sha": "f0a3eb5acaa89ff9aea0d5f01e3d31a27a235848",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-flashcards/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-football-english/SKILL.md",
+          "blob_sha": "1a79c041d35e3a2489d6ee3d0ad322c4222164a7",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-football-english/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-goal/SKILL.md",
+          "blob_sha": "4669222351c005fe478a20b60be5193cbda0173b",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-goal/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-homework/SKILL.md",
+          "blob_sha": "882573abf479409406baf2bbddab831133bfc849",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-homework/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-ib-dp-english-a-langlit/SKILL.md",
+          "blob_sha": "0f1a425aff3f44490a6f02415d23824a65383ad6",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-ib-dp-english-a-langlit/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-japanese-translation-and-tutor/SKILL.md",
+          "blob_sha": "0853e1891e6c97f6bde440855641cd8f6893b3d1",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-japanese-translation-and-tutor/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-ket/SKILL.md",
+          "blob_sha": "48d4094eeefd02165c8b64d0d9247123b4429d98",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-ket/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-khan-tutor/SKILL.md",
+          "blob_sha": "6ea86d6f422a59c9f97383d76b6eb3c4941f4b2a",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-khan-tutor/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-language-learning/SKILL.md",
+          "blob_sha": "33817303c1af80fd879dd73edf6e138f8177f62e",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-language-learning/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-language-tutor-en/SKILL.md",
+          "blob_sha": "5b1bef27eef7f87d9633092d4c76211069b713c7",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-language-tutor-en/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-learning-coach/SKILL.md",
+          "blob_sha": "f57cb4032ef6ad84776a2c4bd99b2bfb024a0e6c",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-learning-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-learning-path-generator/SKILL.md",
+          "blob_sha": "67a193dba4dfe9fbd5dbe0c4e4056acdb9535db6",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-learning-path-generator/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-learning/SKILL.md",
+          "blob_sha": "15c89773884b70f1b7266e4e492710f0d7b201e2",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-learning/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-lesson-plan-architect/SKILL.md",
+          "blob_sha": "494c25666285812aa8cd963782ef8fd4621701b1",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-lesson-plan-architect/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-math-tutor-lite/SKILL.md",
+          "blob_sha": "9bb2ad7f779dc64fb291c8695e778317519cea3f",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-math-tutor-lite/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-piano-teacher/SKILL.md",
+          "blob_sha": "03fd67214d5894b9dd5656af35d64710c1d8653a",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-piano-teacher/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-primary-school-homework/SKILL.md",
+          "blob_sha": "a358ff484dd99d7ff84736164be370b22d9e51ce",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-primary-school-homework/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-quiz-creator/SKILL.md",
+          "blob_sha": "2d9f7748307393d66c2ff1784b79cf7d82ea0a2e",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-quiz-creator/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-quiz/SKILL.md",
+          "blob_sha": "1bec49478121eaf73d47f370a798f59b9c14a120",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-quiz/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-socraticmathcoach/SKILL.md",
+          "blob_sha": "2768603fd5be64a33af2ae94dedd84a7cdc86675",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-socraticmathcoach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-study-planner/SKILL.md",
+          "blob_sha": "9e3156dae59b02911c6d210b50a87ffd6f65a858",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-study-planner/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-study/SKILL.md",
+          "blob_sha": "d6cf484e8b180a8aac56149934d3a87324618c66",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-study/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-studying/SKILL.md",
+          "blob_sha": "6f9e8b547117346e5a4401d695a2399727976a3b",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-studying/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-teacher-kit/SKILL.md",
+          "blob_sha": "d7aeeaff06bec566273a4734a673e8b25f4b1426",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-teacher-kit/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-teaching-app-builder/SKILL.md",
+          "blob_sha": "583d009efd3c959943e89a708e058fb6691ba953",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-teaching-app-builder/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-teaching-physical-skills/SKILL.md",
+          "blob_sha": "57bd4e0c7a64a8ac9995cbd42843c00c73c4933e",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-teaching-physical-skills/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-toefl/SKILL.md",
+          "blob_sha": "7499ddad20c3acb9d9cdb8ae272aac7b45c7d812",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-toefl/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-tutor/SKILL.md",
+          "blob_sha": "30c12fbc085bace03e7cc3bca305093ca8746640",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-tutor/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/clawhub-zuowen-score-expert/SKILL.md",
+          "blob_sha": "dcce206dc78649dbe9f7142bb9e81db80570088a",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/clawhub-zuowen-score-expert/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/concept-explainer/SKILL.md",
+          "blob_sha": "da1235bf4caf5ae69306d222a57ee2cc7623619d",
+          "stages": [
+            "reading"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/concept-explainer/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/essay-feedback/SKILL.md",
+          "blob_sha": "569b63e71009abc1f77f9b142bdad59000047b81",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/essay-feedback/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/exam-anxiety-reset/SKILL.md",
+          "blob_sha": "4a28dce5439c706d853066a13aa2eca19a4f3431",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/exam-anxiety-reset/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/exam-blueprint/SKILL.md",
+          "blob_sha": "a5250f1776799b1a3e297a1aa4d4314a28442c47",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/exam-blueprint/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/flashcard-deck/SKILL.md",
+          "blob_sha": "9e0fe550c70be42a00819bf5b9ad23771ee3c543",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/flashcard-deck/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/friendship-conflict-roleplay/SKILL.md",
+          "blob_sha": "2030b1686015ee2bcb0d8d3f11dda61c9b538f95",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/friendship-conflict-roleplay/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/guitar-practice-coach/SKILL.md",
+          "blob_sha": "0434d9c581eccd836261588f40dab186f7f3d127",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/guitar-practice-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/kdense-scientific-critical-thinking/SKILL.md",
+          "blob_sha": "392d50f9476f916b68d9b3e77c6bc8c8a6b6c225",
+          "stages": [
+            "analysis",
+            "review"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/kdense-scientific-critical-thinking/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/kdense-scientific-writing/SKILL.md",
+          "blob_sha": "cc3c9eb4af297b25d06e23df04a79ef5f7e70cd8",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/kdense-scientific-writing/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/khazix-leader/SKILL.md",
+          "blob_sha": "165b1b79f46552e545be9ad7e4a962f42598d3c5",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/khazix-leader/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/khazix-neat-freak/SKILL.md",
+          "blob_sha": "ad403c00f4371a1f9c3aaf58371a1fcf7a080999",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/khazix-neat-freak/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/khazix-writer/SKILL.md",
+          "blob_sha": "5a38ae4b3a286f3d931e069766cba3eaed1b78d8",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/khazix-writer/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/lesson-plan-studio/SKILL.md",
+          "blob_sha": "2ac25d9bd1996708de5d60c87b2970a22fed06d0",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/lesson-plan-studio/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/public-speaking-rehearsal/SKILL.md",
+          "blob_sha": "528d2b243b5e9f770928e8dc6b062317f7e605f6",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/public-speaking-rehearsal/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/python-playground-coach/SKILL.md",
+          "blob_sha": "e77316d9cdb874c4c3d29aa9c12b345a5652b1b8",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/python-playground-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/rubric-builder/SKILL.md",
+          "blob_sha": "dfee6caf090e8a0f629d5d66c5de7c3e4ada09ea",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/rubric-builder/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/socratic-tutor/SKILL.md",
+          "blob_sha": "ebd624b2dc3c666458aae4d60dd3332a65c77905",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/socratic-tutor/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/study-habit-coach/SKILL.md",
+          "blob_sha": "61992a6a4bc56e5e6034a7794d856fef56135f6d",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/study-habit-coach/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/superpowers-verification-before-completion/SKILL.md",
+          "blob_sha": "b26dc2912b5c421a517dfbb7ca8007244df75361",
+          "stages": [
+            "orchestration",
+            "release"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/superpowers-verification-before-completion/SKILL.md"
+        },
+        {
+          "path": "eduhub/skills/registry.official.deeptutor/superpowers-writing-plans/SKILL.md",
+          "blob_sha": "23a54770deb8d88495368bd13a82e37b9afe3155",
+          "stages": [
+            "writing"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/eduhub/skills/registry.official.deeptutor/superpowers-writing-plans/SKILL.md"
+        },
+        {
+          "path": "plugins/deeptutor/skills/deeptutor-cli/SKILL.md",
+          "blob_sha": "51ee9fe1fd3c6c252c2f2755c4e0abe7749d2e0c",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/plugins/deeptutor/skills/deeptutor-cli/SKILL.md"
+        },
+        {
+          "path": "plugins/deeptutor/skills/deeptutor-knowledge-bases/SKILL.md",
+          "blob_sha": "448e9e2d916ff81dae3ca4004d46ee6aea01b103",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/plugins/deeptutor/skills/deeptutor-knowledge-bases/SKILL.md"
+        },
+        {
+          "path": "plugins/deeptutor/skills/deeptutor-setup/SKILL.md",
+          "blob_sha": "a86df12b3e30ee8a9ed4b4f5299566d562561de6",
+          "stages": [
+            "education_or_maintenance"
+          ],
+          "source_reviewed": false,
+          "url": "https://github.com/HKUDS/DeepTutor/blob/9fb92e0e84b9c5bebf684438964a3750c2a4ec5d/plugins/deeptutor/skills/deeptutor-setup/SKILL.md"
+        }
+      ],
+      "classification_basis": "path/name triage; tags are navigation, not a claim that all modules were deeply audited"
+    }
+  ],
+  "totals": {
+    "repositories": 8,
+    "skill_files": 369,
+    "source_reviewed_skill_files": 16
+  }
+}
